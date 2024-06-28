@@ -3,12 +3,17 @@
 [Getting Started][home]
 
 <details open>
-  <summary>General Information</summary>
+  <summary>Page</summary>
+  
+<details open>
+  <summary>Subpage</summary>
   
 * [Connecting to the Repository][connect]
 * [Understanding this Repository][understand_repo]   
 * [Gitflow for Solutions App][git_flow]
 * [Releases and Updates][Release_update]
+
+</details>
 
 </details>
 
