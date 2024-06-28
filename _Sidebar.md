@@ -1,24 +1,32 @@
-# Solution Items Repository 
+<details open>
+  <summary>Section 1 with a link</summary>
 
-<details>
-<summary>Technical Resources</summary>
   - <details>
     <summary><a href="../src/actions/">subsection 2 with a link</a></summary>
-
-    - a list
-    - with some stuff
-
-    > and other things
-
-    - [x] like
-    - [ ] a task list 
 
     </details>
 </details>
 
-<details><summary>Technical Resources</summary><blockquote>
-  <details><summary><a href="/WebGIS/solutions-development-support/wiki/esriChatGPT-example-prompts">esriChatGPT example prompts</a></summary><blockquote>
-    :smile:
-  </blockquote></details>
-</blockquote></details>
-<hr>
+<details>
+  <summary>section 2</summary>
+      
+  some parent content
+
+  and another list
+
+  - <details>
+    <summary>section 2.1</summary>
+
+      and some content
+    </details>
+
+  - <details>
+    <summary>section 2.2</summary>
+
+      and some content
+    </details>
+  
+  - section 2.3
+    and some no collapsed content
+
+</details>
