@@ -4,17 +4,14 @@
 
 <details open>
   <summary>Page</summary>
+  <details open>
+    <summary>Subpage</summary>
   
-<details open>
-  <summary>Subpage</summary>
-  
-* [Connecting to the Repository][connect]
-* [Understanding this Repository][understand_repo]   
-* [Gitflow for Solutions App][git_flow]
-* [Releases and Updates][Release_update]
-
-</details>
-
+    * [Connecting to the Repository][connect]
+    * [Understanding this Repository][understand_repo]   
+    * [Gitflow for Solutions App][git_flow]
+    * [Releases and Updates][Release_update]
+  </details>
 </details>
 
 <details>
