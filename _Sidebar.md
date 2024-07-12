@@ -1,4 +1,4 @@
-## Technical Resources
+# Technical Resources
 * Arcade coding standards
 * Python coding standards
 * Testing tips and tricks
@@ -14,7 +14,7 @@
 * Field Maps
 * Workflow Manager
 
-## Solution Item Development
+# Solution Item Development
 * Getting started
 * Before packaging your solution
 * Solution versioning
