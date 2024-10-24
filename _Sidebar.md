@@ -2,14 +2,15 @@
   
 * [Install GitHub Desktop and clone repository](../wiki/Install-GitHub-Desktop-and-clone-repository)
 * [Create Solution Tools python environment](../wiki/Create-Solution-Tools-python-environment)
-* [Gitflow for Solutions App][git_flow]
-* [Releases and Updates][Release_update]
+* [GitHub Basics](../wiki/GitHub-Basics)
+* [Gitflow for Solutions app](../wiki/git_flow)
+* [Releases and updates](../wiki/Release_update)
 
 # Workflows
-* [Create a new solution]
-* [Create a new solution that reuses existing content]
-* [Update an existing solution]
-* [Update an existing solution that updates shared items]
+* [Create a new solution](../wiki/Create-a-new-solution)
+* [Create a new solution that reuses existing content](../wiki/Create-a-new-solution-that-reuses-existing-content)
+* [Update an existing solution](../wiki/Update-an-existing-solution)
+* [Update an existing solution that updates shared items](../wiki/Update-an-existing-solution-that-updates-shared-items)
 
 </details>
 
