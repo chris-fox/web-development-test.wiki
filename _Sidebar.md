@@ -1,19 +1,3 @@
-# Technical Resources
-* Arcade coding standards
-* Python coding standards
-* Testing tips and tricks
-* Apps, Calcite, JS SDK... How it all comes together?
-* esriChatGPT example prompts
-* esriChatGPT prompt design
-
-# ArcGIS Product Resources
-* Capability comparisons
-  * Manager vs Dashboard
-  * ExB Reporting
-* Feature Services
-* Field Maps
-* Workflow Manager
-
 # Solution Item Development
 * Getting started
 * Before packaging your solution
@@ -26,3 +10,22 @@
   * Move a solution to mature support
 * All topics
 
+# Technical Resources
+* [Areas of responsibility](../wiki/Areas-of-responsibility)
+* [Arcade coding standards](../wiki/Arcade-coding-standards)
+* [Python coding standards](../wiki/Python-coding-standards)
+* [Testing tips and tricks](../wiki/Testing-tips-&-tricks)
+* [esriChatGPT example prompts](../wiki/esriChatGPT-example-prompts)
+* [esriChatGPT prompt design](../wiki/esriChatGPT-prompt-design)
+
+# ArcGIS Product Resources
+* Capability comparisons
+  * [ExB Reporting](../wiki/ExB-Print-and-Feature-Report-widget-comparison)
+  * [Manager vs Dashboard](../wiki/Manager-and-Dashboard-comparison)
+* Feature Services
+  * [Search & Field Indexes on the Web](../wiki/Search-&-Field-Indexes-on-the-Web)
+* [Field Maps](../wiki/Field-Maps)
+* [Workflow Manager](../wiki/Workflow-Manager)
+
+# GitHub Actions
+* [Information about Solutions Team Implementations of Actions](../wiki/Solution-Team-GitHub-Actions)
