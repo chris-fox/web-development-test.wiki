@@ -1,6 +1,6 @@
-## Tasks
+<strong><u>Tasks</u></strong>
 
-### Notes from Field Maps Closed Holistic (11/15-16)
+**Notes from Field Maps Closed Holistic (11/15-16):**
 
 While not a one for one replacement of Workforce, Tasks give the ability to create and assign tasks that mobile workers can view and take action on within Field Maps. I've attached some of the documentation from the holistic below, but here are a few key takeaways:
  
