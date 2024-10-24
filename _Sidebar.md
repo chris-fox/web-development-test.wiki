@@ -1,11 +1,6 @@
-# Solution Items Repository 
-
-[Getting Started][home]
-
-<details open>
-  <summary>General Information</summary>
+# Get Started
   
-* [Connecting to the Repository][connect]
+* [Install GitHub Desktop and clone repository](../wiki/Install-GitHub-Desktop-and-clone-repository)
 * [Understanding this Repository][understand_repo]   
 * [Gitflow for Solutions App][git_flow]
 * [Releases and Updates][Release_update]
