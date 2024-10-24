@@ -5,10 +5,9 @@ In order to use the tools included, you must first connect to it with a desktop 
 1. Open GitHub Desktop and navigate to File > Options 
 1. In the options menu, sign into GitHub Enterprise with the following connection information:  
 
-     > Enterprise address: https://devtopia.esri.com  
-     > Username: Your AVWorld username  
-     > Password: Your AVWorld password
-     > Provide your two-factor authentication code  
+   > Enterprise address: https://devtopia.esri.com  
+   > Username: Your AVWorld username  
+   > Password: Your AVWorld password  
 
 1. Go to File > Clone repository
 1. Choose GitHub Enterprise
