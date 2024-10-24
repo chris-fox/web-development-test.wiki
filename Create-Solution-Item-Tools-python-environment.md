@@ -11,7 +11,3 @@ Before running the Solution Item Tools you need to create a new python environme
 1. Select **Package Manager** and verify that **soltools **is selected as the Active Environment. If it is not, select it from the dropdown.
 
    > **_NOTE:_** It is ok to switch your active python environment when using Pro for other workflows. However, when using the Solution Item Tools always change your active environment back to the soltools environment.
-
-### Upgrade existing environment
-With each release of ArcGIS Pro, the contents of the default arcgispro-py3 environment are updated to include stable versions of Python and specific Python packages available at that time. If you created the soltools environment on a previous version of ArcGIS Pro it will have a set of packages that are incompatible with another version of ArcGIS Pro and needs to be upgraded.
-
