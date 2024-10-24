@@ -18,7 +18,7 @@ To do this you first need to install GitHub Desktop and the Git Large File Stora
 1. Type “solution-items” in the **Filter the repository** search box.
 1. Select the WebGIS/solution-items repository.
 1. Change local path to “C:\git\solution-items”.
-   > **_NOTE:_** There are limitations with file name lengths in windows that can be exceeded if you clone to a longer base directory. All references in the wiki will assume your local repository is located at c:\git\solution-items.
+   > **_NOTE:_** There are limitations with file name lengths in windows that can be exceeded if you clone to a longer base directory. All references in the wiki will assume your local repository is located at C:\git\solution-items.
 1. Click **Clone**.
 1. A pop up will appear asking if you wish to Initialize Git LFS, click **Initialize Git LFS**.
 1. Once the clone finishes you can browse to “C:\git\solution-items” to see all the folders and files downloaded from the solution-items repo.
