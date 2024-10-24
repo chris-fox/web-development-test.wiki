@@ -53,25 +53,3 @@
 8. [Certify Solution Item][certify]
 
 </details>
-
-
-[home]: https://devtopia.esri.com/WebGIS/solution-items/wiki
-[local_config]: https://devtopia.esri.com/WebGIS/solution-items/wiki/Local-Solution-Item-Editing
-[certify]: https://devtopia.esri.com/WebGIS/solution-items/wiki/Certify-Solution-Item
-[check_in]: https://devtopia.esri.com/WebGIS/solution-items/wiki/Check-in-Solution-Item
-[connect]: https://devtopia.esri.com/WebGIS/solution-items/wiki/Connect-to-the-repository
-[create]: https://devtopia.esri.com/WebGIS/solution-items/wiki/Create-a-Solution-Item
-[download]: https://devtopia.esri.com/WebGIS/solution-items/wiki/Download-a-Solution-Item
-[git_flow]: https://devtopia.esri.com/WebGIS/solution-items/wiki/Gitflow-for-Solutions-App
-[retest]: ../wiki/Retest-Solution-Item
-[test_agol]: https://devtopia.esri.com/WebGIS/solution-items/wiki/Test-ArcGIS-Online-Solution-Item
-[understand_repo]: https://devtopia.esri.com/WebGIS/solution-items/wiki/Understanding-the-Repository
-[upload]: https://devtopia.esri.com/WebGIS/solution-items/wiki/Upload-a-Solution-Item
-[temporary_item]: https://devtopia.esri.com/WebGIS/solution-items/wiki/Create-and-Deploy-a-Temporary-Solution-Item
-[related_solutions]: https://devtopia.esri.com/WebGIS/solution-items/wiki/Define-Related-Solutions
-[Release_update]: https://devtopia.esri.com/WebGIS/solution-items/wiki/Releases-and-updates
-[search_indexes]: https://devtopia.esri.com/WebGIS/solution-items/wiki/Search-&-Field-Indexes-on-the-Web
-[plan_design]: https://devtopia.esri.com/WebGIS/solution-items/wiki/Plan-and-design-your-development
-[field_maps]: https://devtopia.esri.com/WebGIS/solution-items/wiki/Field-Maps
-[workflow_manager]: https://devtopia.esri.com/WebGIS/solution-items/wiki/Workflow-Manager
-
