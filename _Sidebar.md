@@ -1,7 +1,7 @@
 # Get Started
   
 * [Install GitHub Desktop and clone repository](../wiki/Install-GitHub-Desktop-and-clone-repository)
-* [Create Solution Item Tools python environment][../wiki/Create-Solution-Item-Tools-python-environment]   
+* [Create Solution Item Tools python environment](../wiki/Create-Solution-Item-Tools-python-environment)
 * [Gitflow for Solutions App][git_flow]
 * [Releases and Updates][Release_update]
 
