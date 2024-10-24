@@ -5,6 +5,12 @@
 * [Gitflow for Solutions App][git_flow]
 * [Releases and Updates][Release_update]
 
+# Workflows
+* [Create a new solution]
+* [Create a new solution that reuses existing content]
+* [Update an existing solution]
+* [Update an existing solution that updates shared items]
+
 </details>
 
 <details>
