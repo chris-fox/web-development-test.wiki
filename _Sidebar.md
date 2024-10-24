@@ -3,8 +3,8 @@
 * [Install GitHub Desktop and clone repository](../wiki/Install-GitHub-Desktop-and-clone-repository)
 * [Create Solution Tools python environment](../wiki/Create-Solution-Tools-python-environment)
 * [GitHub Basics](../wiki/GitHub-Basics)
-* [Gitflow for Solutions app](../wiki/git_flow)
-* [Releases and updates](../wiki/Release_update)
+* [Gitflow for Solutions app](../wiki/Gitflow-for-Solutions-app)
+* [Releases and updates](../wiki/Releases-and-updates)
 
 # Workflows
 * [Create a new solution](../wiki/Create-a-new-solution)
