@@ -2,7 +2,7 @@ In order to work the Solution Items repository you must first clone it locally. 
 
 To do this you first need to install GitHub Desktop and the Git Large File Storage extension. You can then sign into your devtopia account from GitHub Desktop and clone the repo locally. 
 
-> **_NOTE:_** Other git clients can be used to clone the repository locally but all the documentation in this wiki will assume you are using Github Desktop. Only use another client if you are familiar with git workflows.
+> **_NOTE:_** Other git clients can be used to clone the repository locally but all the documentation in this wiki will assume you are using Github Desktop. Only use another client if you are already comfortable with these applications and git workflows.
 
 1. Install [GitHub Desktop](https://desktop.github.com/)
 1. Install [Git Large File Storage](https://git-lfs.github.com/) extension
