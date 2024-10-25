@@ -11,3 +11,14 @@ Git is a free, open-source version control system that allows developers to trac
   * Developers can easily undo changes and revert to an earlier version of the code. 
 * Pull requests
   * Teams can use pull requests to collaborate on branches and review each other's code. 
+
+## What is GitHub?
+GitHub is a web-based platform that allows developers to store, share, and collaborate on code. It uses Git software, providing the distributed version control of access control, bug tracking, software feature requests, task management, continuous integration, and wikis for every project.
+
+## Github.com vs Devtopia
+* [Github.com](https://github.com/) is the cloud/SAS implementation of Github. We have 2 organizations on Github.com.
+  * [Esri](https://github.com/Esri/): Intended for public repositories.
+  * [ArcGIS](https://github.com/arcgis/): Intended for private repositories.
+* [Devtopia](https://devtopia.esri.com/) is our implementation of Github Enterprise.
+  * Managed by Esri and updated regularly.
+
