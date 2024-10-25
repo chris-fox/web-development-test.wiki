@@ -1,9 +1,10 @@
 # Get Started
   
-* [Git Basics](../wiki/Git-basics)
+* [Git basics](../wiki/Git-basics)
+* [JSON basics](../wiki/JSON-basics)
+* [Understanding this repository](../wiki/Understanding-this-repo) 
 * [Install GitHub Desktop and clone repository](../wiki/Install-GitHub-Desktop-and-clone-repository)
 * [Create Solution Tools python environment](../wiki/Create-Solution-Tools-python-environment)
-* [Gitflow for Solutions app](../wiki/Gitflow-for-Solutions-app)
 * [Solution versioning](../wiki/Solution-versioning)
 
 # Workflows
