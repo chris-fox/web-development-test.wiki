@@ -70,16 +70,16 @@ Below is an abbreviated example of the item.json of the [Topographic Web Map](ht
 
 ### Explanation of the example
 
-1. **id**: A unique identifier for the item.
-2. **title**: The title or name of the item.
-3. **type**: The type of item (e.g., Web Map, Feature Service).
-5. **owner**: The username of the item owner.
-8. **tags**: Keywords or tags associated with the item.
-9. **thumbnail**: The URL to the thumbnail image of the item.
-10. **extent**: The geographic extent or bounding box of the item.
-12. **access**: The access level of the item (public, private, shared).
-13. **snippet**: Brief summary or teaser text of the item.
-14. **description**: More detailed and comprehensive explanation of the item.
+* **id**: A unique identifier for the item.
+* **title**: The title or name of the item.
+* **type**: The type of item (e.g., Web Map, Feature Service).
+* **owner**: The username of the item owner.
+* **tags**: Keywords or tags associated with the item.
+* **thumbnail**: The URL to the thumbnail image of the item.
+* **extent**: The geographic extent or bounding box of the item.
+* **access**: The access level of the item (public, private, shared).
+* **snippet**: Brief summary or teaser text of the item.
+* **description**: More detailed and comprehensive explanation of the item.
 
 Items may also include a data.json file. An Item's data.json stores the properties, settings or configurations of the item. For example in a Web Map the data.json stores the definition of the layers in the web map including things like the symbology, pop-ups, labels, etc. When you make changes to the web map via the MapViewer the settings are stored in the data.json. 
 
