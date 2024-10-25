@@ -1,10 +1,4 @@
-JSON (JavaScript Object Notation) is a lightweight data interchange format that is easy for humans to read and write and easy for machines to parse and generate. It is often used for transmitting data in web applications between a server and a client. 
-
-## JSON in ArcGIS Online and Enterprise
-
-Items in ArcGIS Online and ArcGIS Enterprise are primary defined using JSON. Each item has an item.json which stores properties about the item including the item id, type, title, description and tags. When you make changes in the item details page it writes this information to the item.json. 
-
-Items may also include a data.json file. An Item's data.json stores the properties, settings or configurations of the item. For example in a Web Map the data.json stores the definition of the layers in the web map including things like the symbology, pop-ups, labels, etc. When you make changes to the web map via the MapViewer it is stored in the data.json.
+JSON (JavaScript Object Notation) is a lightweight data interchange format that is easy for humans to read and write and easy for machines to parse and generate. It is often used for transmitting data in web applications between a server and a client. Items in ArcGIS Online and Enterprise are defined primarily using JSON and as a result the majority of the files in this repo are JSON. Understanding JSON will help you better work  
 
 ## Key Features of JSON
 
@@ -33,6 +27,38 @@ Items may also include a data.json file. An Item's data.json stores the properti
     "zip": "12345"
   }
 }
+```
+
+## JSON in ArcGIS Online and Enterprise
+
+Items in ArcGIS Online and ArcGIS Enterprise are primary defined using JSON. Each item has an item.json which stores properties about the item including the item id, type, title, description and tags. When you make changes in the item details page it writes this information to the item.json. 
+
+### Example JSON Representation of an ArcGIS Online Item
+
+```json
+{
+  "id": "a1b2c3d4e5f6g7h8i9",
+  "title": "Sample Map",
+  "type": "Web Map",
+  "url": "https://www.arcgis.com/home/webmap/viewer.html?webmap=a1b2c3d4e5f6g7h8i9",
+  "owner": "john_doe",
+  "tags": ["map", "sample", "demo"],
+  "thumbnail": "https://www.arcgis.com/thumbnail/sample-map.jpg",
+  "extent": {
+    "xmin": -117.24,
+    "ymin": 32.74,
+    "xmax": -117.10,
+    "ymax": 32.90
+  },
+  "spatialReference": {
+    "wkid": 4326,
+    "latestWkid": 4326
+  },
+  "access": "public",
+  "licenseInfo": "CC BY-SA 4.0"
+}
+
+Items may also include a data.json file. An Item's data.json stores the properties, settings or configurations of the item. For example in a Web Map the data.json stores the definition of the layers in the web map including things like the symbology, pop-ups, labels, etc. When you make changes to the web map via the MapViewer it is stored in the data.json. Other common item types that have data.json for storing their configurations include Dashboards, Web Experiences, Instant Apps, Hub Sites, and Hosted Feature Layers.
 
 ## Viewing 
 
