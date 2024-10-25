@@ -1,4 +1,4 @@
-JSON (JavaScript Object Notation) is a lightweight data interchange format that is easy for humans to read and write and easy for machines to parse and generate. It is often used for transmitting data in web applications between a server and a client. Items in ArcGIS Online and Enterprise are defined primarily using JSON and as a result the majority of the files in this repo are JSON. Understanding JSON will help you better understand how the items of a solution are defined and how they can be modified.
+JSON (JavaScript Object Notation) is a lightweight data interchange format that is easy for humans to read and write and easy for machines to parse and generate. It is often used for transmitting data in web applications between a server and a client. Items in ArcGIS Online and ArcGIS Enterprise are primary stored as JSON and as a result the majority of the files in this repo are JSON. Understanding JSON will help you better understand how the items of a solution are defined and how they can be modified.
 
 ## Key Features of JSON
 
@@ -39,10 +39,10 @@ JSON (JavaScript Object Notation) is a lightweight data interchange format that 
 
 ## JSON in ArcGIS Online and Enterprise
 
-Items in ArcGIS Online and ArcGIS Enterprise are primary defined using JSON. Each item has an item.json which stores properties about the item including the item id, type, title, description and tags. When you make changes on the item details page it writes this information to the item.json. 
+Items in ArcGIS Online and ArcGIS Enterprise are primary stored as JSON. Each item has an item.json file which stores properties about the item including the item id, type, title, description and tags. When you make changes on the item details page it writes this information to the item.json. 
 
 ### Example JSON Representation of an ArcGIS Online Item
-Below is an abbreviated example of the item.json of The Topographic Web Map from the Living Atlas in ArcGIS Online. You can view the [full item.json here](https://www.arcgis.com/sharing/rest/content/items/67372ff42cd145319639a99152b15bc3/item?f=pjson). You can also replace the item id of your item in the url to view its item.json.
+Below is an abbreviated example of the item.json of The Topographic Web Map from the Living Atlas in ArcGIS Online. You can also view [item.json](https://www.arcgis.com/sharing/rest/content/items/67372ff42cd145319639a99152b15bc3/item?f=pjson) for an item in the browser. You can replace the item id in the url for any public item in ArcGIS Online to view the item.json.
 
 ```json
 {
@@ -81,9 +81,8 @@ Below is an abbreviated example of the item.json of The Topographic Web Map from
 13. **snippet**: Brief summary or teaser text of the item.
 14. **description**: More detailed and comprehensive explanation of the item.
 
+Items may also include a data.json file. An Item's data.json stores the properties, settings or configurations of the item. For example in a Web Map the data.json stores the definition of the layers in the web map including things like the symbology, pop-ups, labels, etc. When you make changes to the web map via the MapViewer the settings are stored in the data.json. 
 
-Items may also include a data.json file. An Item's data.json stores the properties, settings or configurations of the item. For example in a Web Map the data.json stores the definition of the layers in the web map including things like the symbology, pop-ups, labels, etc. When you make changes to the web map via the MapViewer it is stored in the data.json. Other common item types that have data.json for storing their configurations include Dashboards, Web Experiences, Instant Apps, Hub Sites, and Hosted Feature Layers.
+Other common item types that have data.json file for storing their configurations include Dashboards, Web Experiences, Instant Apps, Hub Sites, and Hosted Feature Layers.
 
-## Viewing 
-
-You can view the item data by going to the data endpoint, for example [here is the data json](https://www.arcgis.com/sharing/rest/content/items/67372ff42cd145319639a99152b15bc3/data?f=pjson) for the Topographic Web Map in the Living Atlas. You can change the item id in the url to view the item.json for a different item.
+You can view the [data.json](https://www.arcgis.com/sharing/rest/content/items/67372ff42cd145319639a99152b15bc3/data?f=pjson) for an item in the browser.  You can replace the item id in the url for any public item in ArcGIS Online to view the data.json.
