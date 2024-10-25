@@ -1,11 +1,12 @@
-# Get Started
-  
+# Key Concepts
 * [Git basics](../wiki/Git-basics)
 * [JSON basics](../wiki/JSON-basics)
-* [Understanding this repository](../wiki/Understanding-this-repo) 
+* [Understanding this repository](../wiki/Understanding-this-repo)
+* [Solution versioning](../wiki/Solution-versioning)
+
+# Get Started
 * [Install GitHub Desktop and clone repository](../wiki/Install-GitHub-Desktop-and-clone-repository)
 * [Create Solution Tools python environment](../wiki/Create-Solution-Tools-python-environment)
-* [Solution versioning](../wiki/Solution-versioning)
 
 # Workflows
 * [Create a new solution](../wiki/Create-a-new-solution)
