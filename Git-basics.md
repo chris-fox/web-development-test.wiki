@@ -1,38 +1,26 @@
 ## What is Git?
 Git is a free, open-source version control system that allows developers to track changes to their code over time. It's the most popular version control system in the world and is considered the modern standard for software development. Here are some features of Git: 
 
-* Distributed
-  * Each developer has a local copy of the project's codebase, which is a complete version control repository. This allows developers to work offline or remotely. 
-* Branching
-  * Developers can create copies of their source code, called branches, to work on in parallel. 
-* Merging
-  * Developers can combine the histories of two branches into one. 
-* Reverting
-  * Developers can easily undo changes and revert to an earlier version of the code. 
-* Pull requests
-  * Teams can use pull requests to collaborate on branches and review each other's code. 
+* **Distributed**: Each developer has a local copy of the project's codebase, which is a complete version control repository. This allows developers to work offline or remotely. 
+* **Branching**: Developers can create copies of their source code, called branches, to work on in parallel. 
+* **Merging**: Developers can combine the histories of two branches into one. 
+* **Reverting**: Developers can easily undo changes and revert to an earlier version of the code. 
+* **Pull requests**: Teams can use pull requests to collaborate on branches and review each other's code. 
 
 ## Git Terminology
 Understanding these terms will help you navigate and utilize Git effectively.
 
-* Repository (Repo)
-  * A storage space for your project, which can contain files, folders, and the entire history of changes.
-* Remote 
-  * A version of the repository that is hosted on the internet or another network.
-* Clone
-  * A copy of a repository that is downloaded to your local machine. This allows you to work on the project offline.
-* Commit
-  * A snapshot of your changes. Each commit has a unique ID and includes a message describing the changes.
-* Branch
-  * A parallel version of the repository. It allows you to work on different features or fixes without affecting the main codebase.
-* Merge
-  * The process of combining changes from different branches. This can create a new commit that includes changes from both branches.
-* Clone
-  * A copy of a repository that is downloaded to your local machine. This allows you to work on the project offline.
-* Pull
-  * Fetching changes from a remote repository and merging them into your local branch.
-* Push
-  * Sending your committed changes from your local repository to a remote repository.
+| Term | Description|
+| --------------- | --------------- |
+| Repository (Repo) | A storage space for your project, which can contain files, folders, and the entire history of changes. | 
+| Remote   | A version of the repository that is hosted on the internet or another network. | 
+| Clone    | A copy of a repository that is downloaded to your local machine. This allows you to work on the project offline. | 
+| Commit   | A snapshot of your changes. Each commit has a unique ID and includes a message describing the changes. | 
+| Branch   | A parallel version of the repository. It allows you to work on different features or fixes without affecting the main codebase. |
+| Merge    | The process of combining changes from different branches. This can create a new commit that includes changes from both branches. |
+| Clone    | A copy of a repository that is downloaded to your local machine. This allows you to work on the project offline. |
+| Pull     | Fetching changes from a remote repository and merging them into your local branch. |
+| Push     | Sending your committed changes from your local repository to a remote repository. |
 
 ## What is GitHub?
 GitHub is a web-based platform that allows developers to store, share, and collaborate on code. It uses Git software, providing the distributed version control of access control, bug tracking, software feature requests, task management, continuous integration, and wikis for every project.
