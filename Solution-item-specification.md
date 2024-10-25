@@ -105,36 +105,35 @@ The Solution item.json has some key properties that are used by the Solutions ap
 * **title**: The name of the solution.
 * **typeKeywords**: The five typeKeywords shown are required. solutionversion-X.X identifies the version of the solution. solutionid-XXXXX uniquely identifies the solution and is the same across different versions of the solution. This should be a 32 alphanumeric character string.
 
-* solutions  
-     * \<NAME OF SOLUTION>
-     * \<NAME OF SOLUTION>
-* templates
-     * CSV
-          * \<NAME OF CSV>
-          * \<NAME OF CSV>
-     * Dashboard
-          * \<NAME OF DASHBOARD>
-          * \<NAME OF DASHBOARD>
-     * Feature Service
-          * \<NAME OF FEATURE SERVICE>
-          * \<NAME OF FEATURE SERVICE>
-     * Form
-          * \<NAME OF FORM>
-          * \<NAME OF FORM>
-     * Group
-          * \<NAME OF GROUP>
-          * \<NAME OF GROUP>
-     * Microsoft Excel
-          * \<NAME OF EXCEL FILE>
-          * \<NAME OF EXCEL FILE>
-     * Microsoft Word
-          * \<NAME OF WORD FILE>
-          * \<NAME OF WORD FILE>
-     * Web Map
-          * \<NAME OF WEB MAP>
-          * \<NAME OF WEB MAP>
-     * Web Mapping Application
-          * \<NAME OF WEB MAPPING APPLICATION>
-          * \<NAME OF WEB MAPPING APPLICATION>
-  
-The template folders contain individual items organized by type that can be reused across multiple solutions. Each item has a release flag indicating whether it is part of a released solution. Released Items cannot be overwritten. 
+## Solution (Template) data example
+The Solution data.json has some key properties that are used by the Solutions app and must be included with each solution item. The example below provides all of these required properties and a description of each.
+
+### Example item.json
+```json
+{
+    "params": {
+        "wkid": {
+            "label": "Spatial Reference",
+            "valueType": "spatialReference",
+            "attributes": {
+                "required": "true"
+            }
+        }
+    },
+    "templates": [
+        {
+            "itemId": "4f05a4e158d44efcbc04e5e3ad1d5083",
+            "type": "Web Map",
+            "resources": [
+                "4f05a4e158d44efcbc04e5e3ad1d5083_info_dataz/WaterDistributionDataManager.ppkx.zip",
+                "4f05a4e158d44efcbc04e5e3ad1d5083_info_thumbnail/ago_downloaded.png"
+            ],
+            "dependencies": [],
+            "groups": [],
+            "data": { ... },
+            "item": { ... },
+            "properties": { ... }
+        },....
+    ]
+}
+```
