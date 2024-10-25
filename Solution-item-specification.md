@@ -1,4 +1,4 @@
-A Solution is an item type in ArcGIS Online and Enterprise. The item has two states which is defined by a typeKeyword on the item:
+A Solution is an item type in ArcGIS Online and Enterprise. The item has two states which is defined by a typeKeyword on the item
 
 ### Solution (Template)
 A Solution item with the typeKeyword of 'Template' can be used to deploy a solution to ArcGIS Online or Enterprise. 
