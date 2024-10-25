@@ -2,7 +2,7 @@
   
 * [Install GitHub Desktop and clone repository](../wiki/Install-GitHub-Desktop-and-clone-repository)
 * [Create Solution Tools python environment](../wiki/Create-Solution-Tools-python-environment)
-* [GitHub Basics](../wiki/GitHub-basics)
+* [Git Basics](../wiki/Git-basics)
 * [Gitflow for Solutions app](../wiki/Gitflow-for-Solutions-app)
 * [Solution versioning](../wiki/Solution-versioning)
 
