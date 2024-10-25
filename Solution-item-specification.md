@@ -8,11 +8,13 @@ A Solution item with the typeKeyword of 'Template' can be used to deploy a solut
 * The solution is authored from existing items
   * Once authored it is a snapshot of those items. 
   * Changes to the original items will not change the solution.
-* Solution stores the dependencies between items
+* the solution stores the dependencies between items
   * This is used to determine the order in which items should be created during deployment
 * Variables are used to support replacement during deployment
   * Item Ids, URLs, Item Extent, Org/Portal Properties
   * Optional variables allow advanced configuration options
+
+The Solutions app in ArcGIS Online and Enterprise queries a well-known group in ArcGIS Online for these solution (template) items and displays them to the user to deploy. This repo stores the definition of these solution items and we use tools to build them for each release.
 
 ### Solution (Deployed)
 A Solution item with the typeKeyword of 'Deployed' represents a solution that has been deployed to ArcGIS Online or Enterprise. 
@@ -21,12 +23,10 @@ A Solution item with the typeKeyword of 'Deployed' represents a solution that ha
 * A new solution (deployed) item is also created in the same folder
   * Stores a relationship to all items included in the solution
   * Stores the dependencies between items
-* Solution’s item details provides visual of items included and their dependencies
+* The solution’s item details page provides visual of items included and their dependencies
   * Allows quick access to individual items included in the Solution
 
-is comprised of one or more related items and groups that work together as part of a workflow. It can be deployed to create a copy of all the items and groups that make up the Solution.
 
-Before contributing to the Solution Items repository, it is important to understand how solutions are broken down and stored. Once downloaded, the ArcGIS Solutions Items are separated out into the following folders. 
 
 * solutions  
      * \<NAME OF SOLUTION>
