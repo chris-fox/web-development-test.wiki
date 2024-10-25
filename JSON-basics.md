@@ -1,14 +1,14 @@
 JSON (JavaScript Object Notation) is a lightweight data interchange format that is easy for humans to read and write and easy for machines to parse and generate. It is often used for transmitting data in web applications between a server and a client. Items in ArcGIS Online and ArcGIS Enterprise are primary stored as JSON and as a result the majority of the files in this repo are JSON. Understanding JSON will help you better understand how the items of a solution are defined and how they can be modified.
 
-## Key Features of JSON
+## Key features of JSON
 
 1. **Lightweight**: JSON is a simple text format that is easy to read and write.
 2. **Language Independent**: Although it is based on JavaScript, JSON is supported by many programming languages, including Python, Java, C#, and more.
 3. **Structured Data**: JSON allows you to represent complex data structures, including objects and arrays.
 
-## JSON Syntax
+## JSON syntax
 
-### Basic Structure
+### Basic structure
 
 - **Objects**: An unordered collection of key/value pairs enclosed in curly braces `{}`.
 - **Arrays**: An ordered list of values enclosed in square brackets `[]`.
@@ -28,7 +28,7 @@ JSON (JavaScript Object Notation) is a lightweight data interchange format that 
   }
 }
 ```
-### Explanation of the Example
+### Explanation of the example
 * **Key/Value Pairs**: Each key is a string followed by a colon and then the value. For example, "name": "John Doe".
 * **Data Types**: JSON supports several data types:
   * **String**: Text enclosed in double quotes.
@@ -41,7 +41,7 @@ JSON (JavaScript Object Notation) is a lightweight data interchange format that 
 
 Items in ArcGIS Online and ArcGIS Enterprise are primary stored as JSON. Each item has an item.json file which stores properties about the item including the item id, type, title, description and tags. When you make changes on the item details page it writes this information to the item.json. 
 
-### Example JSON Representation of an Item
+### Example JSON representation of an item
 Below is an abbreviated example of the item.json of the [Topographic Web Map](https://www.arcgis.com/home/item.html?id=67372ff42cd145319639a99152b15bc3) from the Living Atlas in ArcGIS Online. You can also view [item.json](https://www.arcgis.com/sharing/rest/content/items/67372ff42cd145319639a99152b15bc3/item?f=pjson) for an item in the browser. You can replace the item id in the url for any public item in ArcGIS Online to view the item.json.
 
 ```json
@@ -68,7 +68,7 @@ Below is an abbreviated example of the item.json of the [Topographic Web Map](ht
 }
 ```
 
-### Explanation of the Example
+### Explanation of the example
 
 1. **id**: A unique identifier for the item.
 2. **title**: The title or name of the item.
