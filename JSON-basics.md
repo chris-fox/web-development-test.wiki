@@ -1,4 +1,4 @@
-JSON (JavaScript Object Notation) is a lightweight data interchange format that is easy for humans to read and write and easy for machines to parse and generate. It is often used for transmitting data in web applications between a server and a client. Items in ArcGIS Online and Enterprise are defined primarily using JSON and as a result the majority of the files in this repo are JSON. Understanding JSON will help you better work  
+JSON (JavaScript Object Notation) is a lightweight data interchange format that is easy for humans to read and write and easy for machines to parse and generate. It is often used for transmitting data in web applications between a server and a client. Items in ArcGIS Online and Enterprise are defined primarily using JSON and as a result the majority of the files in this repo are JSON. Understanding JSON will help you better understand how the items of a solution are defined and how they can be modified.
 
 ## Key Features of JSON
 
@@ -57,6 +57,7 @@ Items in ArcGIS Online and ArcGIS Enterprise are primary defined using JSON. Eac
   "access": "public",
   "licenseInfo": "CC BY-SA 4.0"
 }
+```
 
 Items may also include a data.json file. An Item's data.json stores the properties, settings or configurations of the item. For example in a Web Map the data.json stores the definition of the layers in the web map including things like the symbology, pop-ups, labels, etc. When you make changes to the web map via the MapViewer it is stored in the data.json. Other common item types that have data.json for storing their configurations include Dashboards, Web Experiences, Instant Apps, Hub Sites, and Hosted Feature Layers.
 
