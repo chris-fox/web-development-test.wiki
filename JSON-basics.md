@@ -28,6 +28,14 @@ JSON (JavaScript Object Notation) is a lightweight data interchange format that 
   }
 }
 ```
+### Explanation of the Example
+* **Key/Value Pairs**: Each key is a string followed by a colon and then the value. For example, "name": "John Doe".
+* **Data Types**: JSON supports several data types:
+  * **String**: Text enclosed in double quotes.
+  * **Number**: Numeric values (integer or floating-point).
+  * **Boolean**: true or false.
+  * **Array**: A list of values (e.g., ["Math", "Science"]).
+  * **Object**: A nested JSON object (e.g., "address": { ... }).
 
 ## JSON in ArcGIS Online and Enterprise
 
