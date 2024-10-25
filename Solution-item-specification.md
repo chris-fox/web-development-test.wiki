@@ -26,7 +26,97 @@ A Solution item with the typeKeyword of 'Deployed' represents a solution that ha
 * The solution’s item details page provides visual of items included and their dependencies
   * Allows quick access to individual items included in the Solution
 
+## Solution (Template) item example
 
+
+### Example item.json
+
+{
+    "appCategories": [],
+    "banner": null,
+    "categories": [
+        "/Categories/Public Safety/Emergency Management",
+        "/Categories/State and Local Government/Planning and Development",
+        "/Categories/State and Local Government/Emergency Management",
+        "/Categories/AEC",
+        "/Categories/Airports, Ports, and Rails",
+        "/Categories/State and Local Government/Airports"
+    ],
+    "culture": "en-us",
+    "description": "It provides a series of workflows that streamline the creation and maintenance of 3D buildings and 3D content that supports diverse information needs. This optimized approach allows organizations to leverage existing data (for example, lidar, building footprints, integrated meshes) and generate 3D visualizations that increase understanding and community engagement. 3D Basemaps is typically implemented by planning departments, emergency management agencies, and GIS departments that want to use 3D to visualize the built environment.<br /><br />The 3D Buildings solution delivers a set of capabilities that help you leverage existing data (for example, lidar, building footprints), develop a standard set of 3D layers and visualize your community in an immersive way.<br /><br /><a href='[[https://doc.arcgis.com/en/arcgis-solutions/latest/reference/introduction-to-3d-buildings.htm||https://doc.arcgis.com/en/arcgis-solutions/11.4/reference/introduction-to-3d-buildings.htm]]' target='_blank' rel='nofollow ugc noopener noreferrer'>Learn more</a>",
+    "documentation": null,
+    "extent": [],
+    "groupDesignations": null,
+    "industries": [],
+    "languages": [],
+    "listed": false,
+    "name": null,
+    "properties": {
+        "schemaVersion": 3,
+        "learnMoreUrl": "[[https://doc.arcgis.com/en/arcgis-solutions/latest/reference/introduction-to-3d-buildings.htm||https://doc.arcgis.com/en/arcgis-solutions/11.4/reference/introduction-to-3d-buildings.htm]]",
+        "preview": [
+            {
+                "name": "1_2b9gkeu1",
+                "format": "kaltura"
+            },
+            {
+                "name": "Slide1.JPG",
+                "format": "image",
+                "alt": "3D Buildings"
+            },
+            {
+                "name": "Slide2.JPG",
+                "format": "image",
+                "alt": "3D Buildings"
+            },
+            {
+                "name": "Slide3.JPG",
+                "format": "image",
+                "alt": "3D Buildings"
+            },
+            {
+                "name": "Slide4.JPG",
+                "format": "image",
+                "alt": "3D Buildings"
+            },
+            {
+                "name": "Slide5.JPG",
+                "format": "image",
+                "alt": "3D Buildings"
+            },
+            {
+                "name": "Slide6.JPG",
+                "format": "image",
+                "alt": "3D Buildings"
+            }
+        ],
+        "relatedSolutions": [
+            "vrrh5yvnj1b8ba2tkfab6kf36c2t18np",
+            "57ca09pav1sph8ygf4g3qxxq5lgqst34",
+            "p5rlc5t1j3pq9gldduebe1p8jxfyseef"
+        ]
+    },
+    "proxyFilter": null,
+    "screenshots": [],
+    "snippet": "3D Buildings can be used to author and maintain 3D buildings and 3D content for an organization.",
+    "spatialReference": null,
+    "tags": [
+        "Lidar",
+        "Buildings",
+        "3D",
+        "3D City",
+        "ArcGIS Solutions",
+        "Floors"
+    ],
+    "title": "3D Buildings",
+    "type": "Solution",
+    "typeKeywords": [
+        "Solution",
+        "solutionid-zdtg6flcy34cvv35aayvpfg9j2one6ex",
+        "solutionversion-1.1",
+        "Template",
+        "ArcGIS Solution"
+    ],
 
 * solutions  
      * \<NAME OF SOLUTION>
