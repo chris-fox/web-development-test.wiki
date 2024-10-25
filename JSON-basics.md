@@ -49,7 +49,7 @@ Items in ArcGIS Online and ArcGIS Enterprise are primary defined using JSON. Eac
   "title": "Topographic",
   "type": "Web Map",
   "owner": "esri",
-  "tags": ["map", "sample", "demo"],
+  "tags": ["basemap", "esri_basemap", "vector", "topographic", "hillshade", "relief", "esri_vector"],
   "thumbnail": "thumbnail/Topographic_600x400_thumb.jpg",
   "extent": [
     [
@@ -66,6 +66,19 @@ Items in ArcGIS Online and ArcGIS Enterprise are primary defined using JSON. Eac
   "description": "This web map provides a detailed vector basemap for the world symbolized with a classic Esri topographic map style including a shaded relief layer for added context.  The web map is very similar in content and style to the popular <a href='https://goto.arcgisonline.com/maps/World_Topo_Map' rel='nofollow ugc' target='_blank'>World Topographic Map<\/a>, which is delivered as a tile layer with raster fused map cache."
 }
 ```
+### Explanation of the JSON Structure
+
+1. **id**: A unique identifier for the item.
+2. **title**: The title or name of the item.
+3. **type**: The type of item (e.g., Web Map, Feature Service).
+5. **owner**: The username of the item owner.
+8. **tags**: Keywords or tags associated with the item.
+9. **thumbnail**: The URL to the thumbnail image of the item.
+10. **extent**: The geographic extent or bounding box of the item.
+12. **access**: The access level of the item (public, private, shared).
+13. **snippet**: Information about the usage license of the item.
+14. **description**: Indicates if the item belongs to an organization.
+
 
 Items may also include a data.json file. An Item's data.json stores the properties, settings or configurations of the item. For example in a Web Map the data.json stores the definition of the layers in the web map including things like the symbology, pop-ups, labels, etc. When you make changes to the web map via the MapViewer it is stored in the data.json. Other common item types that have data.json for storing their configurations include Dashboards, Web Experiences, Instant Apps, Hub Sites, and Hosted Feature Layers.
 
