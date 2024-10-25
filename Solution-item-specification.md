@@ -1,16 +1,20 @@
 A Solution is an item type in ArcGIS Online and Enterprise. The item has two states which is defined by a typeKeyword on the item:
 
 ### Solution (Template)
-* A Solution template contains the definition of all the items shipped with the Solution
-  * Item details, data, thumbnail and other item resources 
-* Template is authored from live items
-  * Once authored it is a snapshot of those items. Changes to the original items will not change the template.
-* Template stores dependencies between items
-* Uses variables to support replacement during deployment
+A Solution item with the typeKeyword of 'Template' can be used to deploy a solution to ArcGIS Online or Enterprise. 
+
+* The solution contains the definition of all the items and groups included in the Solution.
+  * This include the item details, data, thumbnail and other resources 
+* The solution is authored from existing items
+  * Once authored it is a snapshot of those items. 
+  * Changes to the original items will not change the solution.
+* Solution stores the dependencies between items
+  * This is used to determine the order in which items should be created during deployment
+* Variables are used to support replacement during deployment
   * Item Ids, URLs, Item Extent, Org/Portal Properties
   * Optional variables allow advanced configuration options
 
-### Deployed
+### Solution (Deployed)
 * During deployment all items defined in the template are created in user’s content under a new folder
 * A new solution item is also created in the same folder
   * Stores a relationship to all items included in the solution
