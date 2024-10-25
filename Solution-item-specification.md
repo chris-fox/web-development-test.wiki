@@ -91,16 +91,18 @@ The Solution item.json has some key properties that are used by the Solutions ap
 
 ### Description of properties
 
-* **categories**: Defines the industry/domain the solution displays under when filtering within the Solutions app
-* **description**: More detailed and comprehensive explanation of the item. This is should also include a Learn More hyperlink
-* **properties**: The type of item (e.g., Web Map, Feature Service).
+* **categories**: Defines the industry/domain the solution displays under when filtering within the Solutions app.
+* **description**: More detailed and comprehensive explanation of the solution. This is the additional paragraphs within the solution overview.
+* **properties**: An object containing miscellaneous properties for the solution.
   * **learnMoreUrl**: The link to the help documentation for the solution. To support Online and Enterprise, both links are included inside double brackets `[[ ]]` and separated by a double pipe `||`. The link to the left of the double pipe `||` is the Online help link and the link to the right is the Enterprise help link.
   * **preview**: An array of objects defining videos or images displayed within the Solution app modal dialog.
-    * **preview**: An array of objects defining videos or images displayed within the Solution app modal dialog.
+    * **name**: The name of the image resource on the solution or the unique id of the kaltura video.
+    * **format**: Determines if the preview is an image or video. Valid values are 'image' or 'kaltura'.
+    * **alt**: A written description of an image that conveys its meaning and context. Valid for format of 'image'.
   * **relatedSolutions**: The URL to the thumbnail image of the item.
-* **snippet**: The geographic extent or bounding box of the item.
+* **snippet**: Brief summary or teaser text of the solution. This is the first paragraph in the solution overview.
 * **tags**: Keywords or tags associated with the solution. Provide good tags to help the item be more discoverable via search within the app
-* **title**: The name of the solution
+* **title**: The name of the solution.
 * **typeKeywords**: The five listed typeKeywords are required. solutionversion-X.X identifies the version of the solution. solutionid-XXXXX uniquely identifies the solution and is the same across different versions of the solution. This should be a 32 alphanumeric character string.
 
 * solutions  
