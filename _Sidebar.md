@@ -9,7 +9,13 @@
 * [Create Solution Tools python environment](../wiki/Create-Solution-Tools-python-environment)
 
 # Workflows
-* [Create a new solution](../wiki/Create-a-new-solution)
+<details>
+   <summary>Create a new solution</summary>
+
+1. [Create a new solution](../wiki/Create-a-new-solution)
+1. [Create a new solution](../wiki/Create-a-new-solution)
+</details>
+
 * [Create a new solution that reuses existing content](../wiki/Create-a-new-solution-that-reuses-existing-content)
 * [Update an existing solution](../wiki/Update-an-existing-solution)
 * [Update an existing solution that updates shared items](../wiki/Update-an-existing-solution-that-updates-shared-items)
