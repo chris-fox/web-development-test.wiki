@@ -15,7 +15,7 @@ A Solution item with the typeKeyword of 'Template' can be used to deploy a solut
   * Optional variables allow advanced configuration options
 
 ### Solution (Deployed)
-A Solution item with the typeKeyword of 'Deployed' represents a solution that has been deploy a solution to ArcGIS Online or Enterprise. 
+A Solution item with the typeKeyword of 'Deployed' represents a solution that has been deployed to ArcGIS Online or Enterprise. 
 
 * During deployment all items defined in the solution (template) are created in user’s content under a new folder
 * A new solution (deployed) item is also created in the same folder
