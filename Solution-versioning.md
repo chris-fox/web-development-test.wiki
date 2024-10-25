@@ -1,4 +1,4 @@
-ArcGIS Solutions releases follow a [semantic versioning](https://links.esri.com/semver) specification. This specification defines versions according to a major.minor scheme and sets expectations so you can mitigate risk, avoid business disruptions, and plan a smooth upgrade process when necessary.
+ArcGIS Solution releases follow a [semantic versioning](https://links.esri.com/semver) specification. This specification defines versions according to a major.minor scheme and sets expectations so you can mitigate risk, avoid business disruptions, and plan a smooth upgrade process when necessary.
 
 When you sign in and deploy a major or minor version, a new folder will be created in your organization under My Content. Any new or updated items will be placed in the folder. Existing items will not be updated or deleted.
 
