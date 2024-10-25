@@ -68,7 +68,7 @@ Below is an abbreviated example of the item.json of The Topographic Web Map from
 }
 ```
 
-### Explanation of Example
+### Explanation of the Example
 
 1. **id**: A unique identifier for the item.
 2. **title**: The title or name of the item.
