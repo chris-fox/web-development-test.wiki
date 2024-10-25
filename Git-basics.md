@@ -25,15 +25,15 @@ Understanding these terms will help you navigate and utilize Git effectively.
 ## What is GitHub?
 GitHub is a web-based platform that allows developers to store, share, and collaborate on code. It uses Git software, providing the distributed version control of access control, bug tracking, software feature requests, task management, continuous integration, and wikis for every project.
 
+## What is GitHub Desktop?
+GitHub Desktop is a graphical user interface (GUI) application that simplifies the process of using Git and GitHub for version control. It is designed to make it easier for developers to manage their repositories without needing to use command-line tools. We will use GitHub Desktop in the workflows described in this wiki.
+
 ## Github.com vs Devtopia
 * [Github.com](https://github.com/) is the cloud/SAS implementation of Github. We have 2 organizations on Github.com.
   * [Esri](https://github.com/Esri/): Intended for public repositories.
   * [ArcGIS](https://github.com/arcgis/): Intended for private repositories.
 * [Devtopia](https://devtopia.esri.com/) is our implementation of Github Enterprise.
   * Managed by Esri and updated regularly.
-
-## What is GitHub Desktop?
-GitHub Desktop is a graphical user interface (GUI) application that simplifies the process of using Git and GitHub for version control. It is designed to make it easier for developers to manage their repositories without needing to use command-line tools. We will use GitHub Desktop in the workflows described in this wiki.
 
 ## Basic Git workflow using GitHub Desktop
 A basic Git workflow is a process that developers follow to manage changes in their codebase using Git. We use this workflow the majority of time when making changes to our solution items. The rest of the wiki will go into more details on each step but this is intended to give at a high level the process for making changes in the repo.
