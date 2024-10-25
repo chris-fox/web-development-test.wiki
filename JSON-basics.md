@@ -39,9 +39,10 @@ JSON (JavaScript Object Notation) is a lightweight data interchange format that 
 
 ## JSON in ArcGIS Online and Enterprise
 
-Items in ArcGIS Online and ArcGIS Enterprise are primary defined using JSON. Each item has an item.json which stores properties about the item including the item id, type, title, description and tags. When you make changes in the item details page it writes this information to the item.json. 
+Items in ArcGIS Online and ArcGIS Enterprise are primary defined using JSON. Each item has an item.json which stores properties about the item including the item id, type, title, description and tags. When you make changes on the item details page it writes this information to the item.json. 
 
 ### Example JSON Representation of an ArcGIS Online Item
+Below is an abbreviated example of the item.json of The Topographic Web Map from the Living Atlas in ArcGIS Online. You can view the [full item.json here](https://www.arcgis.com/sharing/rest/content/items/67372ff42cd145319639a99152b15bc3/data?f=pjson). You can also replace the item id of your item in the url to view its item.json.
 
 ```json
 {
@@ -66,6 +67,7 @@ Items in ArcGIS Online and ArcGIS Enterprise are primary defined using JSON. Eac
   "description": "This web map provides a detailed vector basemap for the world symbolized with a classic Esri topographic map style including a shaded relief layer for added context.  The web map is very similar in content and style to the popular <a href='https://goto.arcgisonline.com/maps/World_Topo_Map' rel='nofollow ugc' target='_blank'>World Topographic Map<\/a>, which is delivered as a tile layer with raster fused map cache."
 }
 ```
+
 ### Explanation of the JSON Structure
 
 1. **id**: A unique identifier for the item.
@@ -76,8 +78,8 @@ Items in ArcGIS Online and ArcGIS Enterprise are primary defined using JSON. Eac
 9. **thumbnail**: The URL to the thumbnail image of the item.
 10. **extent**: The geographic extent or bounding box of the item.
 12. **access**: The access level of the item (public, private, shared).
-13. **snippet**: Information about the usage license of the item.
-14. **description**: Indicates if the item belongs to an organization.
+13. **snippet**: Brief summary or teaser text of the item.
+14. **description**: More detailed and comprehensive explanation of the item.
 
 
 Items may also include a data.json file. An Item's data.json stores the properties, settings or configurations of the item. For example in a Web Map the data.json stores the definition of the layers in the web map including things like the symbology, pop-ups, labels, etc. When you make changes to the web map via the MapViewer it is stored in the data.json. Other common item types that have data.json for storing their configurations include Dashboards, Web Experiences, Instant Apps, Hub Sites, and Hosted Feature Layers.
