@@ -30,7 +30,7 @@ A Solution item with the typeKeyword of 'Deployed' represents a solution that ha
 
 
 ### Example item.json
-
+```json
 {
     "appCategories": [],
     "banner": null,
@@ -116,7 +116,9 @@ A Solution item with the typeKeyword of 'Deployed' represents a solution that ha
         "solutionversion-1.1",
         "Template",
         "ArcGIS Solution"
-    ],
+    ]
+}
+```
 
 * solutions  
      * \<NAME OF SOLUTION>
