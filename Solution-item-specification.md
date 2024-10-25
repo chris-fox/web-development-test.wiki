@@ -15,8 +15,8 @@ A Solution item with the typeKeyword of 'Template' can be used to deploy a solut
   * Optional variables allow advanced configuration options
 
 ### Solution (Deployed)
-* During deployment all items defined in the template are created in user’s content under a new folder
-* A new solution item is also created in the same folder
+* During deployment all items defined in the solution (template) are created in user’s content under a new folder
+* A new solution (deployed) item is also created in the same folder
   * Stores a relationship to all items included in the solution
   * Stores the dependencies between items
 * Solution’s item details provides visual of items included and their dependencies
