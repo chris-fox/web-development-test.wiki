@@ -41,7 +41,7 @@ JSON (JavaScript Object Notation) is a lightweight data interchange format that 
 
 Items in ArcGIS Online and ArcGIS Enterprise are primary stored as JSON. Each item has an item.json file which stores properties about the item including the item id, type, title, description and tags. When you make changes on the item details page it writes this information to the item.json. 
 
-### Example JSON Representation of an ArcGIS Online Item
+### Example JSON Representation of an Item
 Below is an abbreviated example of the item.json of The Topographic Web Map from the Living Atlas in ArcGIS Online. You can also view [item.json](https://www.arcgis.com/sharing/rest/content/items/67372ff42cd145319639a99152b15bc3/item?f=pjson) for an item in the browser. You can replace the item id in the url for any public item in ArcGIS Online to view the item.json.
 
 ```json
@@ -68,7 +68,7 @@ Below is an abbreviated example of the item.json of The Topographic Web Map from
 }
 ```
 
-### Explanation of the JSON Structure
+### Explanation of Example
 
 1. **id**: A unique identifier for the item.
 2. **title**: The title or name of the item.
