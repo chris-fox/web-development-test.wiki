@@ -103,7 +103,7 @@ The Solution item.json has some key properties that are used by the Solutions ap
 * **snippet**: Brief summary or teaser text of the solution. This is the first paragraph in the solution overview.
 * **tags**: Keywords or tags associated with the solution. Provide good tags to help the item be more discoverable via search within the app
 * **title**: The name of the solution.
-* **typeKeywords**: The five listed typeKeywords are required. solutionversion-X.X identifies the version of the solution. solutionid-XXXXX uniquely identifies the solution and is the same across different versions of the solution. This should be a 32 alphanumeric character string.
+* **typeKeywords**: The five typeKeywords shown are required. solutionversion-X.X identifies the version of the solution. solutionid-XXXXX uniquely identifies the solution and is the same across different versions of the solution. This should be a 32 alphanumeric character string.
 
 * solutions  
      * \<NAME OF SOLUTION>
