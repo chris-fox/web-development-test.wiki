@@ -45,25 +45,25 @@ Items in ArcGIS Online and ArcGIS Enterprise are primary defined using JSON. Eac
 
 ```json
 {
-  "id": "a1b2c3d4e5f6g7h8i9",
-  "title": "Sample Map",
+  "id": "67372ff42cd145319639a99152b15bc3",
+  "title": "Topographic",
   "type": "Web Map",
-  "url": "https://www.arcgis.com/home/webmap/viewer.html?webmap=a1b2c3d4e5f6g7h8i9",
-  "owner": "john_doe",
+  "owner": "esri",
   "tags": ["map", "sample", "demo"],
-  "thumbnail": "https://www.arcgis.com/thumbnail/sample-map.jpg",
-  "extent": {
-    "xmin": -117.24,
-    "ymin": 32.74,
-    "xmax": -117.10,
-    "ymax": 32.90
-  },
-  "spatialReference": {
-    "wkid": 4326,
-    "latestWkid": 4326
-  },
+  "thumbnail": "thumbnail/Topographic_600x400_thumb.jpg",
+  "extent": [
+    [
+      -158.6953,
+      1.2855
+    ],
+    [
+      71.9296,
+      77.2084
+    ]
+  ],
   "access": "public",
-  "licenseInfo": "CC BY-SA 4.0"
+  "snippet": "This web map provides a detailed vector basemap for the world featuring a classic Esri topographic map style including a relief map.",
+  "description": "This web map provides a detailed vector basemap for the world symbolized with a classic Esri topographic map style including a shaded relief layer for added context.  The web map is very similar in content and style to the popular <a href='https://goto.arcgisonline.com/maps/World_Topo_Map' rel='nofollow ugc' target='_blank'>World Topographic Map<\/a>, which is delivered as a tile layer with raster fused map cache."
 }
 ```
 
