@@ -12,6 +12,28 @@ Git is a free, open-source version control system that allows developers to trac
 * Pull requests
   * Teams can use pull requests to collaborate on branches and review each other's code. 
 
+## Git Terminology
+Understanding these terms will help you navigate and utilize Git effectively.
+
+* Repository (Repo)
+  * A storage space for your project, which can contain files, folders, and the entire history of changes.
+* Remote 
+  * A version of the repository that is hosted on the internet or another network.
+* Clone
+  * A copy of a repository that is downloaded to your local machine. This allows you to work on the project offline.
+* Commit
+  * A snapshot of your changes. Each commit has a unique ID and includes a message describing the changes.
+* Branch
+  * A parallel version of the repository. It allows you to work on different features or fixes without affecting the main codebase.
+* Merge
+  * The process of combining changes from different branches. This can create a new commit that includes changes from both branches.
+* Clone
+  * A copy of a repository that is downloaded to your local machine. This allows you to work on the project offline.
+* Pull
+  * Fetching changes from a remote repository and merging them into your local branch.
+* Push
+  * Sending your committed changes from your local repository to a remote repository.
+
 ## What is GitHub?
 GitHub is a web-based platform that allows developers to store, share, and collaborate on code. It uses Git software, providing the distributed version control of access control, bug tracking, software feature requests, task management, continuous integration, and wikis for every project.
 
