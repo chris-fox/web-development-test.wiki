@@ -1,7 +1,7 @@
 # Key Concepts
 * [Git basics](../wiki/Git-basics)
 * [JSON basics](../wiki/JSON-basics)
-* [Solution item specification](../wiki/Solution-item-specification)
+* [Solution item definition](../wiki/Solution-item-definition)
 * [Solution item versioning](../wiki/Solution-item-versioning)
 
 # Get Started
