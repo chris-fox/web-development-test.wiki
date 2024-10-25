@@ -1,8 +1,8 @@
 # Key Concepts
 * [Git basics](../wiki/Git-basics)
 * [JSON basics](../wiki/JSON-basics)
-* [Understanding this repository](../wiki/Understanding-this-repo)
-* [Solution versioning](../wiki/Solution-versioning)
+* [Solution item specification](../wiki/Solution-item-specification)
+* [Solution item versioning](../wiki/Solution-item-versioning)
 
 # Get Started
 * [Install GitHub Desktop and clone repository](../wiki/Install-GitHub-Desktop-and-clone-repository)
