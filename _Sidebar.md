@@ -4,7 +4,7 @@
 * [Create Solution Tools python environment](../wiki/Create-Solution-Tools-python-environment)
 * [GitHub Basics](../wiki/GitHub-basics)
 * [Gitflow for Solutions app](../wiki/Gitflow-for-Solutions-app)
-* [Releases and updates](../wiki/Releases-and-updates)
+* [Solution versioning](../wiki/Solution-versioning)
 
 # Workflows
 * [Create a new solution](../wiki/Create-a-new-solution)
