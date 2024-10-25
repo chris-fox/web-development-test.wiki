@@ -14,7 +14,7 @@ A Solution item with the typeKeyword of 'Template' can be used to deploy a solut
   * Item Ids, URLs, Item Extent, Org/Portal Properties
   * Optional variables allow advanced configuration options
 
-The Solutions app in ArcGIS Online and Enterprise queries a well-known group in ArcGIS Online for these solution (template) items and displays them to the user to deploy. This repo stores the definition of these solution items and we use tools to build them for each release.
+The Solutions app in ArcGIS Online and Enterprise queries a well-known group in ArcGIS Online for these solution (template) items and displays them to the user to deploy. This repo stores the definition of these solution items and we use tools in the repo to build them for each release.
 
 ### Solution (Deployed)
 A Solution item with the typeKeyword of 'Deployed' represents a solution that has been deployed to ArcGIS Online or Enterprise. 
