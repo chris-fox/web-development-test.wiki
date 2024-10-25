@@ -27,7 +27,7 @@ A Solution item with the typeKeyword of 'Deployed' represents a solution that ha
   * Allows quick access to individual items included in the Solution
 
 ## Solution (Template) item example
-
+The Solution item.json has some key properties that are used by the Solutions app and must be included with each solution item. The example below provides all of these required properties and a description of each.
 
 ### Example item.json
 ```json
@@ -36,7 +36,8 @@ A Solution item with the typeKeyword of 'Deployed' represents a solution that ha
         "/Categories/Public Safety/Emergency Management",
         "/Categories/State and Local Government/Planning and Development",
         "/Categories/State and Local Government/Emergency Management",
-        "/Categories/AEC"
+        "/Categories/AEC",
+        "/Categories/New Release",
     ],
     "description": "It provides a series of workflows that streamline the creation and maintenance of 3D buildings and 3D content that supports diverse information needs. This optimized approach allows organizations to leverage existing data (for example, lidar, building footprints, integrated meshes) and generate 3D visualizations that increase understanding and community engagement. 3D Basemaps is typically implemented by planning departments, emergency management agencies, and GIS departments that want to use 3D to visualize the built environment.<br /><br />The 3D Buildings solution delivers a set of capabilities that help you leverage existing data (for example, lidar, building footprints), develop a standard set of 3D layers and visualize your community in an immersive way.<br /><br /><a href='[[https://doc.arcgis.com/en/arcgis-solutions/latest/reference/introduction-to-3d-buildings.htm||https://doc.arcgis.com/en/arcgis-solutions/11.4/reference/introduction-to-3d-buildings.htm]]' target='_blank' rel='nofollow ugc noopener noreferrer'>Learn more</a>",
     "properties": {
@@ -78,7 +79,6 @@ A Solution item with the typeKeyword of 'Deployed' represents a solution that ha
         "Floors"
     ],
     "title": "3D Buildings",
-    "type": "Solution",
     "typeKeywords": [
         "Solution",
         "solutionid-zdtg6flcy34cvv35aayvpfg9j2one6ex",
@@ -88,6 +88,20 @@ A Solution item with the typeKeyword of 'Deployed' represents a solution that ha
     ]
 }
 ```
+
+### Description of properties
+
+* **categories**: Defines the industry/domain the solution displays under when filtering within the Solutions app
+* **description**: More detailed and comprehensive explanation of the item. This is should also include a Learn More hyperlink
+* **properties**: The type of item (e.g., Web Map, Feature Service).
+  * **learnMoreUrl**: The link to the help documentation for the solution. To support Online and Enterprise, both links are included inside double brackets `[[ ]]` and separated by a double pipe `||`. The link to the left of the double pipe `||` is the Online help link and the link to the right is the Enterprise help link.
+  * **preview**: An array of objects defining videos or images displayed within the Solution app modal dialog.
+    * **preview**: An array of objects defining videos or images displayed within the Solution app modal dialog.
+  * **relatedSolutions**: The URL to the thumbnail image of the item.
+* **snippet**: The geographic extent or bounding box of the item.
+* **tags**: Keywords or tags associated with the solution. Provide good tags to help the item be more discoverable via search within the app
+* **title**: The name of the solution
+* **typeKeywords**: The five listed typeKeywords are required. solutionversion-X.X identifies the version of the solution. solutionid-XXXXX uniquely identifies the solution and is the same across different versions of the solution. This should be a 32 alphanumeric character string.
 
 * solutions  
      * \<NAME OF SOLUTION>
