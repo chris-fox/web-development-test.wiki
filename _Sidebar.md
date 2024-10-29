@@ -15,9 +15,11 @@
 1. [Create a new solution](../wiki/Create-a-new-solution)
 </details>
 
-* [Create a new solution that reuses existing content](../wiki/Create-a-new-solution-that-reuses-existing-content)
-* [Update an existing solution](../wiki/Update-an-existing-solution)
-* [Update an existing solution that updates shared items](../wiki/Update-an-existing-solution-that-updates-shared-items)
+### Create a new solution that reuses existing content
+
+1. [Create a new solution that reuses existing content](../wiki/Create-a-new-solution-that-reuses-existing-content)
+1. [Update an existing solution](../wiki/Update-an-existing-solution)
+1. [Update an existing solution that updates shared items](../wiki/Update-an-existing-solution-that-updates-shared-items)
 
 </details>
 
