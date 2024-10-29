@@ -9,8 +9,7 @@
 * [Create Solution Tools python environment](../wiki/Create-Solution-Tools-python-environment)
 
 # Workflows
-<details>
-   <summary>Create a new solution</summary>
+## Create a new solution
 
 1. [Create a new solution](../wiki/Create-a-new-solution)
 1. [Create a new solution](../wiki/Create-a-new-solution)
