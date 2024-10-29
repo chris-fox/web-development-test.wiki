@@ -32,7 +32,7 @@ When you create a solution item it is a snapshot of those items when the solutio
 
    > This will open the My Templates page and a progressor will display on the card as the solution item is being created. When it finishes you should receive a message that the solution was successfully created. If it fails, ensure all the correct items were shared with the group and you own all the items or are an admin in the organization. If it is still failing log a new [Troubleshooting Assistance](https://devtopia.esri.com/WebGIS/solutions-development-support/issues/new/choose) issue in the solutions-development-support repo.
 
-1. Click the completes solution card to open the new Solution item details page in your org.
+1. Click the solution card to open the Solution item details page in your org.
 
 1. On the item details page verify all the items associated with the Solution appear under the Solution Contents.
 
