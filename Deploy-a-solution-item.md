@@ -40,9 +40,9 @@ Solutions authored in ArcGIS Online can have feature services with mixed case fi
 
 1. Click **Actively Updated** > **Large VM Based Environments** for environments with the latest version of Enterprise or **Previous Versions** > _Version Number_ for a previous version of Enterprise.
 
-1. The page displays a table listing all the portals available for Windows and Linux. The Last Updated column displays the date the machine was updated, the Build column displays the build of Enterprise, and the Authentication column displays the type of Authentication supported.
+1. The page displays a table listing all the portals available for Windows and Linux.
 
-   > To deploy a solution to Enterprise using the the [Deploy a Solution](https://solutionstest.geocloud.com/solution.js/demos/deploySolution/dist/) demo app the portal will need to support Built-In authentication. Select an environment with Built-In authentication.
+   > The Last Updated column displays the date the machine was updated, the Build column displays the build of Enterprise, and the Authentication column displays the type of Authentication supported. To deploy a solution to Enterprise using the the [Deploy a Solution](https://solutionstest.geocloud.com/solution.js/demos/deploySolution/dist/) demo app the portal will need to support Built-In authentication. Select an environment with Built-In authentication.
 
 1. Go to one of the Portals by clicking the link in the Portal column.
    
