@@ -49,7 +49,7 @@ When deploying a solution it is possible to prompt a user to specify the spatial
 
 1. Toggle on **Enable spatial reference parameter**
 
-1. Toggle on one or more services to enable.
+1. Toggle on one or more services.
 
    > Feature services that are enabled will have the user selected spatial reference applied during deployment. Feature services that are not selected will keep the originally defined spatial reference. This is important because some services should not have a custom spatial reference applied, for example Workforce Assignment services and other services may just not make sense to be in a local coordinate system.
 
