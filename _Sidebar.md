@@ -11,7 +11,7 @@
 # Workflows
 ### Create a new solution
 
-1. [Create a new solution](../wiki/Create-a-new-solution)
+1. [Create a solution item](../wiki/Create-a-solution-item)
 1. [Create a new solution](../wiki/Create-a-new-solution)
 </details>
 
