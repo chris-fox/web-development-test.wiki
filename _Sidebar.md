@@ -14,7 +14,7 @@
 
 1. [Create a solution item](../wiki/Create-a-solution-item)
 1. [Deploy a solution item](../wiki/Deploy-a-solution-item)
-</details>
+1. [Download a solution item](../wiki/Download-a-solution-item)
 
 ### Create a new solution that reuses existing content
 
