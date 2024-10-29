@@ -5,7 +5,7 @@ When you create a solution item it is a snapshot of those items when the solutio
 
    > We typically use the same text for the summary and description of an item. Follow the patterns used in other solutions for examples of how to document different item types. The same tags can be applied to all items within the solution. 
 
-* You don't need to update thumbnails. We will handle applying the default thumbnail for the item type when the solution is downloaded for check-in to the repo.
+* You don't need to update thumbnails. We will handle applying the default thumbnail for the item type when the solution is downloaded to your local repository.
 
 * Validate the editing permissions and field visibility on services and views are limited to the minimum that is necessary. 
 
