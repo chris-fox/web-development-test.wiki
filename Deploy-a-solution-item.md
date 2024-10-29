@@ -32,27 +32,34 @@ Once you have created your solution item either by using the [Create Solution](h
 1. Verify all items were created properly and the solution is functioning properly.
 
 ## Deploy a solution item in ArcGIS Enterprise
+Solutions authored in ArcGIS Online can have feature services with mixed case fields and different editor tracking and shape length and area fields. These service will fail when deployed to Enterprise. To handle this we have logic in our Download Solution tool to find these field references and swap them out with a variable that we can replace when creating a new solution item using the Upload Solution tool. This allows you to create an Enterprise compatible version of your solution. You can create an Enterprise compatiable version of the solution bydo this with the [Upload a Solution Item](https://devtopia.esri.com/WebGIS/solution-items/wiki/Upload-a-Solution-Item) workflow and selecting **Format Solution for Enterprise**
 
-In order to test a solution in ArcGIS Enterprise, you will first need to create an ArcGIS Enterprise version of your solution. You can do this with the [Upload a Solution Item](https://devtopia.esri.com/WebGIS/solution-items/wiki/Upload-a-Solution-Item) workflow and selecting "Format Solution for Enterprise"
+### Find an Enterprise Environment for testing
 
-If your solution contains an ArcGIS Hub site, this workflow will fail. Instead you will need to submit your solution item and wait for it to built for ArcGIS Enterprise by the automated tools. 
+1. In a browser go the [Enterprise Release Maintained Servers](https://rpublicservers.esri.com/) page.
 
-1. In a browser go the [Enterprise Release Maintained Servers](https://rpublicservers.esri.com/RagsQA.php) page.
-2. The page displays a table listing all the portals available for Windows and Linux. The LastUpdate column displays the date the machine was updated and the Comments column displays the build of Enterprise.
-3. Go to one of the Portals by clicking the link in the Portal column.
-   * Depending on the type of Authentication for the Portal, on the Portal home page it may have a link like "Click Here for a list of available premade users and licenses assigned". This can be used to find all the pre-configured usernames and passwords for the Portal.
-4. Login into the Portal
-5. In a new browser tab go the [Enterprise Certify](https://solutionstest.geocloud.com/enterprise-certify/deploySolution/) application. 
+1. Click **Actively Updated** > **Large VM Based Environments** for environments with the latest version of Enterprise or **Previous Versions** > _Version Number_ for a previous version of Enterprise.
 
-> Use the following settings to deploy the solution item  
-> 
-> **Credentials in source organization**: The credentials and portal url for the organization which contains the solution item formatted for ArcGIS Enterprise.  
-> **Enter a Solution ID**: The Item ID of the solution item formatted for ArcGIS Enterprise.  
-> **Credentials in destination organization**: The credentials and portal URL for the ArcGIS Enterprise portal you wish to deploy into.  
-> **Use Existing Items**: Enable this if testing a new version of a solution which will reuse content.  
-> **Custom Params**: If your solution requires a spatial reference to be set, put a json string in here to provide the spatial reference. 
+1. The page displays a table listing all the portals available for Windows and Linux. The Last Updated column displays the date the machine was updated, the Build column displays the build of Enterprise, and the Authentication column displays the type of Authentication supported.
 
+   > To deploy a solution to Enterprise using the the [Deploy a Solution](https://solutionstest.geocloud.com/solution.js/demos/deploySolution/dist/) demo app the portal will need to support Built-In authentication. Select an environment with Built-In authentication.
 
-![deploy ent](https://devtopia.esri.com/storage/user/897/files/6e4fb7a7-9f78-45a9-96ed-092e5a94c653)
+1. Go to one of the Portals by clicking the link in the Portal column.
+   
+   > Depending on the type of Authentication for the Portal, on the Portal home page it may have a link like "Click Here for a list of available pre made users". This can be used to find all the pre-configured usernames and passwords for the Portal.
 
-    
+1. Login into the Portal
+
+### Deploy a solution item
+
+1. Go the [Deploy a Solution](https://solutionstest.geocloud.com/solution.js/demos/deploySolution/dist/) demo app. 
+
+1. In the **Credentials in source organization** parameter provide the username, password and portal for the organization that owns your solution item. You can leave the portal property blank for ArcGIS Online.
+
+1. In the **Enter a Solution ID** parameter paste the item ID of your solution item.
+
+1. In the **Credentials in destination organization** parameter provide the username, password and portal for the Enterprise portal that you want to deploy the solution to.
+
+1. Optionally enable the **Use Existing Items** parameter if you want to test the behavior for reusing already deployed shared items. Most of the time you will leave this option disabled.
+
+1. Click **Deploy Solution(s)**.
