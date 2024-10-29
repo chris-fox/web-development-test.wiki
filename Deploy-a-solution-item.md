@@ -1,23 +1,35 @@
 Once you have created your solution item either by using the [Create Solution](https://solutionstest.geocloud.com/create) app or by using the Upload Solution tool from the solution-items repo you can deploy it to ArcGIS Online or ArcGIS Enterprise to verify all the items are created properly and behave as expected.
 
-> When deploying a solution item for testing it is recommended to deploy to a different organization than the organization that owns the original items used to author the solution. If you use the same organization it is possible that items you deploy look they are behaving correctly, when in reality they are still pointing to the original items used to deploy to the solution. When deploying to a different organization these resources are more likely to show as broken if this is the case.
+> When deploying a solution item for testing it is recommended to deploy to a different organization than the organization that owns the original items used to author the solution. This will help you identify any problems related to items still referencing the original items used in authoring the solution.
 
 ## Deploy a solution item in ArcGIS Online
-1. Login into the organization with your solution item and share the item with everyone and the ArcGIS Solutions Online Test group.
+1. Join the [ArcGIS Solutions Online Test](https://www.arcgis.com/home/group.html?id=478e18c821f547978fb401105af4fad1) group. If you have already joined the group you can skip this step.
 
-If your user that owns the Solution Item previously created is not a member of the [ArcGIS Solutions Online Test](https://www.arcgis.com/home/group.html?id=478e18c821f547978fb401105af4fad1) group, browse to the group and click Join this group. This will prompt you to sign in. After you sign in with your credentials, click Join this group again to join.
+   1. Open the [ArcGIS Solutions Online Test](https://www.arcgis.com/home/group.html?id=478e18c821f547978fb401105af4fad1) group.
 
-1. Login into the organization with your solution item and share the item with everyone and the ArcGIS Solutions Online Test group.
+   1. Click Sign-in and sign in with your the credentials of the organization that owns your solution item.
+
+   1. Click **Join this group**.
+
+1. Login into the organization that owns your solution item and browse to its item details page.
+
+1. Click **Share** and select **Everyone (public)**.
+
+1. Click **Edit group sharing** and select the ArcGIS Solutions Online Test group.
+
+1. Click **OK** and then **Save**.
  
-1. In a browser open the [Test Deployment](https://solutionstest.geocloud.com/online-test/index.html) app and sign into the organization you wish to deploy the solution to. To prevent confusion, use a different organization than the source solution item resides. 
+1. Open the [Test Deployment](https://solutionstest.geocloud.com/online-test/index.html) app and sign into the organization you want to deploy the solution to.
 
-1. Click your solution in the gallery and click Get Now to deploy it.
+1. Search for your solution in the gallery and click it to open it.
 
-1. This will take you to My Solutions and you will see the progressor spin as the solution is being deployed. When it finishes hover over the card and click open to view the deployed solution in your organization.
+1. Click **Deploy now**.
 
-1. Validate the Solution Contents section of the item details and verify all items were created properly and the solution is functioning properly.
+   > This will open the My Solutions page and a progressor will display on the card as the solution item is being deployed. When it finishes you should receive a message that the solution was successfully deployed. If it fails, try it again as sometimes instability in ArcGIS Online or the network can result in failures. If it is still failing log a new [Troubleshooting Assistance](https://devtopia.esri.com/WebGIS/solutions-development-support/issues/new/choose) issue in the solutions-development-support repo.
 
-1. If you find errors in the resulting items, verify that the errors didn't exist in the original items. If they do exist in the original items, resolve in those items and repeat the workflows to re-author the Solution and test the results. If the errors didn't exist in the original items and were introduced at some point when the Solution was created or deployed work with [Andy Shoemaker and Chris Fox](mailto:ashoemaker@esri.com;chris_fox@esri.com) to debug the issue.
+1. Click the solution card to open the deployed Solution item details page in your org.
+
+1. Verify all items were created properly and the solution is functioning properly.
 
 ## Deploy a solution item in ArcGIS Enterprise
 
