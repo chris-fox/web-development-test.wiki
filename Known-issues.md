@@ -1,0 +1,18 @@
+Prior to creating your solution item all of your items should be dev complete and reflect what you would like to deliver to customers. When you create a Solution it is a snapshot of those items when the Solution was created. Any changes you make to the items after the Solution item was created they will have no impact on the Solution. So if you need to make changes to any items you will need to recreate the Solution to incorporate the changes.
+
+## Before you create your solution you should
+* Load real data into your layers and validate everything works properly, pop-ups display the correct content, apps function properly. 
+* Ensure all items and groups have a summary, description, and tags.
+* Apply the correct [item type thumbnail](https://teams.microsoft.com/_#/files/ArcGIS%20Solutions%20App%20-%20New%20doc%20site?threadId=19%3Ad304771358924d83a5915828ff43c1c7%40thread.skype&ctx=channel&context=Item%2520Type%2520Thumbnails&rootfolder=%252Fsites%252FSolutionsDivision%252FShared%2520Documents%252FArcGIS%2520Solutions%2520App%2520-%2520New%2520doc%2520site%252FThumbnail%2520Images%252FItem%2520Type%2520Thumbnails) to each item. The exception is for items whose thumbnail is displayed in the UI of an app. For example Crowdsource Reporter/Manager or Hub Sites. In this case you should use an appropriate thumbnail for the app it is displayed in.
+* Validate the editing permissions on Services and Views are limited to the minimum that is necessary. If a view is being shared and doesn't require update or delete permissions, disable them. If a view is intended to be shared with the public (everyone) and requires editing, enable Public Data Collection. 
+
+## Known limitations and best practices
+* To package any feature services or views in a Solution you must either own the services or be an admin in the org.
+* When referencing surveys in other maps or apps, for example a pop-up that opens a survey in the web app. Always include the portalUrl parameter in the url to the survey. For example: https://survey123.arcgis.com/share/7f109e188d1542548f9836a1fd03e859?portalUrl=https://arcgis4localgov2.maps.arcgis.com. This will ensure the survey will work properly when deployed to Enterprise as the portalUrl will be swizzled properly.
+* Survey123 Forms authored in Survey123 Connect should have their submission url removed prior to packaging in solution. We are unable to swizzle this during deployment and this can create unexpected results for the user if they republish the survey after deployment. You can do this by opening the survey in Survey123 Connect, going to the settings, removing the submission url, saving the spreadsheet and republishing.
+* Hosted Notebooks can contain references to old items. To avoid issues: clear output and restart kernel before saving and re-creating. 
+* Hosted Notebooks consume credits, ensure you are using the [runtime level](https://doc.arcgis.com/en/arcgis-online/create-maps/specify-the-runtime-of-a-notebook.htm) (Advanced or Standard). 
+* Delete the [draft from Hub sites](https://doc.arcgis.com/en/hub/sites/publish-a-site-or-page.htm#:~:text=your%20draft%20version.-,Delete%20changes,of%20the%20site%20or%20page.) prior to creating the solution item.
+* Layer references in Pro projects can't be swizzled during deployment. References to feature services delivered with the solution should be removed. Consider leaving them as broken datasources that can be repaired as first step in a task delivered with the project.
+* The ArcGIS Pro Projects should have a small file size footprint. Reduce size by limiting sample data and attached files.
+* Map packages created using Field Maps Designer for offline workflows are not supported at this time. 
