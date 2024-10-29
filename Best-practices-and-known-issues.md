@@ -7,7 +7,7 @@ When you create a solution item it is a snapshot of those items when the solutio
 
 * You don't need to update thumbnails. We will handle applying the default thumbnail for the item type when the solution is downloaded for check-in to the repo.
 
-* Validate the editing permissions on services and views are limited to the minimum that is necessary. 
+* Validate the editing permissions and field visibility on services and views are limited to the minimum that is necessary. 
 
    > If a view is being shared and doesn't require update or delete permissions, disable them. If a view is intended to be shared with the public (everyone) and requires editing, enable Public Data Collection. 
 
