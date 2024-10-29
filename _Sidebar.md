@@ -7,7 +7,7 @@
 # Get Started
 * [Install GitHub Desktop and clone repository](../wiki/Install-GitHub-Desktop-and-clone-repository)
 * [Create Solution Tools python environment](../wiki/Create-Solution-Tools-python-environment)
-* [Known issues](../wiki/Known-issues)
+* [Best practices and known issues](../wiki/Best practices and known-issues)
 
 # Workflows
 ### [Create a new solution](../wiki/Create-a-new-solution)
