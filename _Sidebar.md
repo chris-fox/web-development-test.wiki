@@ -13,7 +13,7 @@
 ### [Create a new solution](../wiki/Create-a-new-solution)
 
 1. [Create a solution item](../wiki/Create-a-solution-item)
-1. [Create a new solution](../wiki/Create-a-new-solution)
+1. [Deploy a solution item](../wiki/Deploy-a-solution-item)
 </details>
 
 ### Create a new solution that reuses existing content
