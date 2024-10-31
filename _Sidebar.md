@@ -12,9 +12,14 @@
 # Workflows
 ### [Create a new solution](../wiki/Create-a-new-solution)
 
-1. [Create a solution item](../wiki/Create-a-solution-item)
-1. [Deploy a solution item](../wiki/Deploy-a-solution-item)
-1. [Download a solution item](../wiki/Download-a-solution-item)
+1. [Create solution item](../wiki/Create-solution-item)
+1. [Deploy solution item](../wiki/Deploy-solution-item)
+1. [Download solution item](../wiki/Download-solution-item)
+1. [Review and make local edits](../wiki/Review-and-make-local-edits)
+1. [Upload solution item](../wiki/Upload-solution-item)
+1. [Deploy solution item](../wiki/Deploy-solution-item)
+1. [Check-in solution files](../wiki/Check-in-solution-files)
+1. [Certify solution item](../wiki/Certify-solution-item)
 
 ### Create a new solution that reuses existing content
 
