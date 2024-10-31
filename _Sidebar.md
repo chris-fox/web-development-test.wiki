@@ -18,7 +18,7 @@
 1. [Review and make local edits](../wiki/Review-and-make-local-edits)
 1. [Upload solution item](../wiki/Upload-solution-item)
 1. [Deploy solution item](../wiki/Deploy-solution-item)
-1. [Check-in solution files](../wiki/Check-in-solution-files)
+1. [Check-in solution files](../wiki/Check‐in-solution-files)
 1. [Certify solution item](../wiki/Certify-solution-item)
 
 ### Create a new solution that reuses existing content
