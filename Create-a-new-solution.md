@@ -32,6 +32,6 @@ To create a new solution complete the following steps:
 
 1. [Certify solution item](../wiki/Certify-solution-item)
 
-   You will again test your solution, but this time using the [Certify Deployment](https://solutionstest.geocloud.com/online-certify/) app. If you discover issues or changes that need to be made at this point you have the same two options as above. Make the changes locally by returning to step 4 in the workflow or edit the original items in your organization and return to step 1 in the workflow.
+   You will again test your solution, but this time using the Certify Deployment app. If you discover issues or changes that need to be made at this point you have the same two options as above. Make the changes locally by returning to step 4 in the workflow or edit the original items in your organization and return to step 1 in the workflow.
 
-   Once you have verified your solution in the [Certify Deployment](https://solutionstest.geocloud.com/online-certify/) app your solution is ready for release.
+   Once you have verified your solution in the Certify Deployment app your solution is ready for release.
