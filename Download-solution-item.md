@@ -8,7 +8,7 @@ To download a solution item to your local repository complete the following step
 
 1. Click **Branch** > **New branch...** to create a new local branch.
 
-1. Name the branch following the pattern of <yourname>/<solution-name-or-feature-name>. For example fox/Citizen-Problem-Reporter. Spaces in the name will be replaced with dashes.
+1. Name the branch following the pattern of _yourname_/_solution-name-or-feature-name_. For example fox/citizen-problem-reporter-3.0. Spaces in the name will be replaced with dashes.
 
 1. Click **Create branch**. You will now make changes against this branch in your local repository.
 
