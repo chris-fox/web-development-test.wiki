@@ -8,7 +8,7 @@ To create a new solution complete the following steps:
 
 1. [Deploy solution item](../wiki/Deploy-solution-item)
 
-   At this point you will test your solution and verify all items were created properly and the solution is functioning properly. If you discover issues or changes that need to be made you can go back to the original items and make the desired changes. You can go back to step 1 and re-create the solution item. You may do this several times. 
+   At this point you will test your solution and verify all items were created successfully and the solution is functioning properly. If you discover issues or changes that need to be made you can go back to the original items and make the desired changes. You can go back to step 1 and re-create the solution item. You may do this several times. 
 
    When you are happy with your solution you can proceed to the next step where you will download the solution item to your local repository for further review and testing.
 
@@ -20,7 +20,7 @@ To create a new solution complete the following steps:
 
 1. [Deploy solution item](../wiki/Deploy-solution-item)
 
-   At this point you will again test your solution and verify all items were created properly and the solution is functioning properly. If you discover issues or changes that need to be made you have a couple options.
+   At this point you will again test your solution and verify all items were created successfully and the solution is functioning properly. If you discover issues or changes that need to be made you have a couple options.
 
    For simple changes you may find it easiest to return to step 4 and make the changes directly to the files in your local repository. This requires an understanding of JSON and how different item settings are written to the item JSON. After making your local changes you can re-test the solution by uploading the solution item and deploying it again. 
 
