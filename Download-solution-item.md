@@ -1,30 +1,42 @@
 In order to automate the process of uploading your Solution Item to ArcGIS Online and ArcGIS Enterprise, the Solution must be downloaded and merged into the repository. This workflow assumes you have already connected to the Solution Items repository with a desktop git client such as GitHub Desktop or Source Tree. 
 
+To download a solution item to your local repository complete the following steps:
 
-1. Open your desktop Git Client 
-2. Change your branch to match the current release you are working on. If working on the next release this will be the default branch in the repo.
-3. Create a new branch from this with your name and the solution item. Ex: andy/Emergency-Debris-Management
+1. Open GitHub Desktop and from the **Current Branch** dropdown select the branch for the current release you are working on. In most cases this will be master, but in some cases in the release cycle this may be a specific release branch (ex. release/agol-2024-06).
 
-     >GitHub Desktop: Branch > New Branch  
-     >Source Tree: Repository > Branch  
+1. Click **Fetch origin** to see if there are any changes if there are changes click **Pull origin** to pull the latest changes from the remote repository.
 
-4. Open ArcGIS Pro and connect to the “solution-items” folder generated when downloading the repo. 
-5. Expand the “src” folder
-6. Run the “Download Solution Item” tool in the SolutionItemTools python toolbox
-    
-     
-    ![gp - dwlnd](https://devtopia.esri.com/storage/user/897/files/75e77669-75a9-468c-a182-135221f9ae26)
+1. Click **Branch** > **New branch...** to create a new local branch.
 
+1. Name the branch following the pattern of <yourname>/<solution-name-or-feature-name>. For example fox/Citizen-Problem-Reporter. Spaces in the name will be replaced with dashes.
 
-    ![downloaded solution](https://devtopia.esri.com/storage/user/897/files/8e40a846-9ae5-42e5-929a-4f974bd13a25)
+1. Click **Create branch**. You will now make changes against this branch in your local repository.
 
+1. Open ArcGIS Pro and open an existing project or create a new project.
 
-     > The following settings can be used to download the solution item
-     >
-     >**Output Folder**: The path to the folder on disk to be used for saving item parts. Folders and files will be written here. If saving to a repo, select the root folder.  
-     >**Item Id**: Specify the Item ID of the Solution Item Template. Deployed Solutions cannot be downloaded by this tool.  
-     >**Overwrite Released Templates**: For Testing Only. This will overwrite all downloaded templates so you can easily use a git client to compare changes. After comparing, the changes need to be discarded and the tool rerun without this setting.  
-     >**Solution Contents**: The items to download. Items with detected changes based on last modified timestamps or detected as new will automatically be selected. See below for further information on this section. 
+1. From the **Insert** tab click **Add Folder**.
+
+1. Browse to and select the “C:\git\solution-items” folder and click **OK**. 
+
+1. From the Sign-in, sign into the organization that has the solution item you want to download.
+
+1. In the **Catalog** pane, expand **Folders** > **solution-items** > **src** > **SolutionItemTools.atbx**. 
+
+1. Open the **Download Solution Item** tool.
+
+1. The **Output Folder** parameter should default to "C:\git\solution-items".
+
+1. In the **Item ID** paste the item ID of the solution item you want to download.
+
+1. Optionally, enable the **Use Default Thumbnails** parameter. When enabled each item in the solution will use the default thumbnail for the item type. This is the default behavior and should only be unchecked if you have items that need to have thumbnails different from the default item type thumbnail.
+
+1. Optionally, enable the **Overwrite Released Templates (For Testing Only parameter)**. **NEED INFO**
+
+1. Click **Run**.
+
+   If the tool fails log a new [Troubleshooting Assistance](https://devtopia.esri.com/WebGIS/solutions-development-support/issues/new/choose) issue in the solutions-development-support repo.
+
+   When the tool successfully runs it will download the solution item as files in your local repository (C:\git\solution-items). You can view the files changes using GitHub Desktop as discussed in the [Review and make local edits](../wiki/Review-and-make-local-edits) topic.
 
 ### About the Solution Contents Section
 The Solutions Contents Section is integral to updating your solution and ensuring your downloads work correctly. This section will show all the templates associated with the solution you wish to download. If you are downloading a new solution, by default nothing will be checked. This is expected behavior and will still download everything. 
