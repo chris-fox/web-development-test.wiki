@@ -38,4 +38,4 @@ To create a new solution complete the following steps:
 
    This is also where you would share your solution with team members for testing or as part of our holistic testing phase. Issues that are discovered through this testing can be resolved in the same way, either by making local edits returning to step 4 or editing the original items and returning to step 1 in the workflow.
 
-   Once you have verified your solution in the Certify Deployment app your solution is ready for release.
+   When you have resolved all the issues found during and testing and verified your solution in the Certify Deployment app your solution is ready for release.
