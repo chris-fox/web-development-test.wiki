@@ -30,4 +30,7 @@ Use this tool if you want to take an solutions item (or related resources of an 
 
 1. Click **Run**.
 
+   If the tool fails it means that there is an issue with one or more files associated with the solution. A common cause of this is a JSON formatting issue in one of the files, for example a missing comma. In the tool messages it will report where the error occurred and in some cases which line in the file. If it is a JSON error and you are not sure where the exact error is you can use the [JSON Online Validator](https://jsonlint.com/) website to copy/paste your JSON and highlight the error. Once you resolve the error in the file, try to run the tool again. If it is still failing and you are unable to figure out the cause log a new [Troubleshooting Assistance](https://devtopia.esri.com/WebGIS/solutions-development-support/issues/new/choose) issue in the solutions-development-support repo.
+
+   When the tool successfully runs it will create the new solution item in your content. From a web browser you can log into your org to view the item.
 
