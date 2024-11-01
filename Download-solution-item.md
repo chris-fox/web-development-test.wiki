@@ -30,7 +30,7 @@ To download a solution item to your local repository complete the following step
 
 1. Optionally, enable the **Use Default Thumbnails** parameter. When enabled each item in the solution will use the default thumbnail for the item type. This is the default behavior and should only be unchecked if you have items that need to have thumbnails different from the default item type thumbnail.
 
-1. Optionally, enable the **Overwrite Released Templates (For Testing Only parameter)**. **NEED INFO**
+1. Optionally, enable the **Overwrite Released Templates (For Testing Only)** parameter. This will overwrite all downloaded templates even those have already been released so you can compare the changes in GitHub Desktop. After comparing, the changes need to be discarded and the tool rerun without this setting.
 
 1. Click **Run**.
 
