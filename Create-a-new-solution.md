@@ -2,8 +2,6 @@ This workflow can be used when creating a brand new solution (version 1.0) and w
 
 ![Create a new solution](https://github.com/user-attachments/assets/60600c24-ad1c-40d7-82dc-ca69fb473721)
 
-![](https://svg-github-readme.vercel.app/api?type=animated_text&text=Animated%20Text&color=E26EE5&font_size=50&font_family=Open%20Sans)
-
 To create a new solution complete the following steps:
 
 1. [Create solution item](../wiki/Create-solution-item)
@@ -22,7 +20,7 @@ To create a new solution complete the following steps:
 
 1. [Deploy solution item](../wiki/Deploy-solution-item)
 
-   At this point you will again test your solution and verify all items were created successfully and the solution is functioning properly. If you discover issues or changes that need to be made you have a couple options.
+   At this point you will again test your solution and verify all items were created successfully and the solution is functioning properly. If you discover issues or changes that need to be made you have two options.
 
    For simple changes you may find it easiest to return to step 4 and make the changes directly to the files in your local repository. This requires an understanding of JSON and how different item settings are written to the item JSON. After making your local changes you can re-test the solution by uploading the solution item and deploying it again. 
 
@@ -33,3 +31,7 @@ To create a new solution complete the following steps:
 1. [Check-in solution files](../wiki/Check‐in-solution-files)
 
 1. [Certify solution item](../wiki/Certify-solution-item)
+
+   You will again test your solution, but this time using the [Certify Deployment](https://solutionstest.geocloud.com/online-certify/) app. If you discover issues or changes that need to be made at this point you have the same two options as above. Make the changes locally by returning to step 4 in the workflow or edit the original items in your organization and return to step 1 in the workflow.
+
+   Once you have verified your solution in the [Certify Deployment](https://solutionstest.geocloud.com/online-certify/) app your solution is ready for release.
