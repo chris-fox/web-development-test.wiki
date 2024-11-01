@@ -1,10 +1,18 @@
 After modifying solution items on disk, they will need to be tested in ArcGIS Online before being committed to the Solution Items repository. This workflow is designed to help you test items after being edited on disk or to generate a solution item which will be used to update a solution.  
 
-1. Open your desktop Git Client 
-2. Change your branch to match your personal branch Ex: andy/Emergency-Debris-Management
-3. Open ArcGIS Pro and connect to the “solution-items” folder generated when downloading the repo. 
-4. Expand the “src” folder  
-5. Run the “Upload Solution Item” tool in the SolutionItemTools python toolbox 2 times to create an ArcGIS Online and an ArcGIS Enterprise version of the solution item.
+1. Open GitHub Desktop and from the **Current Branch** dropdown select the branch that has the version of the solution item you want to build from.
+
+1. Open ArcGIS Pro and open an existing project or create a new project.
+
+1. From the **Insert** tab click **Add Folder**.
+
+1. Browse to and select the “C:\git\solution-items” folder and click **OK**. 
+
+1. In the **Catalog** pane, expand Folders > solution-items > src > SolutionItemTools.atbx. 
+
+1. Open the “Upload Solution Item” tool.
+
+1. 
 
 > Use the following settings to upload the solution item  
 >
