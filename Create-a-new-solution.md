@@ -12,7 +12,7 @@ To create a new solution complete the following steps:
 
    At this point you will test your solution and verify all items were created successfully and the solution is functioning properly. If you discover issues or changes that need to be made you can go back to the original items and make the desired changes. You will then go back to step 1 and re-create the solution item. You may do this several times during the development process. 
 
-   When you are happy with your solution and ready to add your solution to the repo you can proceed to the next step where you will download the solution item to your local repository for further review and testing.
+   When you have resolved all the issues and are ready to add your solution to the repo you can proceed to the next step where you will download the solution item to your local repository for further review and testing.
 
 1. [Download solution item](../wiki/Download-solution-item)
 
@@ -28,7 +28,7 @@ To create a new solution complete the following steps:
 
    For bigger changes it will be easiest to go to the original items and make the changes directly to the items. You can then start back at step 1 and re-create the solution item. You can the re-download the solution item to view and test the changes.
 
-   When you are happy with your solution you can proceed to the next step as you are now ready to check your solution files into the repo and have it included in the build for certification.
+   When you have resolved all the issues you can proceed to the next step as you are now ready to check your solution files into the repo and have it included in the build for certification.
 
 1. [Check-in solution files](../wiki/Check‐in-solution-files)
 
