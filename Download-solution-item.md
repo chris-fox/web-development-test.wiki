@@ -1,4 +1,4 @@
-In order to automate the process of uploading your Solution Item to ArcGIS Online and ArcGIS Enterprise, the Solution must be downloaded and merged into the repository. This workflow assumes you have already connected to the Solution Items repository with a desktop git client such as GitHub Desktop or Source Tree. 
+We use GitHub to manage our solution items as source code. This gives us the ability to track changes with our solutions and keep the history of our solutions for our various releases. We can also easily build these solution items for a specific release to a specified environment. To check a solution item into the repository you first need to use the **Download Solution Item** tool to download the contents of a solution item and create or update all the required files in your local repository. You can then review the file changes using GitHub Desktop.
 
 To download a solution item to your local repository complete the following steps:
 
