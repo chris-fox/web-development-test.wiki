@@ -8,9 +8,9 @@ After modifying solution items on disk, they will need to be tested in ArcGIS On
 
 1. Browse to and select the “C:\git\solution-items” folder and click **OK**. 
 
-1. In the **Catalog** pane, expand Folders > solution-items > src > SolutionItemTools.atbx. 
+1. In the **Catalog** pane, expand **Folders** > **solution-items** > **src** > **SolutionItemTools.atbx**. 
 
-1. Open the “Upload Solution Item” tool.
+1. Open the **Upload Solution Item** tool.
 
 1. 
 
