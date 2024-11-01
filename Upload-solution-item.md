@@ -20,13 +20,13 @@ Use this tool if you want to take an solutions item (or related resources of an 
 
 1. In the **Solution Folder** parameter browse to **Folders** > **solution-items** > **src** and select the folder for your solution. Click **OK** to add the folder.
 
-1. Optionally specify the title of the solution item in the **Solution Item Title** parameter. If left blank the item will have the same name as the solution.
+1. Optionally, specify the title of the solution item in the **Solution Item Title** parameter. If left blank the item will have the same name as the solution.
 
-1. Optionally specify the name of the folder to create the solution item under in the **Folder name in My Contents** parameter. If left blank the item will have the same name as the solution. The folder will be created if does not exist. If left blank the item will be created in the user's home folder.
+1. Optionally, specify the name of the folder to create the solution item under in the **Folder name in My Contents** parameter. The folder will be created if does not exist. If left blank the item will be created in the user's home folder.
 
-1. **Insert Original ID Tags**: Add a tag to each template specifying the Original Item ID. Use this option only if you are updating or creating a solution which will share content.
+1. Optionally, enable the **Insert Original ID Tags** parameter. You will use this option only if you are updating or creating a solution which will reuse existing content.
 
-1. **Format Solution for Enterprise**: Use this option when testing on ArcGIS Enterprise. It will format your solution for use in ArcGIS Enterprise
+1. Optionally, enable the **Format Solution for Enterprise**. You will use this option only if you want to deploy and test your solution in ArcGIS Enterprise.
 
 1. Click **Run**.
 
