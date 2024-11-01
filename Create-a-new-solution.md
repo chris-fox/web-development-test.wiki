@@ -26,7 +26,7 @@ To create a new solution complete the following steps:
 
    For bigger changes it will be easiest to go to the original items and make the changes directly to the items. You can then start back at step 1 and re-create the solution item. You can the re-download the solution item to view and test the changes.
 
-   When you are happy with your solution you can proceed to the next step as you are now ready to check your solution files into the repo and have it included in our build for certification.
+   When you are happy with your solution you can proceed to the next step as you are now ready to check your solution files into the repo and have it included in the build for certification.
 
 1. [Check-in solution files](../wiki/Check‐in-solution-files)
 
