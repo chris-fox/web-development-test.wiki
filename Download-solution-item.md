@@ -38,8 +38,8 @@ To download a solution item to your local repository complete the following step
 
    When the tool successfully runs it will download the solution item as files in your local repository (C:\git\solution-items). You can view the files changes using GitHub Desktop as discussed in the [Review and make local edits](../wiki/Review-and-make-local-edits) topic.
 
-### About the Solution Contents Section
-The Solutions Contents Section is integral to updating your solution and ensuring your downloads work correctly. This section will show all the templates associated with the solution you wish to download. If you are downloading a new solution, by default nothing will be checked. This is expected behavior and will still download everything. 
+### Solution Contents parameter
+The **Solutions Contents** parameter is integral to updating your solution and ensuring your downloads work correctly. This section will show all the templates associated with the solution you wish to download. If you are downloading a new solution, by default nothing will be checked. This is expected behavior and will still download everything. 
 
 The auto-selection of items to download are based on the last modified timestamp. If you have items automatically selected that aren't being updated or created, ensure they aren't selected when you run the tool. Inadvertent changes to a template can occur during Solution creation -- ensuring that only items you need to download are checked will keep everything working smoothly. 
 
