@@ -2,6 +2,8 @@ This workflow can be used when creating a brand new solution (version 1.0) and w
 
 ![Create a new solution](https://github.com/user-attachments/assets/60600c24-ad1c-40d7-82dc-ca69fb473721)
 
+![citizen_problem_reporter](https://github.com/user-attachments/assets/ae8eeb3e-d50e-4fee-8cf3-7b10e40bf9b8)
+
 To create a new solution complete the following steps:
 
 1. [Create solution item](../wiki/Create-solution-item)
