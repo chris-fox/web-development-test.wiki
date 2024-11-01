@@ -1,3 +1,5 @@
+The **Upload Solution Item** tool can be used to create a solution item in an ArcGIS Organization using the definition of the solution item within the repository. 
+
 After modifying solution items on disk, they will need to be tested in ArcGIS Online before being committed to the Solution Items repository. This workflow is designed to help you test items after being edited on disk or to generate a solution item which will be used to update a solution.  
 
 Use this tool if you want to take an solutions item (or related resources of an item) from the codebase (devtopia) then push it into an AGOL or Enterprise organization. This will not deploy the solution item. Once the solution item is in your organization, you'll need to share it with the testing app and deploy it.
@@ -32,5 +34,4 @@ Use this tool if you want to take an solutions item (or related resources of an 
 
    If the tool fails it means that there is an issue with one or more files associated with the solution. A common cause of this is a JSON formatting issue in one of the files, for example a missing comma. In the tool messages it will report where the error occurred and in some cases which line in the file. If it is a JSON error and you are not sure where the exact error is you can use the [JSON Online Validator](https://jsonlint.com/) website to copy/paste your JSON and highlight the error. Once you resolve the error in the file, try to run the tool again. If it is still failing and you are unable to figure out the cause log a new [Troubleshooting Assistance](https://devtopia.esri.com/WebGIS/solutions-development-support/issues/new/choose) issue in the solutions-development-support repo.
 
-   When the tool successfully runs it will create the new solution item in your content. From a web browser you can log into your org to view the item.
-
+   When the tool successfully runs it will create the new solution item in your content. This will not deploy the solution item. From a web browser you can log into your org to view the item and you can follow the steps in the [Deploy solution item](../wiki/Deploy-solution-item) topic to deploy the solution item.
