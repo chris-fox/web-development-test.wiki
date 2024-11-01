@@ -1,8 +1,6 @@
-The **Upload Solution Item** tool can be used to create a solution item in an ArcGIS Organization using the definition of the solution item within the repository. 
+The **Upload Solution Item** tool can be used to create a solution item in an ArcGIS Organization using the definition of the solution item within the repository. The build process uses similar logic to build solution items for the Certify app and as part of our ArcGIS Online and Enterprise releases. You will typically use the **Upload Solution Item** tool after you have downloaded new changes to the repo or make local changes to files associated with a solution. This will allow you to deploy the resulting solution item and verify the changes you made.
 
-After modifying solution items on disk, they will need to be tested in ArcGIS Online before being committed to the Solution Items repository. This workflow is designed to help you test items after being edited on disk or to generate a solution item which will be used to update a solution.  
-
-Use this tool if you want to take an solutions item (or related resources of an item) from the codebase (devtopia) then push it into an AGOL or Enterprise organization. This will not deploy the solution item. Once the solution item is in your organization, you'll need to share it with the testing app and deploy it.
+To upload a solution item from the repository complete the following steps:
 
 1. Open GitHub Desktop and from the **Current Branch** dropdown select the branch that has the version of the solution item you want to build from.
 
