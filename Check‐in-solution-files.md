@@ -2,8 +2,9 @@ After your Solution Item has been downloaded and everything is working correctly
 
 **Before checking in your solution item, ensure any gallery images you want to include have been added to the resources folder and the item.json has been updated. See [Local Edits](https://devtopia.esri.com/WebGIS/solution-items/wiki/Local-Solution-Item-Editing) for further instructions on updating this file.**  
 
+## Commit local changes
+1. Open GitHub Desktop and from the Current Branch dropdown select the branch for the current release you are working on. In most cases this will be master, but in some cases in the release cycle this may be a specific release branch (ex. release/agol-2024-06).
 
-1. Open your desktop Git Client 
 2. Change your branch to match your personal branch Ex: andy/Emergency-Debris-Management
 3. Review the files you’ve downloaded to ensure everything is correct. Keep an eye out for the following:
 
@@ -31,3 +32,7 @@ After your Solution Item has been downloaded and everything is working correctly
 8. Click “New Pull Request”
 9. Change the base to match the branch selected in step 2 (ex agol-2021-11) and the compare to the branch you created (ex: andy/Emergency-Debris-Management)
 10. Create the pull request and assign it to Andy Shoemaker and Chris Fox
+
+## Push changes to remote branch
+
+## Submit a pull request
