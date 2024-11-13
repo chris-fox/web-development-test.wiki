@@ -24,7 +24,7 @@ Related Solutions will help customers discover other Solutions they may be inter
 
 If a Solution has Related Solutions, these will be shown to users in two locations:
 
-* In the ArcGIS Solutions modal under the **You may also like **section.
+* In the ArcGIS Solutions modal under the *You may also like* section.
 
 * When the user is logged into their organization and has deployed at least one Solution which has related solutions defined, then the **Suggested for you** filter option is available. When enabled it will filter the gallery to show solutions related to the user's deployed solutions.
 
