@@ -7,11 +7,11 @@ A commit in Git is a snapshot of changes made to a repository at a specific poin
 
 1. Open GitHub Desktop and from the **Current Branch** dropdown ensure your local branch your created previously when [downloading the solution item](../wiki/Download-solution-item) or making [local edits](../wiki/Review-and-make-local-edits) is selected, for example fox/citizen-problem-reporter-3.0.
 
-2. From the **Changes** tab review the added, removed and updated files and ensure all the files you want to include in the commit are checked on. These are your staged changes for the commit.
+1. From the **Changes** tab review the added, removed and updated files and ensure all the files you want to include in the commit are checked on. These are your staged changes for the commit.
 
-3. Below the list of staged changes, you will find the Summary field to enter a commit message. Describe the changes you made in a clear and concise manner.
+1. Below the list of staged changes, you will find the Summary field to enter a commit message. Describe the changes you made in a clear and concise manner.
 
-4. Click the **Commit to _branch_** button.
+1. Click the **Commit to _branch_** button.
 
 You can add multiple commits to your branch. This is helpful when you are making different specific changes to your solution. For example you might make a commit resolving an issue for a Dashboard and then another commit to update gallery images in your solution. Separating changes into multiple commits make it easier to go back to a specific change and potentially revert or undo it if it causes a problem.
 
@@ -20,29 +20,39 @@ Pushing changes to a remote branch in Git involves sending your committed change
 
 1. Open GitHub Desktop and from the **Current Branch** dropdown ensure your local branch you committed local changes to is selected, for example fox/citizen-problem-reporter-3.0.
 
-2. If your branch doesn't already exist in the remote repository, click the **Publish branch** button. This will create the branch on the remote repository and push your commits to the branch.
+1. If your branch doesn't already exist in the remote repository, click the **Publish branch** button. This will create the branch on the remote repository and push your commits to the branch.
 
    If the branch already exists in the remote repository, click the **Push origin** button. This will push the commits from your local branch to the remote branch.
 
-3. Browse to the [branches in the solution-items](../branches) repo and search for your branch. 
+1. Browse to the [branches in the solution-items](../branches) repo and search for your branch. 
 
 This branch now has your changes saved and others can view and collaborate on the changes. To make additional changes you can add additional local commits and push the changes to the remote branch.
 
 > You will be unable to push changes to the master branch or any release branches as these branches are protected.
 
 ## Submit a pull request
-Pushing changes to a remote branch in Git involves sending your committed changes from your local repository to the remote repository on a server, for example GitHub or Devtopia. This allows you to share your work with others and collaborate on projects. It also backs up your changes in case anything were to be removed or deleted on your local machine. Here is how you can push changes to your remote repository:
+A Pull Request (PR) is a way to propose and discuss changes to a codebase. It allows you to show what you've changed, explain why the changes were made, and ask to include those changes in the main code. It's a formal process for collaboration and ensuring quality before merging code. We use pull requests to review changes before they are committed to the master or release branches. Here is how you can submit a pull request:
 
->GitHub Desktop:
->* Provide Summary and Description of changes (bottom left of UI)
->* Click “Commit to <Branch Name>”  (bottom left of UI)
->* Click “Publish Branch” or “Push Origin” (top left of the UI, this will change if the branch is already present in the repo)
->
->Source Tree:
->* Repository > Push
+1. Browse to the [branches in the solution-items](../branches) repo and search for your branch that contains changes you would like to merge into another branch. 
 
-6. Navigate to the repository in devtopia: [https://devtopia.esri.com/WebGIS/solution-items ](https://devtopia.esri.com/WebGIS/solution-items)
-7. Select the “Pull requests” tab
-8. Click “New Pull Request”
-9. Change the base to match the branch selected in step 2 (ex agol-2021-11) and the compare to the branch you created (ex: andy/Emergency-Debris-Management)
-10. Create the pull request and assign it to Andy Shoemaker and Chris Fox
+1. Click the **More options** `...` button next to your branch and select **New pull request**.
+
+1. Ensure the base branch matches the branch you want to merge the changes into, for example master.
+
+1. Add a title for your pull request providing a brief description of the changes being made.
+
+1. If the changes are to add a new solution or update the version of a solution do the following:
+
+   1. Click the **Preview** tab.
+
+   1. Click the New Solution or New Version template to pre-populate the description with a list of requirements for the pull request.
+
+   1. Ensure all the checklist items are completes as part of the pull request, populate the target environments for the change, and describe any items that are reused as part of the solution.
+
+   > It is easiest to check on the checklist items after the Pull Request is submitted. Take note of all the checklist items and fix any items that are missing before submitting the PR. You can then check on the items after submitting the PR.
+
+1. If not using a template for a new solution or version update, provide a description of the changes and the solutions that are impacted.
+
+1. Click **Create pull request**.
+
+
