@@ -19,14 +19,12 @@ If changes are not needed or gallery images are already present skip forward to 
 
 5. Save the changes 
 
-## Add Related Solutions
-Related Solutions will help customers discover other Solutions they may be interested in deploying. It will help increase the discoverability of our different Solutions. Related Solutions can be defined for any new or existing solution items. For users who have deployed your Solution, these should be Solutions that either reuse items from your solution, or that you deem relevant to the same industry / workflow / audience.
+## Add related solutions
+Related solutions help customers discover other solutions they may be interested in deploying. Related solutions can be defined for any new or existing solution items. If a solution has related solutions, these will be shown to users in two locations:
 
-If a Solution has Related Solutions, these will be shown to users in two locations:
+* When viewing the solution under the *You may also like* section.
 
-* In the ArcGIS Solutions modal under the *You may also like* section.
-
-* When the user is logged into their organization and has deployed at least one Solution which has related solutions defined, then the **Suggested for you** filter option is available. When enabled it will filter the gallery to show solutions related to the user's deployed solutions.
+* When the user is logged and has deployed at least one solution, the **Suggested for you** filter option is available. When enabled it will filter the gallery to show solutions related to the user's deployed solutions.
 
 To define the related solutions for your solution compete the following steps:
 
