@@ -3,7 +3,7 @@ During deployment variables in the JSON are replaced to reference new items crea
 Local edits will also be required to upload and insert gallery images for solution items. Please follow the [Getting Started](https://esriis.sharepoint.com/:w:/r/sites/SolutionsDivision/Shared%20Documents/Solutions%20Development/Getting%20Started/Getting%20Started_README.docx?d=w8b23f5bd24514afc84b70212685ea42e&csf=1&web=1&e=5BnvxE) guide for instructions on how to use the [Gallery Slides Template](https://esriis.sharepoint.com/:p:/r/sites/SolutionsDivision/Shared%20Documents/Solutions%20Development/Solution%20Development%20Resources/Image%20Resources/Gallery%20Slides%20template.pptx?d=wc9b357b8f48f4420a883c91e8ddfefd2&csf=1&web=1&e=Bjeeez) to generate gallery images. 
 
 If changes are not needed or gallery images are already present skip forward to [Checking in](https://devtopia.esri.com/WebGIS/solution-items/wiki/Check-in-Solution-Item) your Solution Item. 
-  
+
 ## Local Editing -- Adding variables
 1. Open your desktop Git Client 
 2. Change your branch to match your personal branch Ex: andy/Emergency-Debris-Management
@@ -19,6 +19,26 @@ If changes are not needed or gallery images are already present skip forward to 
 
 5. Save the changes 
 
+## Edit the manifest
+The manifest file in the repository is used to define the solutions that should build for ArcGIS Online or ArcGIS Enterprise. If you are adding a new solution, removing a solution, or want to add an existing solution to the ArcGIS Online or ArcGIS Enterprise release you will need to edit the manifest.json file.
+
+1. Open the manifest.json file in in the "C:\git\solution-items" folder in notepad++.
+
+   > The manifest.json has two properties **ArcGIS Online** and **ArcGIS Enterprise**. Each property is an array of solutions that should be built for that release. The order of the solutions doesn't matter for the build but we try to keep it in alphabetical order to make it easier to find solutions in the list.
+
+1. To add a new or existing solution to a release, add an entry in the manifest for your solution. For example, to add a solution named "My Fun Solution" to the ArcGIS Online release, find the ArcGIS Online property and scroll down to the M solutions and add a new row for your solution:
+
+   ``` json
+    "Mosquito Treatments",
+    "Mowing Operations",
+    "My Fun Solution",
+    "My Neighborhood Services",
+    "My Trash Services",
+   ```
+1. To remove a solution from a release, find the entry for your solution under the specific release property, ArcGIS Online or ArcGIS Enterprise, and delete it.
+
+1. Click **Save**.
+ 
 ## Add related solutions
 Related solutions help customers discover other solutions they may be interested in deploying. Related solutions can be defined for any new or existing solution items. If a solution has related solutions, these will be shown to users in two locations:
 
@@ -50,7 +70,7 @@ To define the related solutions for your solution compete the following steps:
 
 1. Copy and paste the images to the resource folder for the solution item for example: "C:\git\solution-items\solutions\3D Basemaps\resources". If there is not already a resources folder you can create one.
 
-1. Open the item.json file for the solution item in Notepad++. 
+1. Open the item.json file in the same solutions folder, for example "C:git\solution-items\solutions\3D Basemaps" in Notepad++. 
 
 1. Locate the the properties property and add the following property
 
@@ -88,4 +108,4 @@ To define the related solutions for your solution compete the following steps:
         ]
    ```
 
-6. Save the changes 
+1. Click **Save**.
