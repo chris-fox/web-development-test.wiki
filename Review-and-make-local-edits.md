@@ -19,42 +19,47 @@ If changes are not needed or gallery images are already present skip forward to 
 
 5. Save the changes 
 
-## Local Editing -- Adding Gallery Images
-1. Follow the [Getting Started](https://esriis.sharepoint.com/:w:/r/sites/SolutionsDivision/Shared%20Documents/Solutions%20Development/Getting%20Started/Getting%20Started_README.docx?d=w8b23f5bd24514afc84b70212685ea42e&csf=1&web=1&e=5BnvxE) guide to generate your gallery images. 
-2. Add the gallery images to the resource folder for the solution item. ex. "solution-items\solutions\3D Basemaps\resources"
-3. Open the item.json file for the solution item in the text editor of your choice. 
-4. Locate the the properties property and add the following property
+## Add Gallery Images
+1. Follow the [Getting Started](https://esriis.sharepoint.com/:w:/r/sites/SolutionsDivision/Shared%20Documents/Solutions%20Development/Getting%20Started/Getting%20Started_README.docx?d=w8b23f5bd24514afc84b70212685ea42e&csf=1&web=1&e=5BnvxE) guide to generate your gallery images.
 
+1. Copy and paste the images to the resource folder for the solution item for example: "C:\git\solution-items\solutions\3D Basemaps\resources". If there is not already a resources folder you can create one.
 
->           "preview": [  
->                ],
+1. Open the item.json file for the solution item in Notepad++. 
 
+1. Locate the the properties property and add the following property
 
-5. For each gallery image, add the section of code below to the new property. Be sure to advance the slide number for each image and provide alt text. 
+   ``` json
+    "preview": [],
+   ```
 
->            {
->                "name": "Slide1.JPG",
->                "format": "image",
->                "alt": "Image"
->            }
+1. For each gallery image, add the section of code below to the new property. Be sure to advance the slide number for each image and provide alt text. 
 
-Your final properties section should look similar to the sample below. 
+   ``` json
+    {
+        "name": "Slide1.JPG",
+        "format": "image",
+        "alt": "Image"
+    }
+   ```
 
->            "properties": {
->                "schemaVersion": 3,
->                "learnMoreUrl": "[[https://doc.arcgis.com/en/arcgis-solutions/latest/reference/introduction-to-3d-basemaps.htm||https://doc.arcgis.com/en/arcgis-solutions/10.9.1/reference/introduction-to-3d-basemaps.htm]]",
->                "preview": [
->                    {
->                    "name": "Slide1.JPG",
->                    "format": "image",
->                    "alt": "3D Basemaps"
->                    },
->                    {
->                    "name": "Slide2.JPG",
->                    "format": "image",
->                    "alt": "3D Basemaps"
->                    }
->                ]
->            }
+   The final properties section should look similar to the sample below. 
+
+   ``` json
+    "properties": {
+        "schemaVersion": 3,
+        "learnMoreUrl": "[[https://doc.arcgis.com/en/arcgis-solutions/latest/reference/introduction-to-3d-buildings.htm||https://doc.arcgis.com/en/arcgis-solutions/11.4/reference/introduction-to-3d-buildings.htm]]",
+        "preview": [
+            {
+                "name": "Slide1.JPG",
+                "format": "image",
+                "alt": "3D Buildings"
+            },
+            {
+                "name": "Slide2.JPG",
+                "format": "image",
+                "alt": "3D Buildings"
+            }
+        ]
+   ```
 
 6. Save the changes 
