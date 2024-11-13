@@ -16,7 +16,7 @@ To create a new solution complete the following steps:
 
 1. [Download solution item](../wiki/Download-solution-item)
 
-1. [Review and make local edits](../wiki/Review-and-make-local-edits)
+1. [Make local edits](../wiki/Make-local-edits)
 
 1. [Upload solution item](../wiki/Upload-solution-item)
 
