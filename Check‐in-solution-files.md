@@ -1,6 +1,4 @@
-After your Solution Item has been downloaded and everything is working correctly, it will need to be checked into the Solutions Item repository. This workflow assumes you have already connected to the Solution Items repository with a desktop git client such as GitHub Desktop or Source Tree and downloaded the Solution Item. 
-
-**Before checking in your solution item, ensure any gallery images you want to include have been added to the resources folder and the item.json has been updated. See [Local Edits](https://devtopia.esri.com/WebGIS/solution-items/wiki/Local-Solution-Item-Editing) for further instructions on updating this file.**  
+This topic assumes that you have made already changes to files in your local repository either by [downloading a solution-item](../wiki/Download-solution-item) or [making local edits](../wiki/Review-and-make-local-edits). When you have tested and verified your changes you follow the steps below to check-in your changes to include them in a given release.
 
 ## Commit local changes
 A commit in Git is a snapshot of changes made to a repository at a specific point in time. It represents a saved state including any modifications to files or directories. Each commit has a unique identifier, a message describing the changes made, and a pointer to the previous commit, forming a chronological history of changes. Here is how you can commit changes to your local repository:
