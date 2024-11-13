@@ -55,4 +55,7 @@ A Pull Request (PR) is a way to propose and discuss changes to a codebase. It al
 
 1. Click **Create pull request**.
 
+At this point the PR is ready for review. Reviewers will inspect the changes and may request additional changes prior to merging the PR. To make additional changes you can follow the same steps as described above: make local changes, commit changes to your local branch, push commits to the remote branch. Additional commits added to the remote branch will automatically be added to the PR, there is no need to resubmit the PR. Add a comment to the PR when you have added the requested changes.
+
+Once the reviewers approve the PR they will merge into into the branch and your changes will now be available in that branch for a given release.
 
