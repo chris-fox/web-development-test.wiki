@@ -9,6 +9,7 @@
 * [Create Solution Tools python environment](../wiki/Create-Solution-Tools-python-environment)
 * [Best practices and known issues](../wiki/Best-practices-and-known-issues)
 * [New solution checklist](../wiki/New-solution-checklist)
+* [Understanding this repository](../wiki/Understanding-this-repository)
 
 # Workflows
 ### [Create a new solution](../wiki/Create-a-new-solution)
