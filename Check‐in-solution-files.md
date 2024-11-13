@@ -24,8 +24,11 @@ Pushing changes to a remote branch in Git involves sending your committed change
 
    If the branch already exists in the remote repository, click the **Push origin** button. This will push the commits from your local branch to the remote branch.
 
-3. Browse to the [branches in the solution-items](../branches) repo and search for your branch.
-You may do this process multiple 
+3. Browse to the [branches in the solution-items](../branches) repo and search for your branch. 
+
+This branch now has your changes saved and others can view and collaborate on the changes. To make additional changes you can add additional local commits and push the changes to the remote branch.
+
+> You will be unable to push changes to the master branch or any release branches as these branches are protected.
 
 ## Submit a pull request
 Pushing changes to a remote branch in Git involves sending your committed changes from your local repository to the remote repository on a server, for example GitHub or Devtopia. This allows you to share your work with others and collaborate on projects. It also backs up your changes in case anything were to be removed or deleted on your local machine. Here is how you can push changes to your remote repository:
