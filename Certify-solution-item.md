@@ -1,4 +1,4 @@
-After your Solution has been merged into the repo and the build is run you can certify your solution is ready for release by following the steps below for the different environments. Depending on where we are in the release cycle the build may come from the master branch or a specific release branch. Most of the time we build from the master branch and we typically only switch to a release branch as we get closer to the release. We will post these changes to Teams when they are made. The Solutions are built twice a day for ArcGIS Online (12am and 12pm pacific) and ArcGIS Enterprise (4am and 4pm pacific).
+After your solution file changes have been merged into the repo and the build is run you can certify your solution is ready for release by following the steps below for the different environments. Depending on where we are in the release cycle the build may come from the master branch or a specific release branch. Most of the time we build from the master branch and we typically only switch to a release branch as we get closer to the release. We will post any changes to the release build branch to Teams when they are made. The Solutions are built twice a day for ArcGIS Online (12am and 12pm pacific) and ArcGIS Enterprise (4am and 4pm pacific).
 
 ## ArcGIS Online
 To certify your solutions for the next ArcGIS Online release complete the following steps:
@@ -16,7 +16,7 @@ To certify your solutions for the next ArcGIS Online release complete the follow
 1. Verify all items were created properly and the solution is functioning properly.
 
 ## ArcGIS Enterprise
-To certify your solutions for the next ArcGIS Enterprise release complete the following steps:
+To certify your solutions for the next version of ArcGIS Enterprise complete the following steps:
 
 1. In a browser go the [Enterprise Release Maintained Servers](https://rpublicservers.esri.com/) page.
 
