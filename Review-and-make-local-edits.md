@@ -44,8 +44,9 @@ To define the related solutions for your solution compete the following steps:
 
 1. Click **Run**.
 
-## Add Gallery Images
+## Add gallery images
 1. Follow the [Getting Started](https://esriis.sharepoint.com/:w:/r/sites/SolutionsDivision/Shared%20Documents/Solutions%20Development/Getting%20Started/Getting%20Started_README.docx?d=w8b23f5bd24514afc84b70212685ea42e&csf=1&web=1&e=5BnvxE) guide to generate your gallery images.
+   > Ensure your the resolution of your exported images is 720 x 405.
 
 1. Copy and paste the images to the resource folder for the solution item for example: "C:\git\solution-items\solutions\3D Basemaps\resources". If there is not already a resources folder you can create one.
 
