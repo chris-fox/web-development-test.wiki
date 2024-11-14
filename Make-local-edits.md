@@ -19,20 +19,16 @@ If you are making local edits to one or more solutions that has already been che
 1. Click **Create branch**. You will now make changes against this branch in your local repository.
 
 
-## Local Editing -- Adding variables
-1. Open your desktop Git Client 
-2. Change your branch to match your personal branch Ex: andy/Emergency-Debris-Management
-3. Using the [Understanding the Repository](https://devtopia.esri.com/WebGIS/solution-items/wiki/Understanding-the-Repository) reference page as a guide, locate the folder for the individual item you wish to update
-4. Using the text editor of your choice, edit the **data.json** file found in the folder.
+## Edit local files
+It is possible to make simple changes to the definition of individual items within a solution item by editing the corresponding file in the solution-items repo. For example, if you want to edit the description on a specific webmap, you can browse to the corresponding webmap folder under the C:\git\solution-items\templates\Web Map folder and edit the item.json file. Inside this json file will be a description property that corresponds to the description property on the item. By editing this property and saving this file you can change the description that will be applied when the solution is deployed.
 
-> Some common variables used in solution items you may need to add
-> 
-> * {{portalBaseUrl}} - Will be replaced with target organization's URL.
-> * {{XXX.itemId}} - Will be replaced with the new Item ID of the of the referenced item.
-> * {{XXX.url}} - Will be replaced with the new URL of the of the referenced item. 
-> * {{XXX.layer0.url}} - Will be replaced with the new URL of layer0 in the referenced feature service.
+To edit local files, complete the following steps:
 
-5. Save the changes 
+1. Browse to the file you want to edit and open it in Notepad++.
+
+1. Make the desired edits in the file.
+
+1. Click **Save**.
 
 ## Edit the manifest
 The manifest file in the repository is used to define the solutions that should build for ArcGIS Online or ArcGIS Enterprise. If you are adding a new solution, removing a solution, or want to add an existing solution to the ArcGIS Online or ArcGIS Enterprise release you will need to edit the manifest.json file.
