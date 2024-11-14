@@ -1,4 +1,4 @@
-Some local edits may be required when authoring a new solution or a new version of an existing solution. Three subtopics, [Edit the manifest](./#edit-the-manifest), [Add related solutions](./#Add-related-solutions) and [Add gallery images](./#Add-gallery-images) need to be completed for any new solution and many times when adding a new version of an existing solution.
+Some local edits may be required when authoring a new solution or a new version of an existing solution. Three subtopics, [Edit the manifest](/#edit-the-manifest), [Add related solutions](./#Add-related-solutions) and [Add gallery images](./#Add-gallery-images) need to be completed for any new solution and many times when adding a new version of an existing solution.
 
 
 During deployment variables in the JSON are replaced to reference new items created during deployment or properties on the new organization. In some cases you may need to add the variables manually to the solution item definition.  This will become apparent while testing your solution item because content will point to the original items or organization used for creation. 
