@@ -8,9 +8,7 @@ Local edits will also be required to upload and insert gallery images for soluti
 If changes are not needed or gallery images are already present skip forward to [Checking in](https://devtopia.esri.com/WebGIS/solution-items/wiki/Check-in-Solution-Item) your Solution Item. 
 
 ## Create a local branch
-If you are making local edits to an a solution that has already been checked into the repo you will need to first create a local branch to edit against. This branch can be used 
-
-1. Open GitHub Desktop and from the **Current Branch** dropdown select the branch for the current release you are working on. In most cases this will be master, but in some cases in the release cycle this may be a specific release branch (ex. release/agol-2024-06).
+If you are making local edits to one or more solutions that has already been checked into the repo you will need to first create a local branch to edit against. You can skip these steps if you have already created a branch prior to [downloading a solution item]((../wiki/Deploy-solution-item)).
 
 1. Click **Fetch origin** to see if there are any changes if there are changes click **Pull origin** to pull the latest changes from the remote repository.
 
