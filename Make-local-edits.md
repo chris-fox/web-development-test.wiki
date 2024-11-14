@@ -25,7 +25,7 @@ If changes are not needed or gallery images are already present skip forward to 
 ## Edit the manifest
 The manifest file in the repository is used to define the solutions that should build for ArcGIS Online or ArcGIS Enterprise. If you are adding a new solution, removing a solution, or want to add an existing solution to the ArcGIS Online or ArcGIS Enterprise release you will need to edit the manifest.json file.
 
-1. Open the manifest.json file in in the "C:\git\solution-items" folder in notepad++.
+1. Open the manifest.json file in in the "C:\git\solution-items" folder in Notepad++.
 
    > The manifest.json has two properties **ArcGIS Online** and **ArcGIS Enterprise**. Each property is an array of solutions that should be built for that release. The order of the solutions doesn't matter for the build but we try to keep it in alphabetical order to make it easier to find solutions in the list.
 
