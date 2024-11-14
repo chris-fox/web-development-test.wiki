@@ -1,4 +1,4 @@
-## Clone repository
+## GitHub Desktop and clone repository
 In order to work the Solution Items repository you must first clone it locally. When you clone a repo locally you are essentially downloading all the files from the repo to your local machine. This is where you will access all the tools from the repo and the files used to build the solution items.
 
 To do this you first need to install GitHub Desktop and the Git Large File Storage extension. You can then sign into your devtopia account from GitHub Desktop and clone the repo locally. 
