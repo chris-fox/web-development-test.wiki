@@ -49,3 +49,5 @@ To install Notepad++ and modify the indentation settings complete the following 
 1. Change **Indent using:** to **Space character(s)**.
 
 1. Change **Indent size:** to 4.
+
+1. Click **Close**.
