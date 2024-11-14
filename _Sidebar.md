@@ -5,8 +5,8 @@
 * [Solution item versioning](../wiki/Solution-item-versioning)
 
 # Get Started
-* [Install GitHub Desktop and clone repository](../wiki/Install-GitHub-Desktop-and-clone-repository)
-* [Create Solution Tools python environment](../wiki/Create-Solution-Tools-python-environment)
+* [Install prerequisites](../wiki/Install-prerequisites)
+* [Create python environment](../wiki/Create-python-environment)
 * [Best practices and known issues](../wiki/Best-practices-and-known-issues)
 * [New solution checklist](../wiki/New-solution-checklist)
 * [Understanding this repository](../wiki/Understanding-this-repository)
