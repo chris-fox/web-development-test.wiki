@@ -20,7 +20,9 @@ If you are making local edits to one or more solutions that has already been che
 
 
 ## Edit local files
-It is possible to make simple changes to the definition of individual items within a solution item by editing the corresponding file in the solution-items repo. For example, if you want to edit the description on a specific webmap, you can browse to the corresponding webmap folder under the C:\git\solution-items\templates\Web Map folder and edit the item.json file. Inside this json file will be a description property that corresponds to the description property on the item. By editing this property and saving this file you can change the description that will be applied when the solution is deployed.
+It is possible to make simple changes to the definition of individual items within a solution item by editing the corresponding file in the solution-items repo. For example, if you want to edit the description on a specific webmap, you can browse to the corresponding webmap folder under the C:\git\solution-items\templates\Web Map folder and edit the item.json file. Inside this json file will be a description property that corresponds to the description property on the item. By editing this property and saving this file you can change the description that will be applied when the solution is deployed. Refer to the [Understanding this repository](../wiki/Understanding-this-repository) topic to learn how to find the files for the items in your solution.
+
+While it can be quick to fix issues by editing local files it is also possible to break functionality or items as well. It is always a best practice to follow the steps in [Upload solution item](../wiki/Upload-solution-item) and [Deploy solution item](../wiki/Deploy-solution-item) to test out any changes you make to a solution.
 
 To edit local files, complete the following steps:
 
