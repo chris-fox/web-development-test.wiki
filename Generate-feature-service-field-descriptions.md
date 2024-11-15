@@ -1,17 +1,6 @@
 Including field descriptions with Feature Services can help users understand the purpose of each field and the anticipated values it contains. These field descriptions can edited manually from the item details page. We also provide a set of tools that can help you automatically generate field descriptions using AI, review the resulting descriptions and apply them to a live feature service or the a feature service definition in the repo. Field descriptions should be applied to all the feature services delivered in our solutions.
 > **_NOTE:_** You only need to apply descriptions to the source feature service fields. Views automatically inherit descriptions from the fields in the source service.
 
-## Install the dependencies
-Before you can run the Generate Schema Report Details tool you need to create a new python environment, install the required packages and set an environment variable. We provide a batch file in the repo that does this automatically.
-1. Close all instances of ArcGIS Pro.
-1. In Windows Explorer browse to the your solution-items\src folder that was created when downloading the repo.
-1. Right-click the **install-deps.bat** and click 'Run as administrator' and click 'Yes' to the User Access Control prompt.
-
-   > **_NOTE:_** In the command window, if you get a warning that the environment already exists, you type 'N' and hit enter. You have already installed the environment and don't need to finish the install.
-1. When the window closes the install has completed.
-1. Open ArcGIS Pro and click **Settings**.
-1. Select **Package Manager** and verify that soltools is selected as the Active Environment. If it is not, select it from the dropdown.
-
 ## Generate a schema report with details
 In ArcGIS Pro there are tools that allow you to generate schema reports from feature classes and feature services. These schema reports can be used as a way to visualize and explore your data model, as a data dictionary, or as the foundation for a more detailed document. Currently there is no way to store descriptions on geodatabase feature classes and as a result the out of the box schema reports don't support field descriptions. We have created a custom tool, Generate Schema Report Details, that builds off the out of the box Generate Schema Report tool that adds a 'Details' column to store descriptions on fields. When run against an existing feature service it will pull any descriptions on fields and write them to the Details field. In addition, you can use the tool to automatically generate field descriptions using ChatGPT. 
 > **_NOTE:_** For best results add an item description to your service and each layer and table to provide ChatGPT with more context when generating field descriptions. We will also use the field name, alias and domain as context for generating the description.
