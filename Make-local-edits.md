@@ -4,7 +4,7 @@ Inside this json file will be a description property that corresponds to the des
 
 While it can be quick to fix issues by editing local files it is also possible to break functionality or items as well. It is always a best practice to follow the steps in [Upload solution item](../wiki/Upload-solution-item) and [Deploy solution item](../wiki/Deploy-solution-item) to test out any changes you make to a solution.
 
-Some local edits are required when authoring a new solution or a new version of an existing solution. Three subtopics, [Edit the manifest](#edit-the-manifest), [Add related solutions](#Add-related-solutions) and [Add gallery images](#Add-gallery-images) need to be completed for any new solution and many times when adding a new version of an existing solution. Please be sure to go through each of these sections when authoring a new solution or a new version of an existing solution.
+Some local edits are required when authoring a new solution or a new version of an existing solution. Three subtopics, [Edit the manifest](#edit-the-manifest), [Edit related solutions](#Edit-related-solutions) and [Edit gallery images](#Edit-gallery-images) need to be completed for any new solution and many times when adding a new version of an existing solution. Please be sure to go through each of these sections when authoring a new solution or a new version of an existing solution.
 
 ## Create a local branch
 If you are making local edits to one or more solutions that has already been checked into the repo you will need to first create a local branch to edit against. You can skip these steps if you have already created a branch prior to [downloading a solution item]((../wiki/Deploy-solution-item)).
@@ -55,7 +55,7 @@ The manifest file in the repository is used to define the solutions that should 
 
 1. Click **Save**.
  
-## Add related solutions
+## Edit related solutions
 Related solutions help customers discover other solutions they may be interested in deploying. Related solutions can be defined for any new or existing solution items. If a solution has related solutions, these will be shown to users in two locations:
 
 * When viewing the solution under the *You may also like* section.
@@ -80,7 +80,7 @@ To define the related solutions for your solution compete the following steps:
 
 1. Click **Run**.
 
-## Add gallery images
+## Edit gallery images
 1. Follow the [Getting Started](https://esriis.sharepoint.com/:w:/r/sites/SolutionsDivision/Shared%20Documents/Solutions%20Development/Getting%20Started/Getting%20Started_README.docx?d=w8b23f5bd24514afc84b70212685ea42e&csf=1&web=1&e=5BnvxE) guide to generate your gallery images.
    > Ensure your the resolution of your exported images is 720 x 405.
 
