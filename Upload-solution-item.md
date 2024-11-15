@@ -4,11 +4,7 @@ To upload a solution item from the repository complete the following steps:
 
 1. Open GitHub Desktop and from the **Current Branch** dropdown select the branch that has the version of the solution item you want to build from.
 
-1. Open ArcGIS Pro and open an existing project or create a new project.
-
-1. From the **Insert** tab click **Add Folder**.
-
-1. Browse to and select the “C:\git\solution-items” folder and click **OK**. 
+1. Open ArcGIS Pro and in a project connect to the "solution-items" folder created when cloning the repo.
 
 1. From the Sign-in, sign into the organization you want to upload the solution item to.
 
