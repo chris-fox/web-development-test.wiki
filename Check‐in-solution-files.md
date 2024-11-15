@@ -5,7 +5,7 @@ A commit in Git is a snapshot of changes made to a repository at a specific poin
 
 1. Open GitHub Desktop and from the **Current Branch** dropdown ensure your local branch your created previously when [downloading the solution item](../wiki/Download-solution-item) or making [local edits](../wiki/Make-local-edits) is selected, for example fox/citizen-problem-reporter-3.0.
 
-1. From the **Changes** tab review the added, removed and updated files and ensure all the files you want to include in the commit are checked on. These are your staged changes for the commit.
+1. From the **Changes** tab review the added, removed and modified files and ensure all the files you want to include in the commit are checked on. These are your staged changes for the commit.
 
 1. Below the list of staged changes, you will find the Summary field to enter a commit message. Describe the changes you made in a clear and concise manner.
 
