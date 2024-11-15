@@ -14,6 +14,7 @@ In ArcGIS Pro there are tools that allow you to generate schema reports from fea
 1. Specify the **Output Formats**, you can select one or more. XLXS is the best format for reviewing the descriptions and making edits.
 1. The **Existing Details** parameter can be used if you want to apply the field descriptions from an existing Schema Report. This will typically be used by teams who are using Schema Reports to document their geodatabase feature classes. In most cases you can ignore this parameter.
 1. Optionally enable the **Generate Field Details** parameter. When enabled the tool will use ChatGPT to generate field descriptions automatically.
+   > **_NOTE:_** You must be connect to VPN to run the tool with **Generate Field Details** enabled.
 1. Optionally enable the **Overwrite Existing Field Details** parameter. If you leave disabled the tool will only use ChatGPT to generate field descriptions for fields that don't already have descriptions. When enabled it will overwrite any existing descriptions coming from the feature service.
 1. Click **Run**.
 1. When finished the Schema Report files will be in the Output Folder you specified under a folder with the same name as the Output File Name parameter.
@@ -25,7 +26,7 @@ In ArcGIS Pro there are tools that allow you to generate schema reports from fea
 You can use the Apply Schema Report Details To Feature Service tool to apply the field descriptions defined in a schema report to a feature service in ArcGIS Online/Enterprise or to a feature service in the solution-items repo.
 1. Open ArcGIS Pro and in a project connect to the "solution-items" folder created when downloading the repo. 
 1. Expand the “src” folder.
-1. Expand the **SolutionItemTools** toolbox > **Schema** toolset and double-click the Apply Schema Report Details To Feature Service tool.
+1. Expand the **SolutionItemTools** toolbox > **Schema** toolset and double-click the **Apply Schema Report Details To Feature Service** tool.
 1. In the **Schema Report** parameter browse to your Schema Report (.xlsx format) containing field descriptions.
 1. In the **Feature Service or Feature Service** Folder parameter browse to a feature service in your active portal or to a feature service in the solution-items repo.
 
