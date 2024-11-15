@@ -8,7 +8,6 @@
 * [Install prerequisites](../wiki/Install-prerequisites)
 * [Create python environment](../wiki/Create-python-environment)
 * [Best practices and known issues](../wiki/Best-practices-and-known-issues)
-* [Solution checklist](../wiki/Solution-checklist)
 * [Understanding this repository](../wiki/Understanding-this-repository)
 * [Helpful tools](../wiki/Helpful-tools)
 
