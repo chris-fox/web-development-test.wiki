@@ -37,3 +37,9 @@ Inside each folder there will 3-5 files and optionally a resources and expr fold
 The **resources** folder will contain the any resources associated with the template. This includes the thumbnail, the zip file or other file download delivered with the item, as well as any other resources delivered with the item. The thumbnail is not required and if it is not provided the template will get the default thumbnail for the item type.
 
 The **expr** folder will contain any arcade expressions extracted from the item into separate .js files. Extracting the expressions into separate files makes it easier to edit these files on disk and view the changes made.
+
+## src folder
+The **src** folder contains the SolutionItemsTools.atbx and the source code for the tools. This toolbox is used in many places in this documentation to help users work with the repository and automate solution item workflows.
+
+## history folder
+The history folder contains the online_version_matrix and enterprise_version_matrix markdown files that can be used to see what solution and specific version was available in each release of Enterprise and Online.
