@@ -10,6 +10,7 @@
 * [Best practices and known issues](../wiki/Best-practices-and-known-issues)
 * [Solution checklist](../wiki/Solution-checklist)
 * [Understanding this repository](../wiki/Understanding-this-repository)
+* [Helpful tools](../wiki/Helpful-tools)
 
 # Workflows
 ### [Create a new solution](../wiki/Create-a-new-solution)
@@ -25,3 +26,6 @@
 
 ### [Create a new solution that reuses existing content](../wiki/Create-a-new-solution-that-reuses-existing-content)
 
+### [Create a new version of a solution that reuses existing content](../wiki/Create-a-new-version-of-a-solution-that-reuses-existing-content)
+
+### [Create a new solution that modifies shared content](../wiki/Create-a-new-solution-that-modifies-shared-content)
