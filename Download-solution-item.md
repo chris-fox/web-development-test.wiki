@@ -12,11 +12,7 @@ To download a solution item to your local repository complete the following step
 
 1. Click **Create branch**. You will now make changes against this branch in your local repository.
 
-1. Open ArcGIS Pro and open an existing project or create a new project.
-
-1. From the **Insert** tab click **Add Folder**.
-
-1. Browse to and select the “C:\git\solution-items” folder and click **OK**. 
+1. Open ArcGIS Pro and in a project connect to the "solution-items" folder created when cloning the repo.
 
 1. From the Sign-in, sign into the organization that has the solution item you want to download.
 
