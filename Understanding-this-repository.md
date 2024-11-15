@@ -34,4 +34,6 @@ Inside each folder there will 3-5 files and optionally a resources and expr fold
 
 * properties.json (Optional): Contains miscellaneous settings for the template. It is commonly used for feature services to store the definition of the service and the layers included in the services.
 
-The resources folder will contain the 
+The resources folder will contain the any resources associated with the template. This includes the thumbnail, the zip file or other file download delivered with the item, as well as any other resources delivered with the item. The thumbnail is not required and if it is not provided the template will get the default thumbnail for the item type.
+
+The expr folder will contain any arcade expressions extracted from the item into separate .js files. Extracting the expressions into separate files makes it easier to edit these files on disk and view the changes made.
