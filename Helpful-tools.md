@@ -61,7 +61,7 @@ You can use the Apply Schema Report Details To Feature Service tool to apply the
 ## Clean unused folders
 Sometimes through the process of downloading solution items and discarding changes there may be left over empty folders in your local repository. These folders don't impact the repo as empty folders are not included in commits and are not pushed to the remote repository. However, the empty folders can sometimes make it difficult to navigate the repo on disk and find the specific template folder you are looking for. A tools is provided to clean out these empty folders.
 
-1. Open ArcGIS Pro and in a project connect to the "solution-items" folder created when downloading the repo. 
+1. Open ArcGIS Pro and in a project connect to the "C:\git\solution-items" folder.
 
 1. Expand the “src” folder.
 
