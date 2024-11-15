@@ -12,7 +12,9 @@ When you create a solution item it is a snapshot of those items when the solutio
 
 * To package any feature services or views in a Solution you must either own the services or be an admin in the org.
 
-* When referencing surveys in other maps or apps, for example a pop-up that opens a survey in the web app. Always include the portalUrl parameter in the url to the survey. For example: https://survey123.arcgis.com/share/7f109e188d1542548f9836a1fd03e859?portalUrl=https://arcgis4localgov2.maps.arcgis.com. This will ensure the survey will work properly when deployed to Enterprise as the portalUrl will be swizzled properly.
+* When referencing surveys in other maps or apps, for example a pop-up that opens a survey in the web app, include the portalUrl parameter in the url to the survey. For example: https://survey123.arcgis.com/share/7f109e188d1542548f9836a1fd03e859?portalUrl=https://arcgis4localgov2.maps.arcgis.com. 
+
+   > This will ensure the survey will work properly when deployed to Enterprise as the portalUrl will be swizzled properly.
 
 * Survey123 Forms authored in Survey123 Connect should have their submission url removed prior to packaging in solution. We are unable to swizzle this during deployment and this can create unexpected results for the user if they republish the survey after deployment. You can do this by opening the survey in Survey123 Connect, going to the settings, removing the submission url, saving the spreadsheet and republishing.
 
