@@ -136,6 +136,6 @@ You can use GitHub Desktop to review changes to local files and compare the chan
 
 1. Select a modified file to preview the changes. In the preview red lines show lines that were removed and green lines show lines that were added.
 
-1. To discard one or more changed files use ctrl+click or shift+click to select the files and then right-click and select **Discard changes** or **Discard X selected changes**.
+1. To discard the changes to one or more files use ctrl+click or shift+click to select the files and then right-click and select **Discard changes** or **Discard X selected changes**.
 
 1. To discard specific edits within a file, select the file to preview the changes. Hover over the left-most column for the highlighted changes, right-click and select **Discard modified lines**.
