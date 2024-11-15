@@ -7,7 +7,7 @@ Including field descriptions with Feature Services can help users understand the
 In ArcGIS Pro there are tools that allow you to generate schema reports from feature classes and feature services. These schema reports can be used as a way to visualize and explore your data model, as a data dictionary, or as the foundation for a more detailed document. Currently there is no way to store descriptions on geodatabase feature classes and as a result the out of the box schema reports don't support field descriptions. We have created a custom tool, Generate Schema Report Details, that builds off the out of the box Generate Schema Report tool that adds a 'Details' column to store descriptions on fields. When run against an existing feature service it will pull any descriptions on fields and write them to the Details field. In addition, you can use the tool to automatically generate field descriptions using ChatGPT. 
 > **_NOTE:_** For best results add an item description to your service and each layer and table to provide ChatGPT with more context when generating field descriptions. We will also use the field name, alias and domain as context for generating the description.
 
-1. Open ArcGIS Pro and in a project connect to the "solution-items" folder created when downloading the repo.
+1. Open ArcGIS Pro and in a project connect to the "C:\git\solution-items" folder.
 
 1. Expand the “src” folder.
 
@@ -42,7 +42,7 @@ In ArcGIS Pro there are tools that allow you to generate schema reports from fea
 ### Apply schema report to feature service
 You can use the Apply Schema Report Details To Feature Service tool to apply the field descriptions defined in a schema report to a feature service in ArcGIS Online/Enterprise or to a feature service in the solution-items repo.
 
-1. Open ArcGIS Pro and in a project connect to the "solution-items" folder created when downloading the repo. 
+1. Open ArcGIS Pro and in a project connect to the "C:\git\solution-items" folder.
 
 1. Expand the “src” folder.
 
