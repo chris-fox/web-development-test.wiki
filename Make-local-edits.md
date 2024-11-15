@@ -126,7 +126,7 @@ To define the related solutions for your solution compete the following steps:
 
 1. Click **Save**.
 
-### Review local changes
+## Review local changes
 You can use GitHub Desktop to review changes to local files and compare the changes that were made. This is helpful to understand specifically what changes were made and if the correct changes were made. You also have the ability to discard changes that were not intended to be made. To review local changes complete the following steps:
 
 1. Open GitHub Desktop and from the **Current Branch** dropdown ensure your local branch your created previously is selected.
