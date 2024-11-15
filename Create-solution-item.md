@@ -1,4 +1,4 @@
-When you create a solution item it is a snapshot of those items when the solution is created. Any changes you make to the items after the solution item was created they will have no impact on the Solution. If you need to make changes to any items you will need to recreate the solution item to incorporate the changes.
+When you create a solution item it is a snapshot of those items when the solution is created. Any changes you make to the items after the solution item was created will have no impact on the Solution. If you need to make changes to any items you will need to recreate the solution item to incorporate the changes.
 
 ## Create solution
 1. In a browser login to your organization containing the items you want to package as a solution.
