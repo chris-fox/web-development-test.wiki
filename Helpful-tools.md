@@ -1,3 +1,8 @@
+This topic describes tools that can be helpful when developing solution items. In this topic you will find the following sections:
+
+* [Generate feature service descriptions](#Generate-feature-service-field-descriptions). Use these tools to automate the creation of feature service descriptions using AI.
+
+* [Clean unused folders](#Clean-unused-folders). Use this tool to delete empty or unused folders in your local repository.
 
 ## Generate feature service field descriptions
 Including field descriptions with Feature Services can help users understand the purpose of each field and the anticipated values it contains. These field descriptions can edited manually from the item details page. We also provide a set of tools that can help you automatically generate field descriptions using AI, review the resulting descriptions and apply them to a live feature service or the a feature service definition in the repo. Field descriptions should be applied to all the feature services delivered in our solutions.
