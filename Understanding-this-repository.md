@@ -42,4 +42,4 @@ The **expr** folder will contain any arcade expressions extracted from the item 
 The **src** folder contains the SolutionItemsTools.atbx and the source code for the tools. This toolbox is used in many places in this documentation to help users work with the repository and automate solution item workflows.
 
 ## history folder
-The **history** folder contains the online_version_matrix and enterprise_version_matrix markdown files that can be used to see what solution and specific version was available in each release of Enterprise and Online.
+The **history** folder contains the online_version_matrix and enterprise_version_matrix markdown files that can be used to see what solutions and specific versions were available in each release of Enterprise and Online.
