@@ -3,7 +3,7 @@ This topic assumes that you have made already changes to files in your local rep
 ## Commit local changes
 A commit in Git is a snapshot of changes made to a repository at a specific point in time. It represents a saved state including any modifications to files or directories. Each commit has a unique identifier, a message describing the changes made, and a pointer to the previous commit, forming a chronological history of changes. Here is how you can commit changes to your local repository:
 
-1. Open GitHub Desktop and from the **Current Branch** dropdown ensure your local branch your created previously when [downloading the solution item](../wiki/Download-solution-item) or making [local edits](../wiki/Make-local-edits) is selected, for example fox/citizen-problem-reporter-3.0.
+1. Open GitHub Desktop and from the **Current Branch** dropdown ensure your local branch you created previously when [downloading the solution item](../wiki/Download-solution-item) or making [local edits](../wiki/Make-local-edits) is selected, for example fox/citizen-problem-reporter-3.0.
 
 1. From the **Changes** tab review the the new, deleted and modified files and ensure all the files you want to include in the commit are checked on. These are your staged changes for the commit.
 
