@@ -24,7 +24,7 @@ Inside each folder there will 3-5 files and optionally a resources and expr fold
 
 * **template.json** (Required): Contains three key properties:
    
-   * **resources**: References the resources associated the template. This includes the thumbnail, the zip file or other file download delivered with the item, as well as any other resources delivered with the item.
+   * **resources**: References the resources associated with the template. This includes the thumbnail, the zip file or other file download delivered with the item, as well as any other resources delivered with the item.
    
    * **dependencies**: A list of IDs that correspond to templates that this template has a dependency on. For example a web map would have dependencies on the feature services that are referenced by the web map.
 
