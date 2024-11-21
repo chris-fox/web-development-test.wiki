@@ -64,4 +64,4 @@ A basic Git workflow is a process that developers follow to manage changes in th
    - You will see a prompt to create a pull request for your recently pushed branch. Click on "Compare & pull request."
    - Fill in any additional details and click "Create pull request."
 10. **Review and Merge**
-    - Collaborate with your team to review the changes. Once approved, you the pull request can be merged into the main branch directly on GitHub or Devtopia.
+    - Collaborate with your team to review the changes. Once approved, the pull request can be merged into the main branch directly on GitHub or Devtopia.
