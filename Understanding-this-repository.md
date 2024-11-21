@@ -7,7 +7,7 @@ The solutions folder at the root of the repository contain the definitions of al
 
 * **data.json**: Contains a reference to the templates (items and groups) contained within the solution as well as the definition of any parameters configured for the solution (ex. spatial reference).
 
-* **README.md**: A helpful listing with links to the templates (items and groups) contained within the solution.
+* **README.md**: A helpful listing with links to the templates (items and groups) contained within the solution. This is purely for reference and easy navigation in GitHub and does not affect the content of the Solution.
 
 * **_Thumbnail image_**: The filename will vary but this will be the image used as the thumbnail for the solution
 
