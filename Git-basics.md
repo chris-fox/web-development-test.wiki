@@ -18,7 +18,6 @@ Understanding these terms will help you navigate and utilize Git effectively.
 | Commit   | A snapshot of your changes. Each commit has a unique ID and includes a message describing the changes. | 
 | Branch   | A parallel version of the repository. It allows you to work on different features or fixes without affecting the main codebase. |
 | Merge    | The process of combining changes from different branches. This can create a new commit that includes changes from both branches. |
-| Clone    | A copy of a repository that is downloaded to your local machine. This allows you to work on the project offline. |
 | Pull     | Fetching changes from a remote repository and merging them into your local branch. |
 | Push     | Sending your committed changes from your local repository to a remote repository. |
 
