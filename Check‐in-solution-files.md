@@ -49,7 +49,7 @@ A Pull Request (PR) is a way to propose and discuss changes to a codebase. It al
 
    > It is easiest to check on the checklist items after the Pull Request is submitted. Take note of all the checklist items and fix any items that are missing before submitting the PR. You can then check on the items after submitting the PR.
 
-1. If not using a template for a new solution or version update, provide a description of the changes and the solutions that are impacted.
+1. If not using a template for a new solution or version update, delete the existing text and then provide a description of the changes and the solutions that are impacted.
 
 1. Click **Create pull request**.
 
