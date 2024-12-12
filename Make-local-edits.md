@@ -79,6 +79,8 @@ To define the related solutions for your solution compete the following steps:
 
 1. From the **Related Solution Items** parameter, choose one or more solutions that should be related to the solution.
 
+   > Solutions will display in the order they are added to this parameter in the **You may also like** section of the Solutions app. 
+
 1. Click **Run**.
 
 ## Edit gallery images
