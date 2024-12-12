@@ -1,4 +1,4 @@
-It is possible to make simple changes to the definition of individual items within a solution item by editing the corresponding file in the solution-items repo. For example, if you want to edit the description on a specific webmap, you can browse to the corresponding webmap folder under the C:\git\solution-items\templates\Web Map folder and edit the item.json file. 
+It is possible to make simple changes to the definition of individual items within a solution item by editing the corresponding file in the solution-items repo. For example, if you want to edit the description on a specific webmap, you can browse to the corresponding webmap folder under the `C:\git\solution-items\templates\Web Map` folder and edit the item.json file. 
 
 Inside this json file will be a description property that corresponds to the description property on the item. By editing this property and saving this file you can change the description that will be applied when the solution is deployed. Refer to the [Understanding this repository](../wiki/Understanding-this-repository) topic to learn how to find the files for the items in your solution.
 
@@ -20,14 +20,14 @@ If you are making local edits to one or more solutions that has already been che
 ## Edit local files
 
 ### JSON files
-1. Browse browse to the file under C:\git\solution-items\ that you want to edit and open it in Notepad++.
+1. Browse browse to the file under `C:\git\solution-items\` that you want to edit and open it in Notepad++.
 
 1. Make the desired edits in the file.
 
 1. Click **Save**.
 
 ### ZIP or Image files
-1. Browse browse to the file under C:\git\solution-items\ that you want to replace.
+1. Browse browse to the file under `C:\git\solution-items\` that you want to replace.
 
 1. Copy and paste the new file into the folder.
 
@@ -38,7 +38,7 @@ If you are making local edits to one or more solutions that has already been che
 ## Edit the manifest
 The manifest file in the repository is used to define the solutions that should build for ArcGIS Online or ArcGIS Enterprise. If you are adding a new solution, removing a solution, or want to add an existing solution to the ArcGIS Online or ArcGIS Enterprise release you will need to edit the manifest.json file.
 
-1. Open the manifest.json file in in the "C:\git\solution-items" folder in Notepad++.
+1. Open the manifest.json file in in the `C:\git\solution-items` folder in Notepad++.
 
    > The manifest.json has two properties **ArcGIS Online** and **ArcGIS Enterprise**. Each property is an array of solutions that should be built for that release. The order of the solutions doesn't matter for the build but we try to keep it in alphabetical order to make it easier to find solutions in the list.
 
@@ -69,7 +69,7 @@ To define the related solutions for your solution compete the following steps:
 
 1. From the **Insert** tab click **Add Folder**.
 
-1. Browse to and select the “C:\git\solution-items” folder and click **OK**. 
+1. Browse to and select the `C:\git\solution-items` folder and click **OK**. 
 
 1. In the **Catalog** pane, expand **Folders** > **solution-items** > **src** > **SolutionItemTools.atbx**. 
 
@@ -85,9 +85,9 @@ To define the related solutions for your solution compete the following steps:
 1. Follow the [Getting Started](https://esriis.sharepoint.com/:w:/r/sites/SolutionsDivision/Shared%20Documents/Solutions%20Development/Getting%20Started/Getting%20Started_README.docx?d=w8b23f5bd24514afc84b70212685ea42e&csf=1&web=1&e=5BnvxE) guide to generate your gallery images.
    > Ensure your the resolution of your exported images is 720 x 405.
 
-1. Copy and paste the images to the resource folder for the solution item for example: "C:\git\solution-items\solutions\3D Basemaps\resources". If there is not already a resources folder you can create one.
+1. Copy and paste the images to the resource folder for the solution item for example: `C:\git\solution-items\solutions\3D Basemaps\resources`. If there is not already a resources folder you can create one.
 
-1. Open the item.json file in the same solutions folder, for example "C:git\solution-items\solutions\3D Basemaps" in Notepad++. 
+1. Open the item.json file in the same solutions folder, for example `C:git\solution-items\solutions\3D Basemaps` in Notepad++. 
 
 1. Locate the the properties property and add the following property
 
