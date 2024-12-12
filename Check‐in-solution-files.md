@@ -13,6 +13,8 @@ A commit in Git is a snapshot of changes made to a repository at a specific poin
 
 You can add multiple commits to your branch. This is helpful when you are making different specific changes to your solution. For example you might make a commit resolving an issue for a Dashboard and then another commit to update gallery images in your solution. Separating changes into multiple commits make it easier to go back to a specific change and potentially revert or undo it if it causes a problem.
 
+> It is possible to undo commits to undo the change prior to pushing to the remote branch. Once you push to remote this is no longer possible.
+
 ## Push changes to remote branch
 Pushing changes to a remote branch in Git involves sending your committed changes from your local repository to the remote repository on a server, for example GitHub or Devtopia. This allows you to share your work with others and collaborate on projects. It also backs up your changes in case anything were to be removed or deleted on your local machine. Here is how you can push changes to your remote repository:
 
