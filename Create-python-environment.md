@@ -1,7 +1,7 @@
 Before running the Solution Item Tools you need to create a new python environment, install the required python packages, and set an environment variable. To assist with this process a batch file is provided in the repo to do this for you.
 
 1. Close all instances of ArcGIS Pro.
-1. In Windows Explorer browse to the your C:\git\solution-items\src folder.
+1. In Windows Explorer browse to the your `C:\git\solution-items\src` folder.
 1. Right-click the **install-deps.bat**, click **Run as administrator** and click **Yes** to the User Access Control prompt.
 
    > In the command window, if you get a warning that the environment already exists, you type 'N' and hit enter. You have already installed the environment and don't need to finish the install.
