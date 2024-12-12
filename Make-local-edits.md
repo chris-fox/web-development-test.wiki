@@ -94,7 +94,8 @@ To define the related solutions for your solution compete the following steps:
     "preview": [],
    ```
 
-1. For each gallery image, add the section of code below to the new property. Be sure to advance the slide number for each image and provide alt text. The extension case needs to match the extension case of the file in the resources folder. If it doesn't match the gallery image won't load in the solutions app.
+1. For each gallery image, add the section of code below to the new property. Be sure to advance the slide number for each image and provide alt text.    
+   > Ensure extension case matches the extension case of the file in the resources folder (.JPG vs .jpg). If it doesn't match the gallery image won't load in the solutions app.
 
    ``` json
     {
