@@ -56,13 +56,14 @@ The manifest file in the repository is used to define the solutions that should 
 1. Click **Save**.
  
 ## Edit related solutions
-Related solutions help customers discover other solutions they may be interested in deploying. Related solutions can be defined for any new or existing solution items. The related solutions you define in your solution item should match the related solutions defined in your solution product brief. If a solution has related solutions, they will be shown to users in two locations:
+Related solutions help customers discover other solutions they may be interested in deploying. Related solutions can be defined for any new or existing solution items. If a solution has related solutions, they will be shown to users in two locations:
 
 * When viewing the solution under the **You may also like** section.
 
 * When the user is logged and has deployed at least one solution, the **Suggested for you** filter option is available. When enabled it will filter the gallery to show solutions related to the user's deployed solutions.
 
 To define the related solutions for your solution compete the following steps:
+> The related solutions you define in your solution item should match the related solutions defined in your solution product brief. 
 
 1. Open ArcGIS Pro and open an existing project or create a new project.
 
