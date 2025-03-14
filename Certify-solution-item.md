@@ -3,7 +3,9 @@ After your solution file changes have been merged into the repo and the build is
 Solutions are are built for our certification environments in two ways:
 
 ### Automatically
-When files associated with a solution are modified and merged into the next release branch via a PR the solution item is automatically built to the certification environment. We are using github actions to automate this build and it typically finishes within a few minutes of the PR being merged. You can [view the status](https://devtopia.esri.com/WebGIS/solution-items/actions/workflows/build_solution_changes.yml) of this automated build once your PR has been merged. When a green check mark is displayed next to your PR your solution item has been successfully built and is ready to certify.
+When files associated with a solution are modified and merged into the next release branch via a PR the solution item is automatically built to the certification environment. We are using github actions to automate this build and it typically finishes within a few minutes of the PR being merged. 
+
+You can see the status of this automatic build in Devtopia via the [Build To Online Certify and Enterprise](https://devtopia.esri.com/WebGIS/solution-items/actions/workflows/build_solution_changes.yml) workflow under the Actions tab. In the list find your PR and when a green check mark is displayed next to your PR the solution item has been successfully built and is ready to certify.
 
 ### Scheduled
 There are some changes that will not trigger an automatic build, such as adding a new solution to the manifest. These changes will be included when the next scheduled build runs which are scheduled daily at the following times:
