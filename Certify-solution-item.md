@@ -1,4 +1,15 @@
-After your solution file changes have been merged into the repo and the build is run you can certify your solution is ready for release by following the steps below for the different environments. Depending on where we are in the release cycle the build may come from the master branch or a specific release branch. Most of the time we build from the master branch and we typically only switch to a release branch as we get closer to the release. We will post any changes to the release build branch to Teams when they are made. The Solutions are built twice a day for ArcGIS Online (12am and 12pm pacific) and ArcGIS Enterprise (4am and 4pm pacific).
+After your solution file changes have been merged into the repo and the build is run you can certify your solution is ready for release by following the steps below for the different environments. Depending on where we are in the release cycle the build may come from the master branch or a specific release branch. Most of the time we build from the master branch and we typically only switch to a release branch as we get closer to the release. We will post any changes to the release build branch to Teams when they are made. 
+
+Solutions are are built for our certification environments in two ways:
+
+### Automatically
+When files associated with a solution are modified and merged into the next release branch via a PR the solution item is automatically built to the certification environment. We are using github actions to do this and typically finishes within a few minutes of the PR being merged. You can view the status of these builds by going [here](https://devtopia.esri.com/WebGIS/solution-items/actions/workflows/build_solution_changes.yml) and looking for the status of your PR. Once it displays a green check mark next your PR your solution item is ready to certify.
+
+### Scheduled
+There are some changes that will not trigger an automatic build, such as adding a new solution to the manifest. These changes will be included when the next scheduled build runs which are scheduled daily at the following times:
+
+* Online: 12:00 to 12;30 AM Pacific / 3:00 - 3:30 AM Eastern
+* Enterprise: 12:45 to 1:15 AM Pacific / 3:45 - 4:15 AM Eastern
 
 ## ArcGIS Online
 To certify your solutions for the next ArcGIS Online release complete the following steps:
