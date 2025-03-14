@@ -1,4 +1,4 @@
-After your solution file changes have been merged into the repo and the build is run you can certify your solution is ready for release by following the steps below for the different environments. Depending on where we are in the release cycle the build may come from the master branch or a specific release branch. Most of the time we build from the master branch and we typically only switch to a release branch as we get closer to the release. We will post any changes to the release build branch to Teams when they are made. 
+After your solution file changes have been merged into the repo and the build is run you can certify your solution is ready for release by following the steps below for the different environments described below. Depending on where we are in the release cycle the build may come from the master branch or a specific release branch. Most of the time we build from the master branch and we typically only switch to a release branch as we get closer to the release. We will post any changes to the release build branch to Teams when they are made. 
 
 Solutions are are built for our certification environments in two ways:
 
