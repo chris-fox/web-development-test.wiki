@@ -8,7 +8,7 @@ When files associated with a solution are modified and merged into the next rele
 ### Scheduled
 There are some changes that will not trigger an automatic build, such as adding a new solution to the manifest. These changes will be included when the next scheduled build runs which are scheduled daily at the following times:
 
-* Online: 12:00 to 12;30 AM Pacific / 3:00 - 3:30 AM Eastern
+* Online: 12:00 to 12:30 AM Pacific / 3:00 - 3:30 AM Eastern
 * Enterprise: 12:45 to 1:15 AM Pacific / 3:45 - 4:15 AM Eastern
 
 ## ArcGIS Online
