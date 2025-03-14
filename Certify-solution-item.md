@@ -13,7 +13,7 @@ There are some changes that will not trigger an automatic build, such as adding 
 * Online: 12:00 to 12:30 AM Pacific / 3:00 - 3:30 AM Eastern
 * Enterprise: 12:45 to 1:15 AM Pacific / 3:45 - 4:15 AM Eastern
 
-You can see the status of these scheduled builds in Teams via the [Automated Testing Channel](https://teams.microsoft.com/l/channel/19%3Ae1c3396b44004fbaba535d39bdce3c61%40thread.skype/Automated%20Testing?groupId=58150bd2-f004-4c79-91a5-cdb4733a7a12&tenantId=aee6e3c9-711e-4c7c-bd27-04f2307db20d). Look for a post called Solution Item Daily Builds - Online or Solution Item Daily Builds - Enterprise. If there were any failures it will list the names of the solutions that failed.
+You can see the status of these scheduled builds in Teams via the [Automated Testing Channel](https://teams.microsoft.com/l/channel/19%3Ae1c3396b44004fbaba535d39bdce3c61%40thread.skype/Automated%20Testing?groupId=58150bd2-f004-4c79-91a5-cdb4733a7a12&tenantId=aee6e3c9-711e-4c7c-bd27-04f2307db20d). Look for a post called 'Solution Item Daily Builds - Online' or 'Solution Item Daily Builds - Enterprise'. If there were any failures it will list the names of the solutions that failed in the post.
 
 ## ArcGIS Online
 To certify your solutions for the next ArcGIS Online release complete the following steps:
