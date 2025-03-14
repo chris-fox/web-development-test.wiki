@@ -5,7 +5,7 @@ Solutions are are built for our certification environments in two ways:
 ### Automatically
 When files associated with a solution are modified and merged into the next release branch via a PR the solution item is automatically built to the certification environment. We are using github actions to automate this build and it typically finishes within a few minutes of the PR being merged. 
 
-You can see the status of this automatic build in Devtopia via the [Build To Online Certify and Enterprise](https://devtopia.esri.com/WebGIS/solution-items/actions/workflows/build_solution_changes.yml) workflow under the Actions tab. In the list find your PR and when a green check mark is displayed next to your PR the solution item has been successfully built and is ready to certify.
+You can see the status of this automatic build in repo via the [Build To Online Certify and Enterprise](https://devtopia.esri.com/WebGIS/solution-items/actions/workflows/build_solution_changes.yml) workflow under the Actions tab. In the list find your PR and when a green check mark is displayed next to your PR the solution item has been successfully built and is ready to certify.
 
 ### Scheduled
 There are some changes that will not trigger an automatic build, such as adding a new solution to the manifest. These changes will be included when the next scheduled build runs which are scheduled daily at the following times:
@@ -13,7 +13,7 @@ There are some changes that will not trigger an automatic build, such as adding 
 * Online: 12:00 to 12:30 AM Pacific / 3:00 - 3:30 AM Eastern
 * Enterprise: 12:45 to 1:15 AM Pacific / 3:45 - 4:15 AM Eastern
 
-You can see the status of these scheduled builds in Teams via the [Automated Testing Channel](https://teams.microsoft.com/l/channel/19%3Ae1c3396b44004fbaba535d39bdce3c61%40thread.skype/Automated%20Testing?groupId=58150bd2-f004-4c79-91a5-cdb4733a7a12&tenantId=aee6e3c9-711e-4c7c-bd27-04f2307db20d)
+You can see the status of these scheduled builds in Teams via the [Automated Testing Channel](https://teams.microsoft.com/l/channel/19%3Ae1c3396b44004fbaba535d39bdce3c61%40thread.skype/Automated%20Testing?groupId=58150bd2-f004-4c79-91a5-cdb4733a7a12&tenantId=aee6e3c9-711e-4c7c-bd27-04f2307db20d). Look for a post called Solution Item Daily Builds - Online or Solution Item Daily Builds - Enterprise. If there were any failures it will list the names of the solutions that failed.
 
 ## ArcGIS Online
 To certify your solutions for the next ArcGIS Online release complete the following steps:
