@@ -1,14 +1,14 @@
 # Key Concepts
 * [Git basics](../wiki/Git-basics)
 * [JSON basics](../wiki/JSON-basics)
-* [Solution item definition](../wiki/Solution-item-definition)
-* [Solution item versioning](../wiki/Solution-item-versioning)
 
 # Get Started
 * [Install prerequisites](../wiki/Install-prerequisites)
 * [Create python environment](../wiki/Create-python-environment)
 * [Best practices and known issues](../wiki/Best-practices-and-known-issues)
 * [Understanding this repository](../wiki/Understanding-this-repository)
+* [Solution item definition](../wiki/Solution-item-definition)
+* [Solution item versioning](../wiki/Solution-item-versioning)
 * [Helpful tools](../wiki/Helpful-tools)
 
 # Workflows
