@@ -24,8 +24,6 @@ Below are some best practices to do prior to creating your solution item that wi
 
 * Hosted Notebooks can contain references to old items. Clear all outputs in the notebook before packaging it with the solution. 
 
-* Hosted Notebooks consume credits, ensure you are using the minimum [runtime level](https://doc.arcgis.com/en/arcgis-online/create-maps/specify-the-runtime-of-a-notebook.htm) required for the notebook. 
-
 * Layer references in Pro projects can't be swizzled during deployment. If the service References to feature services delivered with the solution should be removed. Consider leaving them as broken datasources that can be repaired as first step in a task delivered with the project.
 
 * Any items that are downloads, for example Desktop Application Templates, Pro Project Packages, CSV, or Excel items need to be less than 50 MBs in size. This is the maximum allowable size for a resource on an item.
