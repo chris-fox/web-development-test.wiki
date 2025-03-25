@@ -5,8 +5,8 @@
 # Get Started
 * [Install prerequisites](../wiki/Install-prerequisites)
 * [Create python environment](../wiki/Create-python-environment)
-* [Understanding this repository](../wiki/Understanding-this-repository)
 * [Solution item definition](../wiki/Solution-item-definition)
+* [Understanding this repository](../wiki/Understanding-this-repository)
 * [Solution item versioning](../wiki/Solution-item-versioning)
 * [Helpful tools](../wiki/Helpful-tools)
 
