@@ -1,6 +1,7 @@
 When you create a solution item it is a snapshot of those items when the solution is created. Any changes you make to the items after the solution item was created will have no impact on the Solution. If you need to make changes to any items you will need to recreate the solution item to incorporate the changes.
 
-## Best practices and known issues
+<details>
+<summary><h2>Best practices and known issues</h2></summary>
 Below are some best practices to do prior to creating your solution item that will save you having to go back to update the items and re-create the solution. 
 
 * Document all of your items and groups. At a minimum provide a summary, description, and tags. 
@@ -30,6 +31,7 @@ Below are some best practices to do prior to creating your solution item that wi
 * Any items that are downloads, for example Desktop Application Templates, Pro Project Packages, CSV, or Excel items need to be less than 50 MBs in size. This is the maximum allowable size for a resource on an item.
 
 * Map packages created using Field Maps Designer for offline workflows are not supported. 
+</details>
 
 ## Create solution
 1. In a browser login to your organization containing the items you want to package as a solution.
