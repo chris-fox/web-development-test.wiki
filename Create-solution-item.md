@@ -1,8 +1,8 @@
 When you create a solution item it is a snapshot of those items when the solution is created. Any changes you make to the items after the solution item was created will have no impact on the Solution. If you need to make changes to any items you will need to recreate the solution item to incorporate the changes.
 
+<h2>Best practices and known issues</h2>
 <details>
-<summary><h2>Best practices and known issues</h2></summary>
-Below are some best practices to do prior to creating your solution item that will save you having to go back to update the items and re-create the solution. 
+<summary>Below are some best practices to do prior to creating your solution item that will save you having to go back to update the items and re-create the solution.</summary>
 
 * Document all of your items and groups. At a minimum provide a summary, description, and tags. 
 
