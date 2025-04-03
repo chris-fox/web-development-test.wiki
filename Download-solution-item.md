@@ -33,6 +33,3 @@ To download a solution item to your local repository complete the following step
    If the tool fails, log a new [Troubleshooting Assistance](https://devtopia.esri.com/WebGIS/solutions-development-support/issues/new/choose) issue in the solutions-development-support repo.
 
    When the tool successfully runs it will download the solution item as files in your local repository (`C:\git\solution-items`). You can view the files changes using GitHub Desktop as discussed in the [Review and make local edits](../wiki/Review-and-make-local-edits) topic.
-
-## Solution Contents parameter
-_This section needs work. Discussed potential enhancements to the download tool with Ted to make it easier to understand and document._
