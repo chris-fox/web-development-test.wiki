@@ -20,13 +20,15 @@ To download a solution item to your local repository complete the following step
 
 1. Open the **Download Solution Item** tool.
 
-1. The **Output Folder** parameter should default to `C:\git\solution-items`.
-
 1. In the **Item ID** paste the item ID of the solution item you want to download.
 
 1. Optionally, enable the **Use Default Thumbnails** parameter. When enabled each item in the solution will use the default thumbnail for the item type. This is the default behavior and should only be unchecked if you have items that need to have thumbnails different from the default item type thumbnail.
 
-1. Optionally, enable the **Overwrite Released Templates (For Testing Only)** parameter. This will overwrite all downloaded templates even those have already been released so you can compare the changes in GitHub Desktop. After comparing, the changes need to be discarded and the tool rerun without this setting.
+1. Optionally, enable the **Download Released Templates (Silent Update)** parameter. By default only templates with a status of Not Released will be downloaded. When this setting is enabled changes to Released templates will also be downloaded.
+
+   > The tool will display two read-only parameters listing all the templates included in the solution by their release status. Released templates are versions of an item or group that have gone out to users in a release of a solution and it means they may have already been deployed to a user. Not Released templates are versions of an item or group that has not gone out in a release of a solution. 
+   >
+   > This is important because if you make a silent update (modify a released template) you will have users with the same version of the solution, but potentially different functionality or capabilities between their versions. Silent updates should only be reserved for functionality that is not significantly impact the capabilities of the solution and is not important to note in a release note for users and technical support.
 
 1. Click **Run**.
 
