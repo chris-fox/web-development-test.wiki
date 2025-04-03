@@ -25,7 +25,7 @@ To create a new solution complete the following steps:
    At this point you will again test your solution and verify all items were created successfully and the solution is functioning properly. If you discover issues or changes that need to be made you have two options:
 
    ### Edit files on disk
-   For simple changes you may find it easiest to make the changes by editing the files in your local repository. This requires an understanding of JSON and how different item settings are written to the item JSON. After making your local changes you can re-test the solution by uploading the solution item and deploying it again. 
+   For some changes you may find it easiest to make the changes by editing the files in your local repository. This requires an understanding of JSON and how different item settings are written to the item JSON. After making your local changes you can re-test the solution by uploading the solution item and deploying it again. 
 
    1. [Make local edits](../wiki/Make-local-edits)
 
@@ -33,8 +33,25 @@ To create a new solution complete the following steps:
 
    1. [Deploy solution item](../wiki/Deploy-solution-item)
 
-   For bigger changes it will be easiest to go to the original items and make the changes directly to the items. You can then start back at step 1 and re-create the solution item. You can the re-download the solution item to view and test the changes.
+   ### Edit items in ArcGIS Online
+   For most changes it will be easiest to edit the items in ArcGIS Online, re-package, and download the solution. Since it is possible that you already made local changes to your solution, it is best practice to upload you solution from the local repository and deploy new items in your organization. If you go back to the original items you packaged in step 1 you will lose any local changes you have made since. 
 
+   When you upload from the repository to make changes, you will want to enable the Insert Original ID Tags parameter in the **Upload Solution Item** tool. You will also use a new Recreate a Solution tool
+
+   1. [Upload solution item](../wiki/Upload-solution-item)
+
+   1. [Deploy solution item](../wiki/Deploy-solution-item)
+
+   1. [Recreate solution item](../wiki/Recreate-solution-item)
+
+   1. [Download solution item](../wiki/Download-solution-item)
+
+   1. [Make local edits](../wiki/Make-local-edits)
+
+   1. [Upload solution item](../wiki/Upload-solution-item)
+
+   1. [Deploy solution item](../wiki/Deploy-solution-item)
+   
    When you have resolved all the issues you can proceed to the next step as you are now ready to check your solution files into the repo and have it included in the build for certification.
 
 1. [Check-in solution files](../wiki/Check‐in-solution-files)
