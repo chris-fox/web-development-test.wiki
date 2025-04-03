@@ -1,4 +1,4 @@
-When you create a solution item it is a snapshot of those items when the solution is created. Any changes you make to the items after the solution item was created will have no impact on the Solution. If you need to make changes to any items you will need to recreate the solution item to incorporate the changes.
+When you create a solution item it is a snapshot of those items when the solution is created. Any changes you make to the items after the solution item was created will have no impact on the solution. If you need to make changes to any items you will need to recreate the solution item to incorporate the changes.
 
 <h2>Best practices and known issues</h2>
 <details>
@@ -14,7 +14,7 @@ When you create a solution item it is a snapshot of those items when the solutio
 
    > If a view is being shared and doesn't require update or delete permissions, disable them. If a view is intended to be shared with the public (everyone) and requires editing, enable Public Data Collection. 
 
-* To package any feature services or views in a Solution you must either own the services or be an admin in the org.
+* To package any feature services or views in a solution you must either own the services or be an admin in the org.
 
 * When referencing surveys in other maps or apps, for example a pop-up that opens a survey in the web app, include the portalUrl parameter in the url to the survey. For example: https://survey123.arcgis.com/share/7f109e188d1542548f9836a1fd03e859?portalUrl=https://arcgis4localgov2.maps.arcgis.com. 
 
@@ -38,9 +38,9 @@ When you create a solution item it is a snapshot of those items when the solutio
 
 1. Create a new group in the organization.
 
-1. Name the group the name of your Solution.
+1. Name the group the name of your solution.
 
-1. Share all the items you want to include in the Solution with the group.
+1. Share all the items you want to include in the solution with the group.
 
    > Previously we have documented that you don't need to include everything, just the apps. However, as a best practice we are now recommending that you share every item with the group.
 
