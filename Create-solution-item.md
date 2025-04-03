@@ -50,17 +50,17 @@ When you create a solution item it is a snapshot of those items when the solutio
 
 1. Optionally enable the **Embed groups in solution?** parameter if you want to include groups as part of the solution. Provide the IDs of the groups separated by a comma.
 
-1. In the **Credentials in source organization** parameter provide the username, password and portal for the organization that owns your group and items you want to create a solution from.
+1. In the **Credentials in source organization** parameter provide the username, password and portal for the organization that owns your group and items you want to package as solution.
 
 1. In the **Credentials in destination organization** parameter provide the username, password and portal for the organization that you create the solution item in. This can be the same as the source organization.
 
 1. Click **Create Solution**.
 
-   > This will open the My Templates page and a progressor will display on the card as the solution item is being created. When it finishes you should receive a message that the solution was successfully created. If it fails, ensure all the correct items were shared with the group and you own all the items or are an admin in the organization. If it is still failing log a new [Troubleshooting Assistance](https://devtopia.esri.com/WebGIS/solutions-development-support/issues/new/choose) issue in the solutions-development-support repo.
+   > A progressor will display as the solution is being created. When it finishes you should see a link to a new solution item in your organization. If it fails, you will see an error, ensure all the correct items were shared with the group and you own all the items or are an admin in the organization. If it is still failing log a new [Troubleshooting Assistance](https://devtopia.esri.com/WebGIS/solutions-development-support/issues/new/choose) issue in the solutions-development-support repo.
 
-1. Click the solution card to open the Solution item details page in your org.
+1. Click the solution item ID link to open the solution item details page in your org.
 
-1. On the item details page verify all the items associated with the Solution appear under the Solution Contents.
+1. On the item details page verify all the items associated with the solution appear under the Solution Contents section.
 
 ## Configure spatial reference parameter
 When deploying a solution it is possible to prompt a user to specify the spatial reference they want to apply to feature services created during the deployment. To configure this parameter, complete the following steps:
