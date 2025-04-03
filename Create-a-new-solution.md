@@ -22,9 +22,16 @@ To create a new solution complete the following steps:
 
 1. [Deploy solution item](../wiki/Deploy-solution-item)
 
-   At this point you will again test your solution and verify all items were created successfully and the solution is functioning properly. If you discover issues or changes that need to be made you have two options.
+   At this point you will again test your solution and verify all items were created successfully and the solution is functioning properly. If you discover issues or changes that need to be made you have two options:
 
-   For simple changes you may find it easiest to return to step 4 and make the changes directly to the files in your local repository. This requires an understanding of JSON and how different item settings are written to the item JSON. After making your local changes you can re-test the solution by uploading the solution item and deploying it again. 
+   ### Edit files on disk
+   For simple changes you may find it easiest to make the changes by editing the files in your local repository. This requires an understanding of JSON and how different item settings are written to the item JSON. After making your local changes you can re-test the solution by uploading the solution item and deploying it again. 
+
+   1. [Make local edits](../wiki/Make-local-edits)
+
+   1. [Upload solution item](../wiki/Upload-solution-item)
+
+   1. [Deploy solution item](../wiki/Deploy-solution-item)
 
    For bigger changes it will be easiest to go to the original items and make the changes directly to the items. You can then start back at step 1 and re-create the solution item. You can the re-download the solution item to view and test the changes.
 
