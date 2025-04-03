@@ -34,7 +34,7 @@ To create a new solution complete the following steps:
    1. [Deploy solution item](../wiki/Deploy-solution-item)
 
    ### Edit items in ArcGIS Online
-   For most changes it will be easiest to edit the items in ArcGIS Online, re-package, and download the solution. Since it is possible that you already made local changes to your solution, it is best practice to upload you solution from the local repository and deploy new items in your organization. If you go back to the original items you packaged in step 1 you will lose any local changes you have made since. 
+   For most changes it will be easiest to edit the items in ArcGIS Online, re-package, and download the solution. Since it is possible that you already made local changes to your solution, it is best practice to upload you solution from the local repository and deploy new items in your organization. If you go back use the original items you packaged in step 1 and you will lose any local changes you have made since when you repackage the items. 
 
    When you upload from the repository to make changes, you will want to enable the Insert Original ID Tags parameter in the **Upload Solution Item** tool. You will also use a new Recreate a Solution tool
 
@@ -52,7 +52,7 @@ To create a new solution complete the following steps:
 
    1. [Deploy solution item](../wiki/Deploy-solution-item)
    
-   When you have resolved all the issues you can proceed to the next step as you are now ready to check your solution files into the repo and have it included in the build for certification.
+   You will iterate on either of these workflows until you have resolved all the issues and are happy with the state of your solution. At this point you are now ready to check your solution files into the repo and have it included in the build for certification.
 
 1. [Check-in solution files](../wiki/Check‐in-solution-files)
 
