@@ -38,28 +38,23 @@ When you create a solution item it is a snapshot of those items when the solutio
 
 1. Create a new group in the organization.
 
-1. Name the group the name of your Solution and add the tag ‘deploy.solution’.
+1. Name the group the name of your Solution.
 
 1. Share all the items you want to include in the Solution with the group.
 
-   > Previously we have documented that you don't need to include everything, just the apps. However, as a best practice we are now recommending that you share every item with the group included all services and views. Ensure you own all the items or are an admin in the org
+   > Previously we have documented that you don't need to include everything, just the apps. However, as a best practice we are now recommending that you share every item with the group.
 
-1. To include groups in the solution do the following:
-   1. Open the details page for the group you wish to package with your solution
+1. Go the [Create a Solution](https://solutionstest.geocloud.com/solution.js/demos/createSolution/dist/) demo app. 
 
-   1. Get the Group ID for the group (can be found in the URL)
+1. In the **Enter an Item or Group ID** parameter paste the ID of the group you created above.
 
-   1. Navigate to the group you created above
+1. Optionally enable the **Embed groups in solution?** parameter if you want to include groups as part of the solution. Provide the IDs of the groups separated by a comma.
 
-   1. Add a tag to the group. The tag should be structured as follows. "group.GroupID" for example: "group.bcda371c7bbb4b7fb3a7815e8d8e1c42"
+1. In the **Credentials in source organization** parameter provide the username, password and portal for the organization that owns your group and items you want to create a solution from.
 
-   1. Repeat for each group you want to add to the solution
+1. In the **Credentials in destination organization** parameter provide the username, password and portal for the organization that you create the solution item in. This can be the same as the source organization.
 
-1. Open the [Create Solution](https://solutionstest.geocloud.com/create) app and sign in using the same org credentials.
-
-1. Find the card corresponding to the group you created and click to open it.
-
-1. Click **Create**.
+1. Click **Create Solution**.
 
    > This will open the My Templates page and a progressor will display on the card as the solution item is being created. When it finishes you should receive a message that the solution was successfully created. If it fails, ensure all the correct items were shared with the group and you own all the items or are an admin in the organization. If it is still failing log a new [Troubleshooting Assistance](https://devtopia.esri.com/WebGIS/solutions-development-support/issues/new/choose) issue in the solutions-development-support repo.
 
