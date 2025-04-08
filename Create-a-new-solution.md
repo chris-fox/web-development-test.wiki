@@ -22,44 +22,18 @@ To create a new solution complete the following steps:
 
 1. [Deploy solution item](../wiki/Deploy-solution-item)
 
-   At this point you will again test your solution and verify all items were created successfully and the solution is functioning properly. If you discover issues or changes that need to be made you have two options:
+   At this point new items have been deployed to your organization. You will again test your solution and verify all the new items were created successfully and the solution is functioning properly. If you discover issues or changes that need to be made you will make the changes to the new deployed items. You should not return to the original items as you may have made changes to your solution since the original items were packaged as a solution and this could cause you to lose these changes. 
 
-   ### Edit files on disk
-   For some changes you may find it easiest to make the changes by editing the files in your local repository. This requires an understanding of JSON and how different item settings are written to the item JSON. After making your local changes you can re-test the solution by uploading the solution item and deploying it again. 
+   The new deployed items reflect the latest version of your solution. In addition to editing the items you can also add or remove items at this point. When you have finished making your changes you will [Recreate the solution item](../wiki/Recreate-solution-item) and return to step 3 to download the latest changes.
 
-   1. [Make local edits](../wiki/Make-local-edits)
-
-   1. [Upload solution item](../wiki/Upload-solution-item)
-
-   1. [Deploy solution item](../wiki/Deploy-solution-item)
-
-   ### Edit items in ArcGIS Online
-   For most changes it will be easiest to edit the items in ArcGIS Online, re-package, and download the solution. Since it is possible that you already made local changes to your solution, it is best practice to upload you solution from the local repository and deploy new items in your organization. If you go back use the original items you packaged in step 1 and you will lose any local changes you have made since when you repackage the items. 
-
-   When you upload from the repository to make changes, you will want to enable the Insert Original ID Tags parameter in the **Upload Solution Item** tool. You will also use a new Recreate a Solution tool
-
-   1. [Upload solution item](../wiki/Upload-solution-item)
-
-   1. [Deploy solution item](../wiki/Deploy-solution-item)
-
-   1. [Recreate solution item](../wiki/Recreate-solution-item)
-
-   1. [Download solution item](../wiki/Download-solution-item)
-
-   1. [Make local edits](../wiki/Make-local-edits)
-
-   1. [Upload solution item](../wiki/Upload-solution-item)
-
-   1. [Deploy solution item](../wiki/Deploy-solution-item)
-   
-   You will iterate on either of these workflows until you have resolved all the issues and are happy with the state of your solution. At this point you are now ready to check your solution files into the repo and have it included in the build for certification.
+   You will iterate on this workflow until you have resolved all the issues and are happy with the state of your solution. At this point you are now ready to check your solution files into the repo and have it included in the build for certification.
 
 1. [Check-in solution files](../wiki/Check‐in-solution-files)
 
 1. [Certify solution item](../wiki/Certify-solution-item)
 
-   You will again test your solution, but this time using the Certify Deployment app. If you discover issues or changes that need to be made at this point you have the same two options as above. Make the changes locally by returning to step 4 in the workflow or edit the original items in your organization and return to step 1 in the workflow.
+   You will again test your solution, but this time using the Certify Deployment app. If you discover issues or changes that need to be made at this point you will want to return to step 5 to upload and then deploy your solution item. Once you make the desired changes you can recreate the solution item and download the changes. 
 
-   This is also where you would share your solution with team members for testing or as part of our holistic testing phase. Issues that are discovered through this testing can be resolved in the same way, either by making local edits returning to step 4 or editing the original items and returning to step 1 in the workflow.
+   This is also where you would share your solution with team members for testing or as part of our holistic testing phase. Issues that are discovered through this testing can be resolved in the same way.
 
    When you have resolved all the issues found during and testing and verified your solution in the Certify Deployment app your solution is ready for release.
