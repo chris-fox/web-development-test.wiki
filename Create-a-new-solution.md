@@ -2,7 +2,7 @@ This workflow can be used when creating a **brand new solution (version 1.0)** o
 
 You will start by authoring all of your items and groups in your ArcGIS Online organization. When your items are ready to package into a solution you can begin the workflow. Each of the green process steps corresponds to its own page in the wiki. This is an iterative process as you will likely need to make changes to the items included in the solution as you discover issues in testing along the way.
 
-![Create a new solution](https://github.com/user-attachments/assets/bc9e0e71-6e6f-4634-a83d-167c4bc948d8)
+![Create a new solution](https://github.com/user-attachments/assets/ba35c58b-52ca-4e68-b215-827e8f0a7df7)
 
 To create a new solution complete the following steps:
 
