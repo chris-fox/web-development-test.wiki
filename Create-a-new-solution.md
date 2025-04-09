@@ -23,7 +23,9 @@ To create a new solution complete the following steps:
 1. [Deploy solution item](../wiki/Deploy-solution-item)
    > At this point new items have been deployed to your organization. You will again test your solution and verify all the new items were created successfully and the solution is functioning properly.
    >
-   > If you discover issues or changes you would like to make you will make the changes on the new deployed items. The new deployed items reflect the latest version of your solution. You should not return to the original items as you may have made changes to your solution since the original items were packaged and this would cause you to lose these changes. In addition to editing the items, you can also add or remove items from the solution at this point. When you have completed all your changes follow the steps in the [Recreate solution item](../wiki/Recreate-solution-item) topic to package a new solution item. You will then repeat steps 3 - 6 to download the changes, upload, and deploy the solution to verify the changes and items behave as expected.
+   > If you discover issues or changes you would like to make you will make the changes on the new deployed items. The new deployed items reflect the latest version of your solution. You should not return to the original items as you may have made changes to your solution since the original items were packaged and this would cause you to lose these changes. In addition to editing the items, you can also add or remove items from the solution at this point. 
+   >
+   > When you have completed all your changes follow the steps in the [Recreate solution item](../wiki/Recreate-solution-item) topic to package a new solution item. You will then repeat steps 3 - 6 to download the changes, upload, and deploy the solution to verify the changes and items behave as expected.
    >
    > You will iterate on this workflow until there are no more issues and you are ready to check your solution files into the repo to have it included in the build for certification.
 
