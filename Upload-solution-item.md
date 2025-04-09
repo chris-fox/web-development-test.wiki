@@ -22,7 +22,7 @@ To upload a solution item from the repository complete the following steps:
 
 1. Optionally, enable the **Insert Original ID Tags** parameter. Use this option if you will be testing the item or if you are updating or creating a solution which will reuse existing content.
 
-1. Optionally, enable the **Format Solution for Enterprise**. You will use this option only if you want to deploy and test your solution in ArcGIS Enterprise.
+1. Optionally, enable the **Format Solution for Enterprise**. You will use this option if you want to deploy and test your solution in ArcGIS Enterprise.
 
 1. Click **Run**.
 
