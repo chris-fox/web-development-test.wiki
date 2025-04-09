@@ -18,7 +18,7 @@ You can add multiple commits to your branch. This is helpful when you are making
 ## Push changes to remote branch
 Pushing changes to a remote branch in Git involves sending your committed changes from your local repository to the remote repository on a server, for example GitHub or Devtopia. This allows you to share your work with others and collaborate on projects. It also backs up your changes in case anything were to be removed or deleted on your local machine. Here is how you can push changes to your remote repository:
 
-1. Open GitHub Desktop and from the **Current Branch** dropdown ensure your local branch you committed local changes to is selected, for example fox/citizen-problem-reporter-3.0.
+1. Open GitHub Desktop and from the **Current Branch** dropdown ensure the local branch you committed local changes to is selected, for example fox/citizen-problem-reporter-3.0.
 
 1. If your branch doesn't already exist in the remote repository, click the **Publish branch** button. This will create the branch on the remote repository and push your commits to the branch.
 
