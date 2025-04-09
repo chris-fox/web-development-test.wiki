@@ -20,7 +20,7 @@ To upload a solution item from the repository complete the following steps:
 
 1. Optionally, specify the name of the folder to create the solution item under in the **Folder name in My Contents** parameter. The folder will be created if does not exist. If left blank the item will be created in the user's home folder.
 
-1. Optionally, enable the **Insert Original ID Tags** parameter. Use this option if you will be testing the item or if you are updating or creating a solution which will reuse existing content.
+1. Optionally, enable the **Insert Original ID Tags** parameter. This parameter is used to connect new deployed items with the original item in the repo. Use this option if you will be testing the item or if you are updating or creating a solution which will reuse existing content.
 
 1. Optionally, enable the **Format Solution for Enterprise**. You will use this option if you want to deploy and test your solution in ArcGIS Enterprise.
 
