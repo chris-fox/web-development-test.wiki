@@ -18,9 +18,7 @@ To create a new solution complete the following steps:
 
 1. [Make local edits](../wiki/Make-local-edits)
 
-1. [Upload solution item](../wiki/Upload-solution-item)
-   
-   Ensure you enable the **Insert Original ID Tags** parameter
+1. [Upload solution item](../wiki/Upload-solution-item) (Enable the **Insert Original ID Tags** parameter)
 
 1. [Deploy solution item](../wiki/Deploy-solution-item)
 
