@@ -1,4 +1,6 @@
-When you create a solution item it is a snapshot of those items when the solution is created. Any changes you make to the items after the solution item was created will have no impact on the solution. If you need to make changes to any items you will need to recreate the solution item to incorporate the changes.
+As part of the development process you may need to make changes to a solution that has already been downloaded to solution-items repo. To make these updates you need to first [upload the solution](../wiki/Upload-solution-item) with the Insert Original ID Tags parameter enabled and then [deploy the solution](../wiki/Deploy-solution-item). This will give you brand new items that you can use then modify to make your changes. Once you make all the desired changes you can use the [Recreate a Solution](https://solutionstest.geocloud.com/solution.js/demos/recreateSolution/dist/) demo app to repackage the deployed solution items as a new template solution item. You can then [download the solution item](../wiki/Download-solution-item) to bring the changes down to the solution-items repo.
+
+
 
 ## Recreate solution
 1. In a browser login to your organization containing the deployed solution you want to package as a new template solution item.
