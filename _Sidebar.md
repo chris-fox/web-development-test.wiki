@@ -18,6 +18,7 @@
 1. [Make local edits](../wiki/Make-local-edits)
 1. [Upload solution item](../wiki/Upload-solution-item)
 1. [Deploy solution item](../wiki/Deploy-solution-item)
+1. [Recreate solution item](../wiki/Recreate-solution-item) (Optional)
 1. [Check-in solution files](../wiki/Check‐in-solution-files)
 1. [Certify solution item](../wiki/Certify-solution-item)
 
