@@ -25,9 +25,9 @@ To create a new solution complete the following steps:
    >
    > If you find any issues or wish to make changes to the solution, make these changes on the newly deployed items. These items represent the latest version of your solution. **Important:** Do not go back to the original items, as you may have made updates to your solution since they were packaged. Returning to the original items could result in the loss of those changes. At this stage, you can also add new items or remove items from the solution as needed.
    >
-   > When you have completed all your changes follow the steps in the [Recreate solution item](../wiki/Recreate-solution-item) topic to package a new solution item. You will then repeat steps 3 - 6 to download the changes, upload, and deploy the solution to verify the changes and items behave as expected.
+   > When you have completed all your changes follow the steps in the [Recreate solution item](../wiki/Recreate-solution-item) topic to package a new solution item. You will then repeat steps 3 - 6 to download the changes, upload, and deploy the solution to verify the changes and items behave as expected. You may iterate on this workflow multiple times until all issues are resolved.
    >
-   > You will iterate on this workflow until there are no more issues and you are happy with your solution. You are now ready to check your solution files into the repo to have it included in the build for certification.
+   > When there are no more issues and you are happy with the solution you can check your solution files into the repo to have it included in the build for certification.
 
 1. [Check-in solution files](../wiki/Check‐in-solution-files)
 
