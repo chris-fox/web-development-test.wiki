@@ -2,6 +2,8 @@ As part of the development process you may need to make changes to a solution th
 
 The [Recreate a Solution](https://solutionstest.geocloud.com/solution.js/demos/recreateSolution/dist/) demo app streamlines the process of packaging up the deployed items as you don't have to create a new group and share the items with the group. In addition, it will retain the solution id, version and item details of the original solution item. It will automatically package any items or groups that were previously deployed with the solution. If you need to remove items or groups from the solution, delete these items or groups from your content. If you need to add new items to the solution add the new items to the same folder as the deployed solution item. If you need to add new groups to the solution see step 5 below.
 
+It is recommend that after you repackage your solution, download, and verify the changes that you delete the deployed solution from your organization. This just keeps your content clean and if you have to repeat these steps for a future change you can start at the beginning with a fresh new version of your solution.
+
 ## Recreate solution
 1. In a browser login to your organization containing the deployed solution you want to package as a new template solution item.
 
