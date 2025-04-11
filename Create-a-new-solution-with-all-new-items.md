@@ -2,7 +2,7 @@ This workflow is designed when you are creating a **new solution (version 1.0)**
 
 Each of the green process steps corresponds to its own page in the wiki. This is an iterative process as you will likely need to make changes to the items included in the solution as you discover issues in testing along the way.
 
-![Create a new solution](https://github.com/user-attachments/assets/ba35c58b-52ca-4e68-b215-827e8f0a7df7)
+![Create a new solution with all new items](https://github.com/user-attachments/assets/ba35c58b-52ca-4e68-b215-827e8f0a7df7)
 
 To create a new solution with all new items complete the following steps:
 
