@@ -13,11 +13,12 @@
 # Workflows
 ### [Which workflow should I use?](../wiki/Which-workflow-should-I-use?)
 
+<details>
+<summary>
 
 ### [Create a new solution with all new items](../wiki/Create-a-new-solution-with-all-new-items)
 
-<details>
-<summary>Click to expand</summary>
+</summary>
 
 1. [Create solution item](../wiki/Create-solution-item)
 1. [Deploy solution item](../wiki/Deploy-solution-item)
