@@ -9,7 +9,7 @@ Each of the green process steps corresponds to its own page in the wiki. This is
 To create a new solution that reuses items complete the following steps:
 
 1. [Update released templates](../wiki/Upload-released-templates)
-   > You will use the update released templates tool to create a new version of the item(s) you want to modify and reuse. This tool will also update the version number of the solution(s) that share this item.
+   > You will use the Update Released Templates tool to create a new version of the item(s) you want to modify and reuse. This tool will also update the version number of the solution(s) that share this item.
 
 1. [Upload solution item](../wiki/Upload-solution-item)
    > Upload the solution that was updated in the previous step. If multiple solutions were updated upload each. Enable the **Insert Original ID Tags** parameter when you run the tool.
