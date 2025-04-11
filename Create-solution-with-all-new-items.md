@@ -4,7 +4,7 @@ You will start by authoring all of your items and groups in your ArcGIS Online o
 
 ![Create a new solution](https://github.com/user-attachments/assets/ba35c58b-52ca-4e68-b215-827e8f0a7df7)
 
-To create a new solution complete the following steps:
+To create solution with all new items complete the following steps:
 
 1. [Create solution item](../wiki/Create-solution-item)
 
