@@ -13,7 +13,7 @@ To create a new solution that reuses items complete the following steps:
    > Deploy the solution(s) you uploaded in the previous step. This will create the item(s) you want to reuse in your content.
 
 1. Author all of your items and groups for your solution in your ArcGIS Online organization.
-   > Do not edit the items that you are reusing from another solution. If you need to modify these items follow the steps in the [Create a new solution that modifies items](../wiki/Create-a-new-solution-that-reuses-items) workflow instead.
+   > Do not edit the items that you are reusing from another solution. If you need to modify these items follow the steps in the [Create a new solution that modifies items](../wiki/Create-a-new-solution-that-modifies-items) workflow instead.
 
 1. [Create solution item](../wiki/Create-solution-item)
 
