@@ -26,6 +26,6 @@
 
 ### [Create a new solution that reuses items](../wiki/Create-a-new-solution-that-reuses-items)
 
-### [Create solution that modifies released items](../wiki/Create-a-new-version-of-a-solution-that-reuses-existing-content)
+### [Create a new solution that modifies items](../wiki/Create-a-new-solution-that-reuses-items)
 
 ### [Create solution that modifies shared released items](../wiki/Create-a-new-solution-that-modifies-shared-content)
