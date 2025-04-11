@@ -4,7 +4,7 @@ This topic describes tools that can be helpful when developing solution items. I
 
 * [Generate feature service descriptions](#Generate-feature-service-field-descriptions) Use these tools to automate the creation of feature service descriptions using AI.
 
-* [Batch update item properties using Excel](#Batch-update-item-properties-using-Excel) Use these tools to quickly edit the tags, snippet and description of items in a solution using Excel.
+* [Batch update item properties](#Batch-update-item-properties) Use these tools to quickly edit the tags, snippet and description of items in a solution using Excel.
 
 * [Clean unused folders](#Clean-unused-folders) Use this tool to delete empty or unused folders in your local repository.
 
@@ -121,6 +121,51 @@ You can use the Apply Schema Report Details To Feature Service tool to apply the
 1. Optionally disable the **Overwrite Existing Descriptions** parameter. When enabled it will overwrite any existing descriptions in the feature service with the descriptions defined in the schema report.
 
 1. Click **Run**.
+
+## Batch update item properties
+It can
+
+### Export item properties to Excel
+You can use the Export Templates to Excel tool to export the Tags, Snippet, and Descriptions properties from the items and groups included with a solution to Excel. You can then edit these properties in the excel file.
+
+1. Open ArcGIS Pro and in a project connect to the `C:\git\solution-items` folder.
+
+1. Expand the “src” folder.
+
+1. Expand the **SolutionItemTools** toolbox > **Dev** toolset and double-click the **Export Templates to Excel** tool.
+
+1. In the **Solution** parameter select the solution that you want to export the item properties.
+
+1. In the **Output Folder** parameter browse to a folder on your machine to save the Excel file.
+
+1. Click **Run**.
+
+  > When finished the Excel file will be in the Output Folder you specified with the same name as the solution.
+
+1. Open the XLSX file. Each row in the worksheet corresponds to an item or group included with the solution and you can identify each using the **Type** and **Title** columns. 
+
+1. Review and edit the **Tags**, **Snippet**, or **Descriptions** columns. Unique tags need to be seperated by commas.
+
+1. Optionally, change the **Thumbnail** from Keep Existing to Use Default. This will change the item template to use the default thumbnail for the item type.
+
+1. Save the XSLX.
+
+### Apply 
+You can use the Batch Update Templates From Excel tool to apply the item properties defined in the Excel file you modified in the previous steps to the items and groups associated with a solution.
+
+1. Open ArcGIS Pro and in a project connect to the `C:\git\solution-items` folder.
+
+1. Expand the “src” folder.
+
+1. Expand the **SolutionItemTools** toolbox > **Dev** toolset and double-click the **Batch Update Templates From Excel.
+
+1. In the **Solution** parameter select the solution that you want to export the item properties.
+
+1. In the **Template Properties Excel Table** parameter browse to the Excel file containing the modified item properties.
+
+1. Click **Run**.
+
+   > Open Github Desktop and from the Changes tab review the modified files to verify the updated item properties.
 
 ## Clean unused folders
 Sometimes through the process of downloading solution items and discarding changes there may be left over empty folders in your local repository. These folders don't impact the repo as empty folders are not included in commits and are not pushed to the remote repository. However, the empty folders can sometimes make it difficult to navigate the repo on disk and find the specific template folder you are looking for. A tools is provided to clean out these empty folders.
