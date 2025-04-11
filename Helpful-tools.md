@@ -4,11 +4,13 @@ This topic describes tools that can be helpful when developing solution items. I
 
 * [Generate feature service descriptions](#Generate-feature-service-field-descriptions) Use these tools to automate the creation of feature service descriptions using AI.
 
+* [Batch update item properties using Excel](#Batch-update-item-properties-using-Excel) Use these tools to quickly edit the tags, snippet and description of items in a solution using Excel.
+
 * [Clean unused folders](#Clean-unused-folders) Use this tool to delete empty or unused folders in your local repository.
 
 ## Solution health check
 
-The Solution health check tool can be used to test if your solution has all the required information prior to release and identify any issues that might cause unexpected behavior in the solutions app. You can run this tool at any time on your solution, but it is recommended you run it and resolve any errors and warnings (optional) prior to submitting a PR for the master or a release branch. After resolving any errors or warnings you can re-run on the solution to verify the issues are no longer reported. 
+The Solution Health Check tool can be used to test if your solution has all the required information prior to release and identify any issues that might cause unexpected behavior in the solutions app. You can run this tool at any time on your solution, but it is recommended you run it and resolve any errors and warnings (optional) prior to submitting a PR for the master or a release branch. After resolving any errors or warnings you can re-run on the solution to verify the issues are no longer reported. 
 
 The same health check will run when a PR is submitted against a release or the master branch. When it completes it will post a comment to the PR and you will get an e-mail notification. The comment will either say that no errors were found or list the errors and warnings that were found.
 
