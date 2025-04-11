@@ -13,7 +13,10 @@
 # Workflows
 ### [Which workflow should I use?](../wiki/Which-workflow-should-I-use?)
 
+
 ### [Create a new solution with all new items](../wiki/Create-a-new-solution-with-all-new-items)
+<details>
+<summary>Click to expand</summary>
 1. [Create solution item](../wiki/Create-solution-item)
 1. [Deploy solution item](../wiki/Deploy-solution-item)
 1. [Download solution item](../wiki/Download-solution-item)
@@ -23,6 +26,7 @@
 1. [Recreate solution item](../wiki/Recreate-solution-item) (Optional)
 1. [Check-in solution files](../wiki/Check‐in-solution-files)
 1. [Certify solution item](../wiki/Certify-solution-item)
+</details>
 
 ### [Create a new solution that reuses items](../wiki/Create-a-new-solution-that-reuses-items)
 
