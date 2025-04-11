@@ -15,12 +15,15 @@ To create a new solution that reuses items complete the following steps:
    > Upload the solution that was updated in the previous step. If multiple solutions were updated upload each. Enable the **Insert Original ID Tags** parameter when you run the tool.
 
 1. [Deploy solution item](../wiki/Deploy-solution-item)
-   > Deploy the solution(s) you uploaded in the previous step. This will create the item(s) that you can reuse in your new solution.
+   > Deploy the solution(s) you uploaded in the previous step. This will create all the items for the updates solution(s).
 
-1. Author all of your items and groups for your solution in your organization.
-   > You can add or reference the items deployed above in your solution. Do not edit these items. If you need to modify these items follow the steps in the [Create a new solution that modifies items](../wiki/Create-a-new-solution-that-modifies-items) workflow instead.
+1. Author all of your items and groups for your new solution and make updates to the shared items from the other solution(s) in your organization.
+   > If we take the example of making an update to a shared feature layer, at this point you could make the desired schema changes to the feature layer you deployed in the previous step. You could then add or reference this layer in the new items you author for your new solution. You will also want to make any desired updates to the items deployed with the solution(s) in the previous step to account for these feature layer changes.
 
 1. [Create solution item](../wiki/Create-solution-item)
+   > 
+
+1. [Recreate solution item](../wiki/Recreate-solution-item)
 
 1. [Deploy solution item](../wiki/Deploy-solution-item)
    > At this point you will test your solution and verify all items were created successfully and the solution is functioning properly. If you discover issues or changes that need to be made, make these changes on the original items. You will then go back to step 1 and re-create the solution item. You may iterate on this workflow multiple times until all issues are resolved.
