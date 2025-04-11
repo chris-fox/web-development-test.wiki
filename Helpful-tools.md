@@ -12,13 +12,13 @@ The Solution health check tool can be used to test if your solution has all the 
 
 To run the health check on your solution complete the following steps:
 
-1. Open ArcGIS Pro and in a project connect to the "C:\git\solution-items" folder.
+1. Open ArcGIS Pro and in a project connect to the `C:\git\solution-items` folder.
 
-1. In the **Catalog** pane, expand **Folders** > **solution-items** > **src** > **SolutionItemTools.atbx**. 
+1. Expand the “src” folder.
 
-1. Open the **Solution Health Check** tool.
+1. Expand the **SolutionItemTools** toolbox and double-click the **Solution Health Check** tool.
 
-1. The **Solutions** parameter select one or more solutions that you want to run the check on.
+1. In the **Solutions** parameter select one or more solutions that you want to run the check on.
 
 1. Optionally, specify a folder in the **Output Report Folder** parameter. When provided the tool will write any errors or warnings to a XLXS file. This can be helpful when sharing the list of issues with others to resolve or if many issues are reported and you need to sort or filter them to work through.
 
