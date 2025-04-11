@@ -1,6 +1,6 @@
-This workflow is designed when you are creating a **new solution (version 1.0)** and need **modify existing items** from the solution-items repo as part of your solution. Modify existing items means that you want to use items or groups already checked into the repo in your solution, but also need to these items. For example, you want reuse a feature layer from another solution but need to make updates to the layer like add new fields or a new layer or table. 
+This workflow is designed when you are creating a **new solution (version 1.0)** and need **modify existing items** from the solution-items repo as part of your solution. Modify existing items means that you want to use items or groups already checked into the repo in your solution, but also need to modify these items. For example, you want reuse a feature layer from another solution but need to make updates to the layer like add new fields or a new layer or table. 
 
-In this scenario, you will also need to modify and create a new version of any solutions that also reference that item. So for example, your new solution will be version 1.0, but you will also need to create a version 2.0 of the other solution that references the same feature layer. This is required to ensure that users who have already deployed the version 1.0 of the solution will get the updated feature layer when they deploy the 2.0 version of the solution.
+In this scenario, you will also need to modify and create a new version of any solutions that also reference that item. So for example, your new solution you are creating will be version 1.0, but you will also need to create a version 2.0 of the other solution that references the same feature layer. This is required to ensure that users who have already deployed the version 1.0 of the other solution will get the updated feature layer when they deploy the 2.0 version of the other solution.
 
 Each of the green process steps corresponds to its own page in the wiki. This is an iterative process as you will likely need to make changes to the items included in the solution as you discover issues in testing along the way.
 
@@ -8,8 +8,11 @@ Each of the green process steps corresponds to its own page in the wiki. This is
 
 To create a new solution that reuses items complete the following steps:
 
+1. [Update released templates](../wiki/Upload-released-templates)
+   > You will use the update released templates tool to create a new version of the item(s) you want to modify and reuse. This tool will also update the version number of the solution(s) that share this item.
+
 1. [Upload solution item](../wiki/Upload-solution-item)
-   > You should upload the existing solution that has the item(s) you want to reuse. If there are multiple items across different solutions upload each. Ensure you enable the **Insert Original ID Tags** parameter.
+   > Upload the solution that was existing solution that has the item(s) you want to reuse. If there are multiple items across different solutions upload each. Ensure you enable the **Insert Original ID Tags** parameter when you run the tool.
 
 1. [Deploy solution item](../wiki/Deploy-solution-item)
    > Deploy the solution(s) you uploaded in the previous step. This will create the item(s) that you can reuse in your new solution.
@@ -29,7 +32,7 @@ To create a new solution that reuses items complete the following steps:
 1. [Make local edits](../wiki/Make-local-edits)
 
 1. [Upload solution item](../wiki/Upload-solution-item)
-   > Enable the **Insert Original ID Tags** parameter
+   > Enable the **Insert Original ID Tags** parameter when you run the tool.
 
 1. [Deploy solution item](../wiki/Deploy-solution-item)
    > At this point new items have been deployed to your organization. You will again test your solution and verify all the new items were created successfully and the solution is functioning properly.
