@@ -1,5 +1,7 @@
 This topic assumes that you have made already changes to files in your local repository either by [downloading a solution-item](../wiki/Download-solution-item) or [making local edits](../wiki/Make-local-edits). When you have tested and verified your changes you can follow the steps below to check-in your changes to include them in a given release.
 
+> Before checking in your solution item run the [Solution Health Check](../wiki/Helpful-tools#Solution-health-check) tool and resolve any errors and warnings (optional) reported by the tool.
+
 ## Commit local changes
 A commit in Git is a snapshot of changes made to a repository at a specific point in time. It represents a saved state including any modifications to files or directories. Each commit has a unique identifier, a message describing the changes made, and a pointer to the previous commit, forming a chronological history of changes. Here is how you can commit changes to your local repository:
 
