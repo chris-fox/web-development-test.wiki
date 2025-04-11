@@ -4,7 +4,7 @@ This topic describes tools that can be helpful when developing solution items. I
 
 * [Generate feature service descriptions](#Generate-feature-service-field-descriptions) Use these tools to automate the creation of feature service descriptions using AI.
 
-* [Batch update item properties](#Batch-update-item-properties) Use these tools to quickly edit the tags, snippet and description of items in a solution using Excel.
+* [Batch update templates properties](#Batch-update-template-properties) Use these tools to quickly edit the tags, snippet and description of items and groups in a solution using Excel.
 
 * [Clean unused folders](#Clean-unused-folders) Use this tool to delete empty or unused folders in your local repository.
 
@@ -122,10 +122,10 @@ You can use the Apply Schema Report Details To Feature Service tool to apply the
 
 1. Click **Run**.
 
-## Batch update item properties
+## Batch update templates properties
 When a solution has been downloaded to the repo you can quickly review and edit the tags, snippet, and descriptions properties from the items and groups included with a solution using Excel. This is helpful for ensuring consistency across the items in a solution and to make quick changes in bulk across all the items and groups in a solution.
 
-### Export item properties to Excel
+### Export template properties to Excel
 You can use the Export Templates to Excel tool to export the tags, snippet, and descriptions properties from the items and groups included with a solution to Excel. You can then edit these properties in the excel file.
 
 1. Open ArcGIS Pro and in a project connect to the `C:\git\solution-items` folder.
@@ -150,8 +150,8 @@ You can use the Export Templates to Excel tool to export the tags, snippet, and 
 
 1. Save the XSLX.
 
-### Batch update item properties from Excel
-You can use the Batch Update Templates From Excel tool to apply the item properties defined in the Excel file you modified in the previous steps to the items and groups associated with a solution.
+### Batch update template properties from Excel
+You can use the Batch Update Templates From Excel tool to apply the item properties defined in the Excel file to the items and groups associated with a solution.
 
 1. Open ArcGIS Pro and in a project connect to the `C:\git\solution-items` folder.
 
