@@ -4,7 +4,7 @@ Each of the green process steps corresponds to its own page in the wiki. This is
 
 ![Create a new solution](https://github.com/user-attachments/assets/ba35c58b-52ca-4e68-b215-827e8f0a7df7)
 
-To create solution with all new items complete the following steps:
+To create a new solution with all new items complete the following steps:
 
 1. Authoring the items and groups for your solution in your ArcGIS Online organization.
 
