@@ -24,7 +24,7 @@
 1. [Check-in solution files](../wiki/Check‐in-solution-files)
 1. [Certify solution item](../wiki/Certify-solution-item)
 
-### [Create a new solution that reuses items](../wiki/Create-a-new-solution-with-all-new-items)
+### [Create a new solution that reuses items](../wiki/Create-a-new-solution-that-reuses-items)
 
 ### [Create solution that modifies released items](../wiki/Create-a-new-version-of-a-solution-that-reuses-existing-content)
 
