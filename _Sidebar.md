@@ -14,18 +14,11 @@
 ### [Which workflow should I use?](../wiki/Which-workflow-should-I-use?)
 
 ### [Create a new solution with all new items](../wiki/Create-a-new-solution-with-all-new-items)
-1. [Create solution item](../wiki/Create-solution-item)
-1. [Deploy solution item](../wiki/Deploy-solution-item)
-1. [Download solution item](../wiki/Download-solution-item)
-1. [Make local edits](../wiki/Make-local-edits)
-1. [Upload solution item](../wiki/Upload-solution-item)
-1. [Deploy solution item](../wiki/Deploy-solution-item)
-1. [Recreate solution item](../wiki/Recreate-solution-item) (Optional)
-1. [Check-in solution files](../wiki/Check‐in-solution-files)
-1. [Certify solution item](../wiki/Certify-solution-item)
 
 ### [Create a new solution that reuses items](../wiki/Create-a-new-solution-that-reuses-items)
 
-### [Create a new solution that modifies items](../wiki/Create-a-new-solution-that-modifies-items)
+### [Create a new solution that modifies items](../wiki/Create-a-new-solution-that-reuses-items)
 
-### [Create solution that modifies shared released items](../wiki/Create-a-new-solution-that-modifies-shared-content)
+### [Create a new version of a solution](../wiki/Create-a-new-version-of-a-solution)
+
+### [Create a new version of a solution that modifies shared items](../wiki/Create-a-new-version-of-a-solution-that-modifies-shared-items)
