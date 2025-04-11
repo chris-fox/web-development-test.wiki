@@ -122,7 +122,7 @@ You can use the Apply Schema Report Details To Feature Service tool to apply the
 
 1. Click **Run**.
 
-## Batch update templates properties
+## Batch update template properties
 When a solution has been downloaded to the repo you can quickly review and edit the tags, snippet, and descriptions properties from the items and groups included with a solution using Excel. This is helpful for ensuring consistency across the items in a solution and to make quick changes in bulk across all the items and groups in a solution.
 
 ### Export template properties to Excel
