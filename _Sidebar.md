@@ -19,5 +19,5 @@
 * [That modifies existing items](../wiki/Create-a-new-solution-that-modifies-items)
 
 ## Create a new version of a solution
-* [Create a new version of a solution](../wiki/Create-a-new-version-of-a-solution)
+* [That does not modify shared items](../wiki/Create-a-new-version-of-a-solution)
 * [That modifies shared items](../wiki/Create-a-new-version-of-a-solution-that-modifies-shared-items)
