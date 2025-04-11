@@ -13,11 +13,9 @@
 # Workflows
 ### [Which workflow should I use?](../wiki/Which-workflow-should-I-use?)
 
-<details>
-<summary>
+<details><summary>
 
 ### [Create a new solution with all new items](../wiki/Create-a-new-solution-with-all-new-items)
-
 </summary>
 
 1. [Create solution item](../wiki/Create-solution-item)
