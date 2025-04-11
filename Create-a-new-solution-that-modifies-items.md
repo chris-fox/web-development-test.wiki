@@ -17,20 +17,22 @@ To create a new solution that reuses items complete the following steps:
 1. [Deploy solution item](../wiki/Deploy-solution-item)
    > Deploy the solution(s) you uploaded in the previous step. This will create all the items for the updates solution(s).
 
-1. Author all of your items and groups for your new solution and make updates to the shared items from the other solution(s) in your organization.
-   > If we take the example of making an update to a shared feature layer, at this point you could make the desired schema changes to the feature layer you deployed in the previous step. You could then add or reference this layer in the new items you author for your new solution. You will also want to make any desired updates to the items deployed with the solution(s) in the previous step to account for these feature layer changes.
+1. Author all of your items and groups for your new solution and updates the items from the other solution(s) in your organization.
+   > If we take the example of making an update to a shared feature layer, at this point you could make the desired schema changes to the feature layer you deployed in the previous step. You could then add or reference this layer in the new items you author for your new solution. You will also want to make any desired updates to the items deployed with the solution(s) in the previous step to account for these feature layer changes. Once you have 
 
 1. [Create solution item](../wiki/Create-solution-item)
-   > 
+   > Create a solution item for you new solution.
 
 1. [Recreate solution item](../wiki/Recreate-solution-item)
+   > Recreate solution item(s) from the deployed solution item(s) that was created in step 3.
 
 1. [Deploy solution item](../wiki/Deploy-solution-item)
-   > At this point you will test your solution and verify all items were created successfully and the solution is functioning properly. If you discover issues or changes that need to be made, make these changes on the original items. You will then go back to step 1 and re-create the solution item. You may iterate on this workflow multiple times until all issues are resolved.
+   > You will now want to deploy the new solution and the updated solutions and verify all items were created successfully and all the solutions are functioning properly. If you discover issues or changes that need to be made, make these changes on the original items. You will then go back to step 5 to create the new solution and/or recreate the updated solution item(s). You may iterate on this workflow multiple times until all issues are resolved.
    >
-   > When you have resolved all the issues and are ready to add your solution to the repo you can proceed to the next step where you will download the solution item to your local repository for further review and testing.
+   > When you have resolved all the issues and are ready to add your new solution to the repo you can proceed to the next step.
 
 1. [Download solution item](../wiki/Download-solution-item)
+   > Download your new solution item and repeat for the updated solution item(s) you created in step 6.
 
 1. [Make local edits](../wiki/Make-local-edits)
 
