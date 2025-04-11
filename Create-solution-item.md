@@ -4,12 +4,6 @@ When you create a solution item it is a snapshot of those items when the solutio
 <details>
 <summary>Below are some best practices to do prior to creating your solution item that will save you having to go back to update the items and re-create the solution.</summary>
 
-* Document all of your items and groups. At a minimum provide a summary, description, and tags. 
-
-   > We typically use the same text for the summary and description of an item. Follow the patterns used in other solutions for examples of how to document different item types. The same tags can be applied to all items within the solution. 
-
-* You don't need to update thumbnails. We will handle applying the default thumbnail for the item type when the solution is downloaded to your local repository.
-
 * Validate the editing permissions and field visibility on services and views are limited to the minimum that is necessary. 
 
    > If a view is being shared and doesn't require update or delete permissions, disable them. If a view is intended to be shared with the public (everyone) and requires editing, enable Public Data Collection. 
