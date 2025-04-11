@@ -123,10 +123,10 @@ You can use the Apply Schema Report Details To Feature Service tool to apply the
 1. Click **Run**.
 
 ## Batch update item properties
-Editing item properites in
+When a solution has been downloaded to the repo you can quickly review and edit the tags, snippet, and descriptions properties from the items and groups included with a solution using Excel. This is helpful for ensuring consistency across the items in a solution and to make quick changes in bulk across all the items and groups in a solution.
 
 ### Export item properties to Excel
-You can use the Export Templates to Excel tool to export the Tags, Snippet, and Descriptions properties from the items and groups included with a solution to Excel. You can then edit these properties in the excel file.
+You can use the Export Templates to Excel tool to export the tags, snippet, and descriptions properties from the items and groups included with a solution to Excel. You can then edit these properties in the excel file.
 
 1. Open ArcGIS Pro and in a project connect to the `C:\git\solution-items` folder.
 
@@ -140,7 +140,7 @@ You can use the Export Templates to Excel tool to export the Tags, Snippet, and 
 
 1. Click **Run**.
 
-   > When finished the Excel file will be in the Output Folder you specified with the same name as the solution.
+   > When finished the excel file will be in the Output Folder you specified with the same name as the solution.
 
 1. Open the XLSX file. Each row in the worksheet corresponds to an item or group included with the solution and you can identify each using the **Type** and **Title** columns. 
 
@@ -161,7 +161,7 @@ You can use the Batch Update Templates From Excel tool to apply the item propert
 
 1. In the **Solution** parameter select the solution that you want to export the item properties.
 
-1. In the **Template Properties Excel Table** parameter browse to the Excel file containing the modified item properties.
+1. In the **Template Properties Excel Table** parameter browse to the .XLSX file containing the modified item properties.
 
 1. Click **Run**.
 
