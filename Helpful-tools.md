@@ -8,7 +8,9 @@ This topic describes tools that can be helpful when developing solution items. I
 
 ## Solution health check
 
-The Solution health check tool can be used to test if your solution has all the required information prior to release and identify any issues that might cause unexpected behavior in the solutions app. You can run this tool at any time on your solution, but it is recommended you run it and resolve any errors and warnings (optional) prior to submitting a PR for the master or a release branch. After resolving any errors or warnings you can re-run on the solution to verify the issues are no longer reported. We also plan to run the same health check as part of any PR to these branches so the reviewers have an opportunity to see any issues prior to merging.
+The Solution health check tool can be used to test if your solution has all the required information prior to release and identify any issues that might cause unexpected behavior in the solutions app. You can run this tool at any time on your solution, but it is recommended you run it and resolve any errors and warnings (optional) prior to submitting a PR for the master or a release branch. After resolving any errors or warnings you can re-run on the solution to verify the issues are no longer reported. 
+
+The same health check will run when a PR is submitted against a release or the master branch. When it completes it will post a comment to the PR and you will get an e-mail notification. The comment will either say that no errors were found or list the errors and warnings that were found.
 
 To run the health check on your solution complete the following steps:
 
