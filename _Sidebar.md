@@ -12,8 +12,12 @@
 
 # Workflows
 * [Which workflow should I use?](../wiki/Which-workflow-should-I-use%3F)
-* [Create a new solution with all new items](../wiki/Create-a-new-solution-with-all-new-items)
-* [Create a new solution that reuses items](../wiki/Create-a-new-solution-that-reuses-items)
-* [Create a new solution that modifies items](../wiki/Create-a-new-solution-that-modifies-items)
+
+## Create a new solution
+* [With all new items](../wiki/Create-a-new-solution-with-all-new-items)
+* [That reuses existing items](../wiki/Create-a-new-solution-that-reuses-items)
+* [That modifies existing items](../wiki/Create-a-new-solution-that-modifies-items)
+
+## Create a new version of a solution
 * [Create a new version of a solution](../wiki/Create-a-new-version-of-a-solution)
-* [Create a new version of a solution that modifies shared items](../wiki/Create-a-new-version-of-a-solution-that-modifies-shared-items)
+* [That modifies shared items](../wiki/Create-a-new-version-of-a-solution-that-modifies-shared-items)
