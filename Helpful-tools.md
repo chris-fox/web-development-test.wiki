@@ -123,7 +123,7 @@ You can use the Apply Schema Report Details To Feature Service tool to apply the
 1. Click **Run**.
 
 ## Batch update item properties
-It can
+Editing item properites in
 
 ### Export item properties to Excel
 You can use the Export Templates to Excel tool to export the Tags, Snippet, and Descriptions properties from the items and groups included with a solution to Excel. You can then edit these properties in the excel file.
@@ -140,7 +140,7 @@ You can use the Export Templates to Excel tool to export the Tags, Snippet, and 
 
 1. Click **Run**.
 
-  > When finished the Excel file will be in the Output Folder you specified with the same name as the solution.
+   > When finished the Excel file will be in the Output Folder you specified with the same name as the solution.
 
 1. Open the XLSX file. Each row in the worksheet corresponds to an item or group included with the solution and you can identify each using the **Type** and **Title** columns. 
 
@@ -150,7 +150,7 @@ You can use the Export Templates to Excel tool to export the Tags, Snippet, and 
 
 1. Save the XSLX.
 
-### Apply 
+### Batch update item properties from Excel
 You can use the Batch Update Templates From Excel tool to apply the item properties defined in the Excel file you modified in the previous steps to the items and groups associated with a solution.
 
 1. Open ArcGIS Pro and in a project connect to the `C:\git\solution-items` folder.
