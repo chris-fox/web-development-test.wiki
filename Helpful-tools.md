@@ -1,6 +1,6 @@
 This topic describes tools that can be helpful when developing solution items. In this topic you will find the following sections:
 
-* [Generate feature service descriptions](#Solution-health-check) Use this tool to test if your solution has all the required information prior to release.
+* [Solution health check](#Solution-health-check) Use this tool to test if your solution has all the required information prior to release.
 
 * [Generate feature service descriptions](#Generate-feature-service-field-descriptions) Use these tools to automate the creation of feature service descriptions using AI.
 
