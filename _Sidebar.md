@@ -8,7 +8,7 @@
 * [Solution item definition](../wiki/Solution-item-definition)
 * [Understanding this repository](../wiki/Understanding-this-repository)
 * [Solution item versioning](../wiki/Solution-item-versioning)
-* [Helpful tools](../Helpful-tools)
+* [Helpful tools](../wiki/Helpful-tools)
 
 # Workflows
 ### [Create a new solution](../wiki/Create-a-new-solution)
