@@ -18,7 +18,7 @@ To create a new solution that reuses items complete the following steps:
 1. [Create solution item](../wiki/Create-solution-item)
 
 1. [Deploy solution item](../wiki/Deploy-solution-item)
-   > At this point you will test your solution and verify all items were created successfully and the solution is functioning properly. If you discover issues or changes that need to be made, make these changes on the original items. You will then go back to step 1 and re-create the solution item. You may iterate on this workflow multiple times until all issues are resolved.
+   > At this point you will test your solution and verify all items were created successfully and the solution is functioning properly. If you discover issues or changes that need to be made, go back to step 3 and make the changes to the items. You will then create, deploy, and test the solution again. You may iterate on this workflow multiple times until all issues are resolved.
    >
    > When you have resolved all the issues and are ready to add your solution to the repo you can proceed to the next step where you will download the solution item to your local repository for further review and testing.
 
