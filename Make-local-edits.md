@@ -130,6 +130,51 @@ To define the related solutions for your solution compete the following steps:
 
 1. Click **Save**.
 
+## Batch update templates properties
+Each item and group included in a solution should include at least have a snippet, description and tags defined. These properties can easily be reviewed and edited in bulk using Excel. This is helpful for ensuring consistency across the items in a solution and to make quick changes in bulk across all the items and groups in a solution.
+
+> We typically use the same text for the summary and description of an item. Follow the patterns used in other solutions for examples of how to document different item types. The same tags can be applied to all items within the solution. 
+
+### Export template properties to Excel
+You can use the Export Templates to Excel tool to export the tags, snippet, and descriptions properties from the items and groups included with a solution to Excel.
+
+1. Open ArcGIS Pro and in a project connect to the `C:\git\solution-items` folder.
+
+1. Expand the “src” folder.
+
+1. Expand the **SolutionItemTools** toolbox > **Dev** toolset and double-click the **Export Templates to Excel** tool.
+
+1. In the **Solution** parameter select the solution that you want to export the item properties.
+
+1. In the **Output Folder** parameter browse to a folder on your machine to save the Excel file.
+
+1. Click **Run**.
+
+   > When finished the excel file will be in the Output Folder you specified with the same name as the solution.
+
+1. Open the XLSX file. Each row in the worksheet corresponds to an item or group included with the solution and you can identify each using the **Type** and **Title** columns. 
+
+1. Review and edit the **Tags**, **Snippet**, or **Descriptions** columns. Unique tags need to be seperated by commas.
+
+1. Optionally, change the **Thumbnail** from Keep Existing to Use Default. This will change the item template to use the default thumbnail for the item type.
+
+1. Save the XSLX.
+
+### Batch update template properties from Excel
+You can use the Batch Update Templates From Excel tool to apply the item properties defined in the Excel file to the items and groups associated with a solution.
+
+1. Open ArcGIS Pro and in a project connect to the `C:\git\solution-items` folder.
+
+1. Expand the “src” folder.
+
+1. Expand the **SolutionItemTools** toolbox > **Dev** toolset and double-click the **Batch Update Templates From Excel.
+
+1. In the **Solution** parameter select the solution that you want to export the item properties.
+
+1. In the **Template Properties Excel Table** parameter browse to the .XLSX file containing the modified item properties.
+
+1. Click **Run**.
+
 ## Review local changes
 You can use GitHub Desktop to review changes to local files and compare the changes that were made. This is helpful to understand specifically what changes were made and if the correct changes were made. You also have the ability to discard changes that were not intended to be made. To review local changes complete the following steps:
 
