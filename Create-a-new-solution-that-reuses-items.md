@@ -4,15 +4,16 @@ Each of the green process steps corresponds to its own page in the wiki. This is
 
 ![Create a new solution](https://github.com/user-attachments/assets/ba35c58b-52ca-4e68-b215-827e8f0a7df7)
 
-To create solution with all new items complete the following steps:
+To create a new solution that reuses items complete the following steps:
 
 1. [Upload solution item](../wiki/Upload-solution-item)
-   > Enable the **Insert Original ID Tags** parameter
+   > You should upload the existing solution that has the item(s) you want to reuse. If there are multiple items across different solutions upload each. Ensure you enable the **Insert Original ID Tags** parameter.
 
 1. [Deploy solution item](../wiki/Deploy-solution-item)
-   > At this point new items have been deployed to your organization. You will again test your solution and verify all the new items were created successfully and the solution is functioning properly.
+   > Deploy the solution(s) you uploaded in the previous step. This will create the item(s) you want to reuse in your content.
 
-1. Authoring all of your items and groups for your solution in your ArcGIS Online organization.
+1. Author all of your items and groups for your solution in your ArcGIS Online organization.
+   > Do not edit the items that you are reusing from another solution. If you need to modify these items follow the steps in the [Create a new solution that modifies items](../wiki/Create-a-new-solution-that-reuses-items) workflow instead.
 
 1. [Create solution item](../wiki/Create-solution-item)
 
