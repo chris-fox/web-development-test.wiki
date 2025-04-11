@@ -12,7 +12,7 @@ To create a new solution that reuses items complete the following steps:
    > You will use the update released templates tool to create a new version of the item(s) you want to modify and reuse. This tool will also update the version number of the solution(s) that share this item.
 
 1. [Upload solution item](../wiki/Upload-solution-item)
-   > Upload the solution that was existing solution that has the item(s) you want to reuse. If there are multiple items across different solutions upload each. Enable the **Insert Original ID Tags** parameter when you run the tool.
+   > Upload the solution that was updated in the previous step. If multiple solutions were updated upload each. Enable the **Insert Original ID Tags** parameter when you run the tool.
 
 1. [Deploy solution item](../wiki/Deploy-solution-item)
    > Deploy the solution(s) you uploaded in the previous step. This will create the item(s) that you can reuse in your new solution.
