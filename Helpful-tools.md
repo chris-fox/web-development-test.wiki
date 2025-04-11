@@ -1,8 +1,63 @@
 This topic describes tools that can be helpful when developing solution items. In this topic you will find the following sections:
 
+* [Generate feature service descriptions](#Solution-health-check) Use this tool to test if your solution has all the required information prior to release.
+
 * [Generate feature service descriptions](#Generate-feature-service-field-descriptions) Use these tools to automate the creation of feature service descriptions using AI.
 
 * [Clean unused folders](#Clean-unused-folders) Use this tool to delete empty or unused folders in your local repository.
+
+## Solution health check
+
+The Solution health check tool can be used to test if your solution has all the required information prior to release and identify any issues that might cause unexpected behavior in the solutions app. You can run this tool at any time on your solution, but it is recommended you run it and resolve any errors and warnings (optional) prior to submitting a PR for the master or a release branch. After resolving any errors or warnings you can re-run on the solution to verify the issues are no longer reported. We also plan to run the same health check as part of any PR to these branches so the reviewers have an opportunity to see any issues prior to merging.
+
+To run the health check on your solution complete the following steps:
+
+1. Open ArcGIS Pro and in a project connect to the "C:\git\solution-items" folder.
+
+1. In the **Catalog** pane, expand **Folders** > **solution-items** > **src** > **SolutionItemTools.atbx**. 
+
+1. Open the **Solution Health Check** tool.
+
+1. The **Solutions** parameter select one or more solutions that you want to run the check on.
+
+1. Optionally, specify a folder in the **Output Report Folder** parameter. When provided the tool will write any errors or warnings to a XLXS file. This can be helpful when sharing the list of issues with others to resolve or if many issues are reported and you need to sort or filter them to work through.
+
+1. Click **Run**.
+ 
+   If the tool succeeds then no errors or warnings were found with the specified solutions. If the tool completes with warnings then at least one warning was found in one or more of the specified solutions. If the tool fails then at least one error was found in one or more of the specified solutions.
+
+1. If the tool completed with warnings or failed click **View Details** to view the tool messages.
+
+   A table will display in the tool messages listing the errors and warnings that were found.
+
+### Health checks
+
+Below is a table describing the list of checks that are performed on the solutions and how each can be resolved. Errors are required to be resolved before the solution can be checked in. Warnings are recommended to be resolved, but in some cases there may be exceptions to these.
+
+| Issue | Type | How to resolve |
+| -------- | ------- | ------- |
+| Max Categories | Error | Remove one or more industry categories from the solution item to get below the 18 limit |
+| Missing Categories | Error | Provide at least one industry category in the solution item |
+| Missing Description | Error | Add a description to the specified item or group |
+| Missing Id | Error | Add the solution id to the solution item typeKeywords property |
+| Missing Learn More | Error | Provide the learn more url in the solution item description and under solution properties |
+| Missing Previews | Error | Provide at least one preview (gallery) image for the solution item |
+| Missing Snippet | Error | Add a snippet (summary) to the specified item or group |
+| Missing Tags | Error | Add at least one tag to the specified item or group |
+| Missing Thumbnail | Error | Add a thumbnail to the specified item or group |
+| Missing Version | Error | Add the version number to the solution item typeKeywords property |
+| Preview Size | Error | Update preview (gallery) images so they are 720x405px |
+| Preview Missing | Error | Add the missing preview (gallery) image defined in the solution item to the resources folder |
+| Preview Case | Error | Update the extension on the preview (gallery) image to match the case defined within the solution item |
+| Thumbnail Size | Error | Provide a new thumbnail that is at least 400px wide |
+| Type Keywords | Error | Ensure the following Type Keywords are specified on the solution item: 'Solution', 'Template', and 'ArcGIS Solution' |
+| Spatial Reference | Error | Apply the spatial reference parameter to at least one of the services in the solution |
+| Submission URL | Error | Remove the submission URL setting from the Survey123 xlsx file used by Connect |
+| Item Html| Warning | Remove html tags from the item or group description |
+| Manifest | Warning | Add the solution to the manifest either under Online, Enterprise or both |
+| Related | Warning | Add at least one related solution to the solution |
+| Template Orphan | Warning | Remove the item or group as it is not referenced by any solution |
+| Template Released | Warning | Discard or undo edits made to a released item or group |
 
 ## Generate feature service field descriptions
 Including field descriptions with Feature Services can help users understand the purpose of each field and the anticipated values it contains. These field descriptions can edited manually from the item details page. We also provide a set of tools that can help you automatically generate field descriptions using AI, review the resulting descriptions and apply them to a live feature service or the a feature service definition in the repo. Field descriptions should be applied to all the feature services delivered in our solutions.
