@@ -1,8 +1,6 @@
-This workflow is designed when you **don't need to modify or reuse any existing items** from the solution-items repo as part of your solution. This could be when creating a **brand new solution (version 1.0)** or an **update to an existing solution (version 1.1, 2.0)**. All new items means that no items or groups in the solution are shared with another solution in the repo.
+This workflow is designed when you are creating a **new solution (version 1.0)** and **don't need to modify or reuse any existing items** from the solution-items repo as part of your solution. All new items means that no items or groups in the solution are shared with another solution in the repo.
 
 You will start by authoring all of your items and groups in your ArcGIS Online organization. When your items are ready to package into a solution you can begin the workflow. Each of the green process steps corresponds to its own page in the wiki. This is an iterative process as you will likely need to make changes to the items included in the solution as you discover issues in testing along the way.
-
-> If you are making an update to an existing solution you could also start by deploying the previous version from the production Solutions app.
 
 ![Create a new solution](https://github.com/user-attachments/assets/ba35c58b-52ca-4e68-b215-827e8f0a7df7)
 
