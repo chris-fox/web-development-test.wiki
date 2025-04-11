@@ -20,7 +20,7 @@ To create a new solution with all new items complete the following steps:
 1. [Make local edits](../wiki/Make-local-edits)
 
 1. [Upload solution item](../wiki/Upload-solution-item)
-   > Enable the **Insert Original ID Tags** parameter
+   > Enable the **Insert Original ID Tags** parameter when you run the tool.
 
 1. [Deploy solution item](../wiki/Deploy-solution-item)
    > At this point new items have been deployed to your organization. You will again test your solution and verify all the new items were created successfully and the solution is functioning properly.
