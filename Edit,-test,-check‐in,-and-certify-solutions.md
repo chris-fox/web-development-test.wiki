@@ -14,9 +14,9 @@ Each of the green process steps corresponds to its own page in the wiki. This is
 
 1. [Deploy solution item](../wiki/Deploy-solution-item)
 
-   Deploy the solution you uploaded in the previous step to your organization to test and make any desired changes. You will want to verify any local edits you have made are applied. 
+   Deploy the solution you uploaded in the previous step to your organization to test and verify the items are created and behave as expected. You will also want to verify any local changes made are working as expected.
 
-   In addition, if there are additional changes you need to make your items you can make them to the newly deployed items. **Important:** Do not go back to the original items, as you may have made updates to your solution since they were packaged. Returning to the original items could result in the loss of those changes. At this stage, you can also add new items or remove items from the solution as needed. After making any desired changes you will need to complete the following additional steps to get these changes back to your local branch:
+   If there are changes you need to make your items you can make them to the newly deployed items. **Important:** Do not go back to the original items, as you may have made updates to your solution since they were packaged. Returning to the original items could result in the loss of those changes. You can also add new items or remove items from the solution as needed. After making the changes you will need to complete the following additional steps to get these changes back to your local branch:
 
    1. [Recreate solution item](../wiki/Recreate-solution-item)
       You will recreate a new solution item from your deployed solution item. This will pickup all the edits you made to the deployed items and groups as well as any items or groups you added or removed.
