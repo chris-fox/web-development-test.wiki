@@ -5,19 +5,21 @@ Each of the green process steps corresponds to its own page in the wiki. This is
 ![Edit, test, check-in and certify solutions](https://github.com/user-attachments/assets/1cb5a6ab-7f7c-4a64-859f-f55afd817790)
 
 1. [Make local edits](../wiki/Make-local-edits)
-   > Some local edits are required when authoring a new solution or a new version of an existing solution, follow the steps in the topic to make these changes. In addition, it is possible to make simple changes to the definition of individual items within a solution item by editing the corresponding file in the solution-items repo.
+   > Some local edits are required when authoring a new solution or a new version of an existing solution, follow the steps in the topic to make these changes. In addition, it is possible to make simple changes to the definition of individual items within a solution item by editing the corresponding file in the solution-items repo. For all other edits to the solution you will make these directly to new items you deploy in your organization by following the next steps.
 
 1. [Upload solution item](../wiki/Upload-solution-item)
-   > Here you are are. Enable the **Insert Original ID Tags** parameter when you run the tool.
+   > You will upload a version of your solution based on the version in your local branch. Enable the **Insert Original ID Tags** parameter when you run the tool to ensure that any changes you make to items after deploying the item can be downloaded back to your local branch.
 
 1. [Deploy solution item](../wiki/Deploy-solution-item)
-   > At this point new items have been deployed to your organization. You will again test your solution and verify all the new items were created successfully and the solution is functioning properly.
-   >
-   > If you discover issues or changes that need to be made, make these changes on the newly deployed items. These items represent the latest version of your solution. **Important:** Do not go back to the original items, as you may have made updates to your solution since they were packaged. Returning to the original items could result in the loss of those changes. At this stage, you can also add new items or remove items from the solution as needed.
-   >
-   > After completing all your changes follow the steps in the [Recreate solution item](../wiki/Recreate-solution-item) topic to package a new solution item from the deployed items. You will then repeat steps 3 - 6 to download the changes, upload, and deploy the solution to verify the changes and items behave as expected. You may iterate on this workflow multiple times until all issues are resolved.
-   >
-   > When you have resolved all the issues and are ready to add your solution to the build for certification you can proceed to the next step check your solution files into the repo.
+   > Deploy the solution you uploaded in the previous step to your organization to test and make any desired changes.
+
+At this point new items have been deployed to your organization. You will again test your solution and verify all the new items were created successfully and the solution is functioning properly.
+
+If you discover issues or changes that need to be made, make these changes on the newly deployed items. These items represent the latest version of your solution. **Important:** Do not go back to the original items, as you may have made updates to your solution since they were packaged. Returning to the original items could result in the loss of those changes. At this stage, you can also add new items or remove items from the solution as needed.
+
+After completing all your changes follow the steps in the [Recreate solution item](../wiki/Recreate-solution-item) topic to package a new solution item from the deployed items. You will then repeat steps 3 - 6 to download the changes, upload, and deploy the solution to verify the changes and items behave as expected. You may iterate on this workflow multiple times until all issues are resolved.
+
+When you have resolved all the issues and are ready to add your solution to the build for certification you can proceed to the next step check your solution files into the repo.
 
 1. [Download solution item](../wiki/Download-solution-item)
 
