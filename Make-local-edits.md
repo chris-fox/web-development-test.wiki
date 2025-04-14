@@ -75,7 +75,7 @@ To define the related solutions for your solution compete the following steps:
 
 1. Open the **Define Related Solutions** tool.
 
-1. In the **Solution Folder** parameter browse to **Folders** > **solution-items** > **src** and select the folder for your solution. Click **OK** to add the folder.
+1. In the **Solution* parameter select the solution that you want to edit the related solutions.
 
 1. From the **Related Solution Items** parameter, choose one or more solutions that should be related to the solution.
 
