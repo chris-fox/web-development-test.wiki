@@ -30,4 +30,4 @@ To update the released templates for one or more solutions in the repository com
 
 1. Click **Run**.
 
-When the tool successfully runs it will create the new solution item in your content. This will not deploy the solution item. From a web browser you can log into your org to view the item and you can follow the steps in the [Deploy solution item](../wiki/Deploy-solution-item) topic to deploy the solution item.
+When the tool successfully runs it will update the files in your local repository (C:\git\solution-items). You can view the files changes using GitHub Desktop as discussed in the [Review and make local edits](https://github.com/chris-fox/web-development-test/wiki/Make-local-edits) topic.
