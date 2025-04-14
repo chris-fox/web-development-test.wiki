@@ -5,7 +5,7 @@ Each of the green process steps corresponds to its own page in the wiki. This is
 ![Edit, test, check-in and certify solutions](https://github.com/user-attachments/assets/1cb5a6ab-7f7c-4a64-859f-f55afd817790)
 
 1. [Make local edits](../wiki/Make-local-edits)
-   > Some local edits are required when authoring a new solution or a new version of an existing solution, follow the steps in the topic to make these changes. In addition, it is possible to make simple changes to the definition of individual items within a solution item by editing the corresponding file in the solution-items repo. For bigger changes or edits proceed
+   > Some local edits are required when authoring a new solution or a new version of an existing solution, follow the steps in the topic to make these changes. In addition, it is possible to make simple changes to the definition of individual items within a solution item by editing the corresponding file in the solution-items repo.
 
 1. [Upload solution item](../wiki/Upload-solution-item)
    > Here you are are. Enable the **Insert Original ID Tags** parameter when you run the tool.
