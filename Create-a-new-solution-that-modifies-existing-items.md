@@ -17,8 +17,8 @@ To create a new solution that reuses items complete the following steps:
 1. [Deploy solution item](../wiki/Deploy-solution-item)
    > Deploy the solution(s) you uploaded in the previous step. This will create all the items for the updates solution(s).
 
-1. Author all of your items and groups for your new solution and updates the items from the other solution(s) in your organization.
-   > If we take the example of making an update to a shared feature layer, at this point you could make the desired schema changes to the feature layer you deployed in the previous step. You could then add or reference this layer in the new items you author for your new solution. You will also want to make any desired updates to the items deployed with the solution(s) in the previous step to account for these feature layer changes. Once you have 
+1. Author all of your items and groups for your new solution. Make the updates to the items you marked as being updated in step 1.
+   > For example let's use the example of making an update to a shared feature layer. At this point you can make the desired schema changes to the feature layer you deployed in the previous step. You can add or reference this layer in the new items you author for your new solution. You can also make any needed edits to the items in the other solutions that reference this feature layer.
 
 1. [Create solution item](../wiki/Create-solution-item)
    > Create a solution item for you new solution.
@@ -32,7 +32,7 @@ To create a new solution that reuses items complete the following steps:
    > When you have resolved all the issues and are ready to add your new solution to the repo you can proceed to the next step.
 
 1. [Download solution item](../wiki/Download-solution-item)
-   > Download your new solution item and repeat for the updated solution item(s) you created in step 6.
+   > Download your new solution item and repeat for all the updated solution item(s) created in step 6.
 
 1. [Make local edits](../wiki/Make-local-edits)
 
