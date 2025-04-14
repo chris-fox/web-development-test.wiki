@@ -4,8 +4,6 @@ Each of the green process steps corresponds to its own page in the wiki. This is
 
 ![Edit, test, check-in and certify solutions](https://github.com/user-attachments/assets/1cb5a6ab-7f7c-4a64-859f-f55afd817790)
 
-1. [Download solution item](../wiki/Download-solution-item)
-
 1. [Make local edits](../wiki/Make-local-edits)
 
 1. [Upload solution item](../wiki/Upload-solution-item)
@@ -19,6 +17,8 @@ Each of the green process steps corresponds to its own page in the wiki. This is
    > After completing all your changes follow the steps in the [Recreate solution item](../wiki/Recreate-solution-item) topic to package a new solution item from the deployed items. You will then repeat steps 3 - 6 to download the changes, upload, and deploy the solution to verify the changes and items behave as expected. You may iterate on this workflow multiple times until all issues are resolved.
    >
    > When you have resolved all the issues and are ready to add your solution to the build for certification you can proceed to the next step check your solution files into the repo.
+
+1. [Download solution item](../wiki/Download-solution-item)
 
 1. [Check-in solution files](../wiki/Check‐in-solution-files)
 
