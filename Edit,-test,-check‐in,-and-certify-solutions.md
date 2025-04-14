@@ -1,3 +1,6 @@
+This workflow describes the process to make edits to a solution once it has been downloaded and how you can check-in those changes and certify them after they have been merged into the repo. This is typically done as a continuation of another workflow where you have created a new solution or updated an existing solution and downloaded it to your local repository.
+
+Each of the green process steps corresponds to its own page in the wiki. This is an iterative process as you will likely need to make changes to the items included in the solution as you discover issues in testing along the way.
 
 ![Edit, test, check-in and certify solutions](https://github.com/user-attachments/assets/1cb5a6ab-7f7c-4a64-859f-f55afd817790)
 
