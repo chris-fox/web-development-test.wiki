@@ -30,4 +30,4 @@ To update the released templates for one or more solutions in the repository com
 
 1. Click **Run**.
 
-When the tool successfully runs it will update the files in your local repository (C:\git\solution-items). You can view the files changes using GitHub Desktop as discussed in the [Review and make local edits](https://github.com/chris-fox/web-development-test/wiki/Make-local-edits) topic.
+When the tool successfully runs it will update the files in your local repository (C:\git\solution-items). You can view the files changes using GitHub Desktop as discussed in the [Review and make local edits](../wiki/Make-local-edits) topic.
