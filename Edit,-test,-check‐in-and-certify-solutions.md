@@ -1,4 +1,5 @@
 
+![Edit, test, check-in and certify solutions](https://github.com/user-attachments/assets/1cb5a6ab-7f7c-4a64-859f-f55afd817790)
 
 1. [Download solution item](../wiki/Download-solution-item)
 
