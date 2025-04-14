@@ -15,8 +15,8 @@
 
 ## Create a new solution
 * [With all new items](../wiki/Create-a-new-solution-with-all-new-items)
-* [That reuses existing items](../wiki/Create-a-new-solution-that-reuses-items)
-* [That modifies existing items](../wiki/Create-a-new-solution-that-modifies-items)
+* [That reuses existing items](../wiki/Create-a-new-solution-that-reuses-existing-items)
+* [That modifies existing items](../wiki/Create-a-new-solution-that-modifies-existing-items)
 
 ## Create a new version of a solution
 * [That does not modify shared items](../wiki/Create-a-new-version-of-a-solution-that-does-not-modify-shared-items)
