@@ -26,7 +26,7 @@ To create a new version of a solution that does not modify shared items complete
 
    At this point you can make any edits to the updated items that were deployed in the previous step. You can also add new items or remove existing items. If you find that you need to edit items that you didn't create new templates for in step 1, you will need to return to step 1 and rerun the tool for these items.
 
-1. [Recreate solution item(s)](../wiki/Recreate-solution-item)
+1. [Recreate solution item](../wiki/Recreate-solution-item)
 
    Recreate a solution item from the deployed solution item that you deployed in step 3. This will pickup all the edits you made to the deployed items and groups as well as any items or groups you added or removed.
 
