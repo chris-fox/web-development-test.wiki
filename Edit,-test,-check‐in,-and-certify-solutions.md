@@ -19,9 +19,11 @@ Each of the green process steps corresponds to its own page in the wiki. This is
    If there are changes you need to make your items you can make them to the newly deployed items. **Important:** Do not go back to the original items, as you may have made updates to your solution since they were packaged. Returning to the original items could result in the loss of those changes. You can also add new items or remove items from the solution as needed. After making the changes you will need to complete the following additional steps to get these changes back to your local branch:
 
    1. [Recreate solution item](../wiki/Recreate-solution-item)
+
       You will recreate a new solution item from your deployed solution item. This will pickup all the edits you made to the deployed items and groups as well as any items or groups you added or removed.
 
    1. [Download solution item](../wiki/Download-solution-item)
+
       Download the new solution item created in the previous step to download the latest changes to your local branch.
 
    You may iterate on this workflow multiple times until all issues are resolved. When you have resolved all the issues and are ready to add your solution to the build for certification you can proceed to the next step check your solution files into the repo.
