@@ -18,7 +18,7 @@ To create a new version of a solution that does not modify shared items complete
 
    Upload your modified solution. Enable the **Insert Original ID Tags** parameter when you run the tool.
 
-1. [Deploy solution items](../wiki/Deploy-solution-item)
+1. [Deploy solution item](../wiki/Deploy-solution-item)
 
    Deploy the solution you uploaded in the previous step. This will create all the items that you can modify for your updated solution.
 
