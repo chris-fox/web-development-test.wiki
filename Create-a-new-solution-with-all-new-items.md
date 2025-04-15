@@ -1,4 +1,4 @@
-This workflow is designed when you are creating a **new solution (version 1.0)** and **don't need to modify or reuse any existing items** from the solution-items repo as part of your solution. All new items means that no items or groups in the solution are shared with another solution in the repo.
+This workflow is designed for when you are creating a **new solution (version 1.0)** and **don't need to modify or reuse any existing items** from the solution-items repo as part of your solution. All new items means that no items or groups in the solution are shared with another solution in the repo.
 
 Each of the green process steps corresponds to its own page in the wiki. This is an iterative process as you will likely need to make changes to the items included in the solution as you discover issues in testing along the way.
 
