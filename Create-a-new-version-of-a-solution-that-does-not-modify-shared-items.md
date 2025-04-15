@@ -1,6 +1,6 @@
-This workflow is designed when you are creating a **new solution (version 1.0)** and need **modify existing items** from the solution-items repo as part of your solution. Modify existing items means that you want to use items or groups already checked into the repo in your solution, but also need to modify these items. For example, you want reuse a feature layer from another solution but need to make updates to the layer like add new fields or a new layer or table. 
+This workflow is designed when you are creating a **new version of a solution (version 1.0 -> 1.1, 2.0)** and **do not need to modify items** shared with another solution from the solution-items repo as part of your update. For example, you want to update a feature layer, web map, and app, but none of these items are shared with another solution. 
 
-In this scenario, you will also need to modify and create a new version of any solutions that also reference that item. So for example, your new solution you are creating will be version 1.0, but you will also need to create a version 2.0 of the other solution that references the same feature layer. This is required to ensure that users who have already deployed the version 1.0 of the other solution will get the updated feature layer when they deploy the 2.0 version of the other solution.
+In this scenario, you will first need to understand which items from your previous version you will need to modify and which items you want to keep the same. This is important because when a user deploys the new version of your solution after previously having deployed the old version, they will only get the items you modified as part of this workflow. All other items will be reused from the previous version. This is helpful, for example, if you don't need to modify the feature layers the user won't have to reload data into new feature layers after deploying the new version of the solution.
 
 Each of the green process steps corresponds to its own page in the wiki. This is an iterative process as you will likely need to make changes to the items included in the solution as you discover issues in testing along the way.
 
@@ -10,7 +10,7 @@ To create a new solution that modifies existing items complete the following ste
 
 1. [Update released templates](../wiki/Update-released-templates)
 
-   You will use the Update Released Templates tool to create a new version of the item(s) you want to modify. This tool will also update the version number of the solution(s) that share this item.
+   You will use the Update Released Templates tool to create a new version of the items you want to modify. This tool will also update the version number of the solution(s) that share this item.
 
 1. [Upload solution items](../wiki/Upload-solution-item)
 
