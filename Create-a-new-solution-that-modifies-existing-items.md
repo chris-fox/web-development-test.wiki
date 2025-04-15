@@ -4,9 +4,9 @@ In this scenario, you will also need to modify and create a new version of any s
 
 Each of the green process steps corresponds to its own page in the wiki. This is an iterative process as you will likely need to make changes to the items included in the solution as you discover issues in testing along the way.
 
-![Create a new solution that reuses items](https://github.com/user-attachments/assets/aeb34c96-cdff-4cd4-aa09-9136082e59fd)
+![Create a new solution that modifies items](https://github.com/user-attachments/assets/30089358-a470-4f44-bf67-230bbd8a093f)
 
-To create a new solution that reuses items complete the following steps:
+To create a new solution that modifies existing items complete the following steps:
 
 1. [Update released templates](../wiki/Update-released-templates)
    > You will use the Update Released Templates tool to create a new version of the item(s) you want to modify and reuse. This tool will also update the version number of the solution(s) that share this item.
