@@ -34,7 +34,7 @@ To create a new solution that modifies existing items complete the following ste
 
 1. [Deploy solution items](../wiki/Deploy-solution-item)
 
-   Deploy the all the solutions you created in the previous two steps to your organization to test and verify the items are created and behave as expected. If you discover issues or changes that need to be made, go back to step 4 and make the changes to the items. You will then create, deploy, and test the solutions again. You may iterate on this workflow multiple times until all issues are resolved.
+   Deploy all the solutions you created in the previous two steps to your organization to test and verify the items are created and behave as expected. If you discover issues or changes that need to be made, go back to step 4 and make the changes to the items. You will then create, deploy, and test the solutions again. You may iterate on this workflow multiple times until all issues are resolved.
 
    When you have resolved all the issues you can proceed to the next step where you will download the solution items to your local repository for further review and testing.
 
