@@ -26,7 +26,8 @@ To update the released templates for one or more solutions in the repository com
 1. Optionally, in the **Templates - Shared** parameter select the templates that you plan to update in the solution.
    > These templates are shared by other solutions and will require an update to these other solutions.
 
-1. Click **Run**. When the tool successfully runs it will update the files in your local repository `C:\git\solution-items`. You can view the files changed using GitHub Desktop as discussed in the [Review and make local edits](../wiki/Make-local-edits) topic.
+1. Click **Run**. 
+   > When the tool successfully runs it will update the files in your local repository `C:\git\solution-items`. You can view the files changed using GitHub Desktop as discussed in the [Review and make local edits](../wiki/Make-local-edits) topic.
 
 1. Commit changes to your local branch. Before moving on we want to save the state of any new template folders by creating a commit. This makes it easier to review any changes that come from new development later on. In GitHub Desktop, fill out the Summary field and Click the **Commit to _branch_** button.
 
