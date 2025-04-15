@@ -131,7 +131,7 @@ To define the related solutions for your solution compete the following steps:
 1. Click **Save**.
 
 ## Batch update templates properties
-Each item and group included in a solution should include at least have a snippet, description and tags defined. These properties can easily be reviewed and edited in bulk using Excel. This is helpful for ensuring consistency across the items in a solution and to make quick changes in bulk across all the items and groups in a solution.
+Each item and group included in a solution should have at least a snippet, description and tags defined. These properties can easily be reviewed and edited in bulk using Excel. This is helpful for ensuring consistency across the items in a solution and to make quick changes in bulk across all the items and groups in a solution.
 
 > We typically use the same text for the summary and description of an item. Follow the patterns used in other solutions for examples of how to document different item types. The same tags can be applied to all items within the solution. 
 
