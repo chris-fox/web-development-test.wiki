@@ -35,7 +35,7 @@ To do this you first need to install GitHub Desktop and the Git Large File Stora
 1. Once the clone finishes you can browse to `C:\git\solution-items` to see all the folders and files downloaded from the solution-items repo.
 
 ## Notepad++
-Items in ArcGIS Online and ArcGIS Enterprise are primary stored as JSON and as a result the majority of the files in this repo are JSON. Creating and modifying solution items in this repo will require some JSON editing which can be done with any text editor. It is recommend that you use Notepad++ to do this editing and the documentation in this wiki will assume you are using Notepad++.
+Items in ArcGIS Online and ArcGIS Enterprise are primarily stored as JSON and as a result the majority of the files in this repo are JSON. Creating and modifying solution items in this repo will require some JSON editing which can be done with any text editor. It is recommend that you use Notepad++ to do this editing and the documentation in this wiki will assume you are using Notepad++.
 
 To install Notepad++ and modify the indentation settings complete the following steps:
 
