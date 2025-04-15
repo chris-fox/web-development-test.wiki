@@ -1,4 +1,4 @@
-The **Update Released Templates** tool can be used to create new versions of templates (items and groups) associated with one or more solutions. This tool is typically used at the beginning of development when you need to create an update to an existing solution or want to update an existing item or group that you would like to reuse in a new solution. When run the tool will create copies of the requested templates and any templates that have dependencies on the changed template. Each new template will have a new ID and this is critical to ensure that these are seen as new items when the user deploys the solution rather than reusing previously deployed items. The tool will also update the version number of any solutions that reference the new templates. If a new feature service template is created the solution will get a major version changes (ex. 1.0 -> 2.0). Otherwise it will get a minor version changes (ex 1.0 -> 1.1).
+The **Update Released Templates** tool can be used to create new versions of templates (items and groups) associated with one or more solutions. This tool is typically used at the beginning of development when you need to create an update to an existing solution or want to update an existing item or group that you would like to reuse in a new solution. When run the tool will create copies of the requested templates and any templates that have dependencies on the requested template. Each new template will have a new ID and this is critical to ensure that these are seen as new items when the user deploys the solution rather than reusing previously deployed items. The tool will also update the version number of any solutions that reference the new templates. If a new feature service template is created the solution will get a major version changes (ex. 1.0 -> 2.0). Otherwise it will get a minor version changes (ex 1.0 -> 1.1).
 
 To update the released templates for one or more solutions in the repository complete the following steps:
 
@@ -18,9 +18,7 @@ To update the released templates for one or more solutions in the repository com
 
 1. Open the **Update Released Templates** tool.
 
-1. In the **Upload Type** parameter select **Create New**.
-
-1. In the **Solution* parameter select the solution that you want to update the released templates.
+1. In the **Solution** parameter select the solution that you want to update the released templates.
 
 1. Optionally, in the **Templates - Released"" parameter select the templates that you plan to update in the solution.
    > These templates are not shared by any other solution and as a result will not impact any other solutions.
@@ -28,6 +26,7 @@ To update the released templates for one or more solutions in the repository com
 1. Optionally, in the **Templates - Shared"" parameter select the templates that you plan to update in the solution.
    > These templates are shared by other solutions and will require an update to these other solutions.
 
-1. Click **Run**.
+1. Click **Run**. When the tool successfully runs it will update the files in your local repository `C:\git\solution-items`. You can view the files changed using GitHub Desktop as discussed in the [Review and make local edits](../wiki/Make-local-edits) topic.
 
-When the tool successfully runs it will update the files in your local repository `C:\git\solution-items`. You can view the files changes using GitHub Desktop as discussed in the [Review and make local edits](../wiki/Make-local-edits) topic.
+1. Commit changes to your local branch. Before moving on we want to save the state of any new template folders by creating a commit. This makes it easier to review any changes that come from new development later on. In GitHub Desktop, fill out the Summary field and Click the **Commit to _branch_** button.
+
