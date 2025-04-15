@@ -6,7 +6,7 @@ In this scenario, you will also need to modify and create a new version of any s
 
 Each of the green process steps corresponds to its own page in the wiki. This is an iterative process as you will likely need to make changes to the items included in the solution as you discover issues in testing along the way.
 
-![Create a new version of a solution that does not modify shared items](https://github.com/user-attachments/assets/813f36a0-ffc5-486a-8ef3-f649db8bc863)
+![Create a new version of a solution that modifies shared items](https://github.com/user-attachments/assets/62d37962-35a4-40f3-8fd9-ca63880922f1)
 
 To create a new version of a solution that does not modify shared items complete the following steps:
 
