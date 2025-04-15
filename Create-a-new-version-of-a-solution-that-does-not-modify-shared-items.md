@@ -10,7 +10,7 @@ To create a new version of a solution that does not modify shared items complete
 
 1. [Update released templates](../wiki/Update-released-templates)
 
-   You will use the Update Released Templates tool to create a new version of the items you want to modify for the new version of your solution. This tool will also update the version number of the solution. **Important**: If any of the items or groups you want to modify appear under the **Templates - Shared** parameter you will need to follow the steps in the [Create a new version of a solution that modify shared items](../wiki/Create-a-new-version-of-a-solution-that-modify-shared-items) workflow.
+   You will use the Update Released Templates tool to create a new version of the items you want to modify for the new version of your solution. This tool will also update the version number of the solution. **Important**: If any of the items or groups you want to modify appear under the **Templates - Shared** parameter you will need to follow the steps in the [Create a new version of a solution that modifies shared items](../wiki/Create-a-new-version-of-a-solution-that-modifies-shared-items) workflow.
 
 1. [Upload solution items](../wiki/Upload-solution-item)
 
