@@ -38,7 +38,7 @@ When you create a solution item it is a snapshot of those items when the solutio
 
    > Previously we have documented that you don't need to include everything, just the apps. However, as a best practice we are now recommending that you share every item with the group.
 
-1. Go the [Create a Solution](https://solutionstest.geocloud.com/solution.js/demos/createSolution/dist/) demo app. 
+1. Go to the [Create a Solution](https://solutionstest.geocloud.com/solution.js/demos/createSolution/dist/) demo app. 
 
 1. In the **Enter an Item or Group ID** parameter paste the ID of the group you created above.
 
@@ -63,7 +63,7 @@ When deploying a solution it is possible to prompt a user to specify the spatial
 
 1. Click **My Templates**.
 
-1. Click the **Configure **button on your solution card.
+1. Click the **Configure** button on your solution card.
 
    > This will open the configuration dialog where you can enable this parameter, define which services should have this spatial reference applied to, and whether you want to present Web Mercator as the default selected spatial reference when deploying the solution.
 
