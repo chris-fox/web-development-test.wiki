@@ -40,7 +40,7 @@ To create a new version of a solution that modifies shared items complete the fo
 
 1. [Download solution items](../wiki/Download-solution-item)
 
-   Download the latest solution items you tested and verified in the previous step.
+   Download the solution items you tested and verified in the previous step.
 
 1. [Edit, test, check-in and certify solutions](../wiki/Edit,-test,-check‐in,-and-certify-solutions)
 
