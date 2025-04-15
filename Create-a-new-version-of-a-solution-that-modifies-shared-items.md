@@ -6,6 +6,8 @@ In this scenario, you will also need to modify and create a new version of any s
 
 Each of the green process steps corresponds to its own page in the wiki. This is an iterative process as you will likely need to make changes to the items included in the solution as you discover issues in testing along the way.
 
+> **Important** In the workflows below you will be working with multiple solutions at the same time. You will want to complete each step for all the modified solutions before proceeding to the next step. This will ensure each solution stays in sync with the other solutions through the process rather than working on one solution at a time and repeating the workflow for the next solution.
+
 ![Create a new version of a solution that modifies shared items](https://github.com/user-attachments/assets/62d37962-35a4-40f3-8fd9-ca63880922f1)
 
 To create a new version of a solution that modifies shared items complete the following steps:
