@@ -76,7 +76,7 @@ Related solutions help customers discover other solutions they may be interested
 
 * When the user is logged and has deployed at least one solution, the **Suggested for you** filter option is available. When enabled it will filter the gallery to show solutions related to the user's deployed solutions.
 
-To define the related solutions for your solution compete the following steps:
+To define the related solutions for your solution complete the following steps:
 > The related solutions you define in your solution item should match the related solutions defined in your solution product brief. 
 
 1. Open ArcGIS Pro and open an existing project or create a new project.
@@ -99,7 +99,7 @@ To define the related solutions for your solution compete the following steps:
 
 ## Edit gallery images
 1. Follow the [Getting Started](https://esriis.sharepoint.com/:w:/r/sites/SolutionsDivision/Shared%20Documents/Solutions%20Development/Getting%20Started/Getting%20Started_README.docx?d=w8b23f5bd24514afc84b70212685ea42e&csf=1&web=1&e=5BnvxE) guide to generate your gallery images.
-   > Ensure your the resolution of your exported images is 720 x 405.
+   > Ensure that the resolution of your exported images is 720 x 405.
 
 1. Copy and paste the images to the resource folder for the solution item for example: `C:\git\solution-items\solutions\3D Basemaps\resources`. If there is not already a resources folder you can create one.
 
@@ -145,12 +145,12 @@ To define the related solutions for your solution compete the following steps:
 1. Click **Save**.
 
 ## Batch update templates properties
-Each item and group included in a solution should have at least a snippet, description and tags defined. These properties can easily be reviewed and edited in bulk using Excel. This is helpful for ensuring consistency across the items in a solution and to make quick changes in bulk across all the items and groups in a solution.
+Each item and group included in a solution should have at least a snippet, description, and tags defined. These properties can easily be reviewed and edited in bulk using Excel. This is helpful for ensuring consistency across the items in a solution and to make quick changes in bulk across all the items and groups in a solution.
 
-> We typically use the same text for the summary and description of an item. Follow the patterns used in other solutions for examples of how to document different item types. The same tags can be applied to all items within the solution. 
+> We typically use the same text for the summary and description of an item. Follow the patterns used in other solutions for an example of how to document different item types. The same tags can be applied to all items within the solution. 
 
 ### Export template properties to Excel
-You can use the Export Templates to Excel tool to export the tags, snippet, and descriptions properties from the items and groups included with a solution to Excel.
+You can use the Export Templates to Excel tool to export the tags, snippet, and description properties from the items and groups included with a solution to Excel.
 
 1. Open ArcGIS Pro and in a project connect to the `C:\git\solution-items` folder.
 
@@ -166,13 +166,13 @@ You can use the Export Templates to Excel tool to export the tags, snippet, and 
 
    > When finished the excel file will be in the Output Folder you specified with the same name as the solution.
 
-1. Open the XLSX file. Each row in the worksheet corresponds to an item or group included with the solution and you can identify each using the **Type** and **Title** columns. 
+1. Open the XLSX file. Each row in the worksheet corresponds to an item or group included with the solution identifying each using the **Type** and **Title** columns. 
 
-1. Review and edit the **Tags**, **Snippet**, or **Descriptions** columns. Unique tags need to be separated by commas.
+1. Review and edit the **Tags**, **Snippet**, or **Description** columns. Unique tags need to be separated by commas.
 
 1. Optionally, change the **Thumbnail** from Keep Existing to Use Default. This will change the item template to use the default thumbnail for the item type.
 
-1. Save the XSLX.
+1. Save the XLSX.
 
 ### Batch update template properties from Excel
 You can use the Batch Update Templates From Excel tool to apply the item properties defined in the Excel file to the items and groups associated with a solution.
