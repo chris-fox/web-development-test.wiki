@@ -7,7 +7,7 @@ A commit in Git is a snapshot of changes made to a repository at a specific poin
 
 1. Open GitHub Desktop and from the **Current Branch** dropdown ensure the local branch you created previously when [downloading the solution item](../wiki/Download-solution-item) or making [local edits](../wiki/Make-local-edits) is selected, for example fox/citizen-problem-reporter-3.0.
 
-1. From the **Changes** tab review the the new, deleted and modified files and ensure all the files you want to include in the commit are checked on. These are your staged changes for the commit.
+1. From the **Changes** tab review the new, deleted and modified files and ensure all the files you want to include in the commit are checked on. These are your staged changes for the commit.
 
 1. Below the list of staged changes, you will find the Summary field to enter a commit message. Describe the changes you made in a clear and concise manner.
 
@@ -49,7 +49,7 @@ A Pull Request (PR) is a way to propose and discuss changes to a codebase. It al
 
    1. Click the New Solution or New Version template to pre-populate the description with a list of requirements for the pull request.
 
-   1. Ensure all the checklist items are completes as part of the pull request, populate the target environments for the change, and describe any items that are reused as part of the solution.
+   1. Ensure all the checklist items are completed as part of the pull request, populate the target environments for the change, and describe any items that are reused as part of the solution.
 
    > It is easiest to check on the checklist items after the Pull Request is submitted. Take note of all the checklist items and fix any items that are missing before submitting the PR. You can then check on the items after submitting the PR.
 
