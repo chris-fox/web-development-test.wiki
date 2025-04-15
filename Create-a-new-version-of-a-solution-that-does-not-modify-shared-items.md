@@ -10,19 +10,19 @@ To create a new solution that modifies existing items complete the following ste
 
 1. [Update released templates](../wiki/Update-released-templates)
 
-   You will use the Update Released Templates tool to create a new version of the items you want to modify. This tool will also update the version number of the solution(s) that share this item.
+   You will use the Update Released Templates tool to create a new version of the items you want to modify for the new version of your solution. This tool will also update the version number of the solution. **Important**: If any of the items or groups you want to modify appear under the **Templates - Shared** parameter you will need to follow the steps in the [Create a new version of a solution that modify shared items](../wiki/Create-a-new-version-of-a-solution-that-modify-shared-items) workflow.
 
 1. [Upload solution items](../wiki/Upload-solution-item)
 
-   Upload the solution that was updated in the previous step. Enable the **Insert Original ID Tags** parameter when you run the tool.
+   Upload your modified solution. Enable the **Insert Original ID Tags** parameter when you run the tool.
 
 1. [Deploy solution items](../wiki/Deploy-solution-item)
 
    Deploy the solution you uploaded in the previous step. This will create all the items that you can modify for your updated solution.
 
-1. Author all of your items and groups for your new solution. Make the updates to the items you marked as being updated in step 1.
+1. Make the edits to the items you marked as being updated. Author new items or remove items from the solution.
 
-   For example let's use the example of making an update to a shared feature layer. At this point you can make the desired schema changes to the feature layer you deployed in the previous step. You can add or reference this layer in the new items you author for your new solution. You can also make any needed edits to the items in the other solutions that reference this feature layer.
+   At this point you can make any edits to the updated items that were deployed in the previous step. You can also add new items or remove existing items. If you find that you need to edit items that you didn't create new templates for in step 1, you will need to return to step 1 and rerun the tool for these items.
 
 1. [Recreate solution item(s)](../wiki/Recreate-solution-item)
 
@@ -30,13 +30,13 @@ To create a new solution that modifies existing items complete the following ste
 
 1. [Deploy solution items](../wiki/Deploy-solution-item)
 
-   Deploy the all the solutions you created in the previous two steps to your organization to test and verify the items are created and behave as expected. If you discover issues or changes that need to be made, go back to step 4 and make the changes to the items. You will then create, deploy, and test the solutions again. You may iterate on this workflow multiple times until all issues are resolved.
+   Deploy the solution you created in the previous step to your organization to test and verify the items are created and behave as expected. If you discover issues or changes that need to be made, go back to step 4 and make the changes to the items. You will then recreate, deploy, and test the solution again. You may iterate on this workflow multiple times until all issues are resolved.
 
-   When you have resolved all the issues you can proceed to the next step where you will download the solution items to your local repository for further review and testing.
+   When you have resolved all the issues you can proceed to the next step where you will download the solution item to your local repository for further review and testing.
 
-1. [Download solution items](../wiki/Download-solution-item)
+1. [Download solution item](../wiki/Download-solution-item)
 
-   Download your new solution item and repeat for all the updated solution items you tested and verified in the previous step.
+   Download the latest solution item you tested and verified in the previous step.
 
 1. [Edit, test, check-in and certify solutions](../wiki/Edit,-test,-check‐in,-and-certify-solutions)
 
