@@ -106,7 +106,7 @@ The Solution item.json has some key properties that are used by the Solutions ap
 * **typeKeywords**: The five typeKeywords shown are required. solutionversion-X.X identifies the version of the solution. solutionid-XXXXX uniquely identifies the solution and is the same across different versions of the solution. This should be a 32 alphanumeric character string.
 
 ## Solution (Template) data json
-The Solution data.json defines all the item and groups deployed with the solution. The example below show a simplifies version of all of these properties and a description of each.
+The Solution data.json defines all the item and groups deployed with the solution. The example below shows a simplified version of all of these properties and a description of each.
 
 ### Example data.json
 ```json
