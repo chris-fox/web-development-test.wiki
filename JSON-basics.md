@@ -1,4 +1,4 @@
-JSON (JavaScript Object Notation) is a lightweight data interchange format that is easy for humans to read and write and easy for machines to parse and generate. It is often used for transmitting data in web applications between a server and a client. Items in ArcGIS Online and ArcGIS Enterprise are primarly stored as JSON and as a result the majority of the files in this repo are JSON. Understanding JSON will help you better understand how the items of a solution are defined and how they can be modified.
+JSON (JavaScript Object Notation) is a lightweight data interchange format that is easy for humans to read and write and easy for machines to parse and generate. It is often used for transmitting data in web applications between a server and a client. Items in ArcGIS Online and ArcGIS Enterprise are primarily stored as JSON and as a result the majority of the files in this repo are JSON. Understanding JSON will help you better understand how the items of a solution are defined and how they can be modified.
 
 ## Key features of JSON
 
