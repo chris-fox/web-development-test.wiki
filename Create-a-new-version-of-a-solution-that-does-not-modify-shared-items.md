@@ -14,23 +14,19 @@ To create a new solution that modifies existing items complete the following ste
 
 1. [Upload solution items](../wiki/Upload-solution-item)
 
-   Upload the solution that was updated in the previous step. If multiple solutions were updated upload each. Enable the **Insert Original ID Tags** parameter when you run the tool.
+   Upload the solution that was updated in the previous step. Enable the **Insert Original ID Tags** parameter when you run the tool.
 
 1. [Deploy solution items](../wiki/Deploy-solution-item)
 
-   Deploy the solution(s) you uploaded in the previous step. This will create all the items that you can modify for your new solution and the updated solutions.
+   Deploy the solution you uploaded in the previous step. This will create all the items that you can modify for your updated solution.
 
 1. Author all of your items and groups for your new solution. Make the updates to the items you marked as being updated in step 1.
 
    For example let's use the example of making an update to a shared feature layer. At this point you can make the desired schema changes to the feature layer you deployed in the previous step. You can add or reference this layer in the new items you author for your new solution. You can also make any needed edits to the items in the other solutions that reference this feature layer.
 
-1. [Create solution item](../wiki/Create-solution-item)
-
-   Create a new solution item from the items and groups you authored in the previous step.
-
 1. [Recreate solution item(s)](../wiki/Recreate-solution-item)
 
-   Recreate solution item(s) from the deployed solution item(s) that you deployed in step 3. This will pickup all the edits you made to the deployed items and groups as well as any items or groups you added or removed.
+   Recreate a solution item from the deployed solution item that you deployed in step 3. This will pickup all the edits you made to the deployed items and groups as well as any items or groups you added or removed.
 
 1. [Deploy solution items](../wiki/Deploy-solution-item)
 
