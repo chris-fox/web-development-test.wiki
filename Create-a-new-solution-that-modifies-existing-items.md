@@ -10,7 +10,7 @@ To create a new solution that modifies existing items complete the following ste
 
 1. [Update released templates](../wiki/Update-released-templates)
 
-   You will use the Update Released Templates tool to create a new version of the item(s) you want to modify. This tool will also update the version number of the solution(s) that share this item.
+   You will use the Update Released Templates tool to create a new version of the item(s) you want to modify. This tool will also update the version number of the solution(s) that share this item. It is important to commit file changes made by this tool before moving forward with this workflow.
 
 1. [Upload solution items](../wiki/Upload-solution-item)
 
