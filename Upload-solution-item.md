@@ -14,7 +14,7 @@ To upload a solution item from the repository complete the following steps:
 
 1. In the **Upload Type** parameter select **Create New**.
 
-1. In the **Solution Folder** parameter browse to **Folders** > **solution-items** > **solutions** and select the folder for your solution. Click **OK** to add the folder.
+1. In the **Solution** parameter select the solution from the drop down. You can also begin typing to search for the solution.
 
 1. Optionally, specify the title of the solution item in the **Solution Item Title** parameter. If left blank the item will have the same name as the solution.
 
