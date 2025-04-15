@@ -9,50 +9,39 @@ Each of the green process steps corresponds to its own page in the wiki. This is
 To create a new solution that modifies existing items complete the following steps:
 
 1. [Update released templates](../wiki/Update-released-templates)
-   > You will use the Update Released Templates tool to create a new version of the item(s) you want to modify and reuse. This tool will also update the version number of the solution(s) that share this item.
+
+   You will use the Update Released Templates tool to create a new version of the item(s) you want to modify and reuse. This tool will also update the version number of the solution(s) that share this item.
 
 1. [Upload solution item](../wiki/Upload-solution-item)
-   > Upload the solution that was updated in the previous step. If multiple solutions were updated upload each. Enable the **Insert Original ID Tags** parameter when you run the tool.
+
+   Upload the solution that was updated in the previous step. If multiple solutions were updated upload each. Enable the **Insert Original ID Tags** parameter when you run the tool.
 
 1. [Deploy solution item](../wiki/Deploy-solution-item)
-   > Deploy the solution(s) you uploaded in the previous step. This will create all the items for the updates solution(s).
+
+   Deploy the solution(s) you uploaded in the previous step. This will create all the items for the updates solution(s).
 
 1. Author all of your items and groups for your new solution. Make the updates to the items you marked as being updated in step 1.
-   > For example let's use the example of making an update to a shared feature layer. At this point you can make the desired schema changes to the feature layer you deployed in the previous step. You can add or reference this layer in the new items you author for your new solution. You can also make any needed edits to the items in the other solutions that reference this feature layer.
+
+   For example let's use the example of making an update to a shared feature layer. At this point you can make the desired schema changes to the feature layer you deployed in the previous step. You can add or reference this layer in the new items you author for your new solution. You can also make any needed edits to the items in the other solutions that reference this feature layer.
 
 1. [Create solution item](../wiki/Create-solution-item)
-   > Create a solution item for you new solution.
+
+   Create a solution item for you new solution.
 
 1. [Recreate solution item](../wiki/Recreate-solution-item)
-   > Recreate solution item(s) from the deployed solution item(s) that was created in step 3.
+
+   Recreate solution item(s) from the deployed solution item(s) that was created in step 3.
 
 1. [Deploy solution item](../wiki/Deploy-solution-item)
-   > You will now want to deploy the new solution and the updated solutions and verify all items were created successfully and all the solutions are functioning properly. If you discover issues or changes that need to be made, make these changes on the original items. You will then go back to step 5 to create the new solution and/or recreate the updated solution item(s). You may iterate on this workflow multiple times until all issues are resolved.
-   >
-   > When you have resolved all the issues and are ready to add your new solution to the repo you can proceed to the next step.
+
+   You will now want to deploy the new solution and the updated solutions and verify all items were created successfully and all the solutions are functioning properly. If you discover issues or changes that need to be made, make these changes on the original items. You will then go back to step 5 to create the new solution and/or recreate the updated solution item(s). You may iterate on this workflow multiple times until all issues are resolved.
+
+   When you have resolved all the issues and are ready to add your new solution to the repo you can proceed to the next step.
 
 1. [Download solution item](../wiki/Download-solution-item)
-   > Download your new solution item and repeat for all the updated solution item(s) created in step 6.
 
-1. [Make local edits](../wiki/Make-local-edits)
+   Download your new solution item and repeat for all the updated solution item(s) created in step 6.
 
-1. [Upload solution item](../wiki/Upload-solution-item)
-   > Enable the **Insert Original ID Tags** parameter when you run the tool.
+1. [Edit, test, check-in and certify solutions](../wiki/Edit,-test,-check‐in,-and-certify-solutions)
 
-1. [Deploy solution item](../wiki/Deploy-solution-item)
-   > At this point new items have been deployed to your organization. You will again test your solution and verify all the new items were created successfully and the solution is functioning properly.
-   >
-   > If you discover issues or changes that need to be made, make these changes on the newly deployed items. These items represent the latest version of your solution. **Important:** Do not go back to the original items, as you may have made updates to your solution since they were packaged. Returning to the original items could result in the loss of those changes. At this stage, you can also add new items or remove items from the solution as needed.
-   >
-   > After completing all your changes follow the steps in the [Recreate solution item](../wiki/Recreate-solution-item) topic to package a new solution item from the deployed items. You will then repeat steps 3 - 6 to download the changes, upload, and deploy the solution to verify the changes and items behave as expected. You may iterate on this workflow multiple times until all issues are resolved.
-   >
-   > When you have resolved all the issues and are ready to add your solution to the build for certification you can proceed to the next step check your solution files into the repo.
-
-1. [Check-in solution files](../wiki/Check‐in-solution-files)
-
-1. [Certify solution item](../wiki/Certify-solution-item)
-   > You will again test your solution, but this time using the Certify Deployment app. If you discover issues or changes that need to be made at this point you will want to return to step 5 to upload and then deploy your solution item. Once you make the desired changes you can recreate the solution item and download the changes. 
-   >
-   > This is also where you would share your solution with team members for testing or as part of our holistic testing phase. Issues that are discovered through this testing can be resolved in the same way.
-   >
-   > When you have resolved all the issues found during and testing and verified your solution in the Certify Deployment app your solution is ready for release.
+   You will now move to the **Edit, test, check-in and certify solutions** workflow. This is a shared workflow that is common across all solution development and allows you to work with you solution item directly in the solution-items repo. At this point you should no longer return to the original items you authored for your solution. Once downloaded to the repo, you can make changes to your items locally and returning to the original items could result in the loss of these changes. This workflow describes how you can test and make edits to your solution after it has been downloaded and ultimately check-in into the repo to include for release.
