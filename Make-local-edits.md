@@ -9,7 +9,7 @@ Some local edits are required when authoring a new solution or a new version of 
 ## Create a local branch
 If you are making local edits to one or more solutions that has already been checked into the repo you will need to first create a local branch to edit against. You can skip these steps if you have already created a branch prior to [downloading a solution item](../wiki/Download-solution-item) or [updating the released templates](../wiki/Update-released-templates).
 
-1. Click **Fetch origin** to see if there are any changes if there are changes click **Pull origin** to pull the latest changes from the remote repository.
+1. Click **Fetch origin** to see if there are any changes. Click **Pull origin** to pull the latest changes from the remote repository.
 
 1. Click **Branch** > **New branch...** to create a new local branch.
 
@@ -20,23 +20,23 @@ If you are making local edits to one or more solutions that has already been che
 ## Edit local files
 
 ### JSON files
-1. Browse browse to the file under `C:\git\solution-items\` that you want to edit and open it in Notepad++.
+1. Browse to the file under `C:\git\solution-items\` that you want to edit and open it in Notepad++.
 
 1. Make the desired edits in the file.
 
 1. Click **Save**.
 
 ### ZIP or Image files
-1. Browse browse to the file under `C:\git\solution-items\` that you want to replace.
+1. Browse to the file under `C:\git\solution-items\` that you want to replace.
 
 1. Copy and paste the new file into the folder.
 
    * If it has the same name click **Replace the file in the destination** to overwrite the original file.
 
-   * If the file has a different name, copy the file name of the original file and delete the original file. Rename the new file to the same name as the original file
+   * If the file has a different name, copy the file name of the original file and delete the original file. Rename the new file to the same name as the original file.
 
 ## Edit the manifest
-The manifest file in the repository is used to define the solutions that should build for ArcGIS Online or ArcGIS Enterprise. If you are adding a new solution, removing a solution, or want to add an existing solution to the ArcGIS Online or ArcGIS Enterprise release you will need to edit the manifest.json file.
+The manifest file in the repository is used to define the solutions that should be built for ArcGIS Online or ArcGIS Enterprise. If you are adding a new solution, removing a solution, or want to add an existing solution to the ArcGIS Online or ArcGIS Enterprise release you will need to edit the manifest.json file.
 
 1. Open the manifest.json file in in the `C:\git\solution-items` folder in Notepad++.
 
@@ -154,7 +154,7 @@ You can use the Export Templates to Excel tool to export the tags, snippet, and 
 
 1. Open the XLSX file. Each row in the worksheet corresponds to an item or group included with the solution and you can identify each using the **Type** and **Title** columns. 
 
-1. Review and edit the **Tags**, **Snippet**, or **Descriptions** columns. Unique tags need to be seperated by commas.
+1. Review and edit the **Tags**, **Snippet**, or **Descriptions** columns. Unique tags need to be separated by commas.
 
 1. Optionally, change the **Thumbnail** from Keep Existing to Use Default. This will change the item template to use the default thumbnail for the item type.
 
@@ -167,9 +167,9 @@ You can use the Batch Update Templates From Excel tool to apply the item propert
 
 1. Expand the “src” folder.
 
-1. Expand the **SolutionItemTools** toolbox > **Dev** toolset and double-click the **Batch Update Templates From Excel.
+1. Expand the **SolutionItemTools** toolbox > **Dev** toolset and double-click the **Batch Update Templates From Excel**.
 
-1. In the **Solution** parameter select the solution that you want to export the item properties.
+1. In the Solution parameter select the solution that you want to apply the item properties.
 
 1. In the **Template Properties Excel Table** parameter browse to the .XLSX file containing the modified item properties.
 
