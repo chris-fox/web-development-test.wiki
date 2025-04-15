@@ -11,7 +11,6 @@
 * [Helpful tools](../wiki/Helpful-tools)
 
 # Workflows
-* [Which workflow should I use?](../wiki/Which-workflow-should-I-use%3F)
 
 ## Create a new solution
 * [With all new items](../wiki/Create-a-new-solution-with-all-new-items)
@@ -21,3 +20,5 @@
 ## Create a new version of a solution
 * [That does not modify shared items](../wiki/Create-a-new-version-of-a-solution-that-does-not-modify-shared-items)
 * [That modifies shared items](../wiki/Create-a-new-version-of-a-solution-that-modifies-shared-items)
+
+## Shared workflows
