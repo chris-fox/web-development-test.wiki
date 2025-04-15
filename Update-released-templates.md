@@ -20,10 +20,10 @@ To update the released templates for one or more solutions in the repository com
 
 1. In the **Solution** parameter select the solution that you want to update the released templates.
 
-1. Optionally, in the **Templates - Released"" parameter select the templates that you plan to update in the solution.
+1. Optionally, in the **Templates - Released** parameter select the templates that you plan to update in the solution.
    > These templates are not shared by any other solution and as a result will not impact any other solutions.
 
-1. Optionally, in the **Templates - Shared"" parameter select the templates that you plan to update in the solution.
+1. Optionally, in the **Templates - Shared** parameter select the templates that you plan to update in the solution.
    > These templates are shared by other solutions and will require an update to these other solutions.
 
 1. Click **Run**. When the tool successfully runs it will update the files in your local repository `C:\git\solution-items`. You can view the files changed using GitHub Desktop as discussed in the [Review and make local edits](../wiki/Make-local-edits) topic.
