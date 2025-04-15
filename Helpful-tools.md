@@ -99,7 +99,7 @@ In ArcGIS Pro there are tools that allow you to generate schema reports from fea
 
 1. Review the field descriptions in the Details column and make changes to the descriptions as needed.
 
-1. Save the XSLX.
+1. Save the XLSX.
 
 ### Apply schema report to feature service
 You can use the Apply Schema Report Details To Feature Service tool to apply the field descriptions defined in a schema report to a feature service in ArcGIS Online/Enterprise or to a feature service in the solution-items repo.
@@ -121,7 +121,7 @@ You can use the Apply Schema Report Details To Feature Service tool to apply the
 1. Click **Run**.
 
 ## Clean unused folders
-Sometimes through the process of downloading solution items and discarding changes there may be left over empty folders in your local repository. These folders don't impact the repo as empty folders are not included in commits and are not pushed to the remote repository. However, the empty folders can sometimes make it difficult to navigate the repo on disk and find the specific template folder you are looking for. A tools is provided to clean out these empty folders.
+Sometimes through the process of downloading solution items and discarding changes there may be left over empty folders in your local repository. These folders don't impact the repo as empty folders are not included in commits and are not pushed to the remote repository. However, the empty folders can sometimes make it difficult to navigate the repo on disk and find the specific template folder you are looking for. A tool is provided to clean out these empty folders.
 
 1. Open ArcGIS Pro and in a project connect to the `C:\git\solution-items` folder.
 
