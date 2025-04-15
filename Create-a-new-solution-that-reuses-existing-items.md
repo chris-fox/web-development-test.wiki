@@ -16,7 +16,7 @@ To create a new solution that reuses items complete the following steps:
 
 1. Author the items and groups for your solution.
 
-   In addition to creating the new items and groups for your solution you can now reuse the items from the solution(s) you deployed in the previous step. **Important**: Do not edit the reuse items. If you need to modify these items follow the steps in the [Create a new solution that modifies items](../wiki/Create-a-new-solution-that-modifies-items) workflow instead.
+   In addition to creating the new items and groups for your solution, you can now reuse the items from the solution(s) you deployed in the previous step. **Important**: Do not edit the reuse items. If you need to modify these items follow the steps in the [Create a new solution that modifies items](../wiki/Create-a-new-solution-that-modifies-items) workflow instead.
 
 1. [Create solution item](../wiki/Create-solution-item)
 
