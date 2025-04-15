@@ -1,11 +1,11 @@
-After your solution file changes have been merged into the repo and the build is run you can certify your solution is ready for release by following the steps below for the different environments described below. Depending on where we are in the release cycle the build may come from the master branch or a specific release branch. Most of the time we build from the master branch and we typically only switch to a release branch as we get closer to the release. We will post any changes to the release build branch to Teams when they are made. 
+After your solution file changes have been merged into the repository and the build is run you can certify your solution is ready for release by following the steps below for the different environments described below. Depending on where we are in the release cycle the build may come from the master branch or a specific release branch. Most of the time we build from the master branch and we typically only switch to a release branch as we get closer to the release. We will post any changes to the release build branch to Teams when they are made. 
 
-Solutions are are built for our certification environments in two ways:
+Solutions are built for our certification environments in two ways:
 
 ### Automatically
 When files associated with a solution are modified and merged into the next release branch via a PR the solution item is automatically built to the certification environment. We are using github actions to automate this build and it typically finishes within a few minutes of the PR being merged. 
 
-You can see the status of this automatic build in repo via the [Build To Online Certify and Enterprise](https://devtopia.esri.com/WebGIS/solution-items/actions/workflows/build_solution_changes.yml) workflow under the Actions tab. In the list find your PR and when a green check mark is displayed next to your PR the solution item has been successfully built and is ready to certify.
+You can see the status of this automatic build in repository via the [Build To Online Certify and Enterprise](https://devtopia.esri.com/WebGIS/solution-items/actions/workflows/build_solution_changes.yml) workflow under the Actions tab. In the list find your PR and when a green check mark is displayed next to your PR the solution item has been successfully built and is ready to certify.
 
 ### Scheduled
 There are some changes that will not trigger an automatic build, such as adding a new solution to the manifest. These changes will be included when the next scheduled build runs which are scheduled daily at the following times:
@@ -43,9 +43,9 @@ To certify your solutions for the next version of ArcGIS Enterprise complete the
 
 1. Go to one of the Portals by clicking the link in the Portal column.
    
-   > Depending on the type of Authentication for the Portal, on the Portal home page it may have a link like "Click Here for a list of available pre made users". This can be used to find all the pre-configured usernames and passwords for the Portal.
+   > Depending on the type of Authentication for the Portal, on the Portal home page it may have a link like "Click Here for a list of available pre-made users". This can be used to find all the pre-configured usernames and passwords for the Portal.
 
-1. Login into the Portal
+1. Log into the Portal
 
 1. Click the app launcher next to sign-in in the upper-right corner of the page and click Solutions to open the ArcGIS Solutions app.
 
