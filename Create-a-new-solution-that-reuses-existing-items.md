@@ -2,7 +2,7 @@ This workflow is designed when you are creating a **new solution (version 1.0)**
 
 Each of the green process steps corresponds to its own page in the wiki. This is an iterative process as you will likely need to make changes to the items included in the solution as you discover issues in testing along the way.
 
-![Create a new solution that reuses items](https://github.com/user-attachments/assets/aeb34c96-cdff-4cd4-aa09-9136082e59fd)
+![Create a new solution that reuses items](https://github.com/user-attachments/assets/df7c5f70-29c9-441e-b95e-5810cd1a5b48)
 
 To create a new solution that reuses items complete the following steps:
 
