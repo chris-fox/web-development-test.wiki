@@ -22,3 +22,4 @@
 * [That modifies shared items](../wiki/Create-a-new-version-of-a-solution-that-modifies-shared-items)
 
 ## Shared workflows
+* [Edit, test, check‐in, and certify solutions](../wiki/Edit,-test,-check‐in,-and-certify-solutions)
