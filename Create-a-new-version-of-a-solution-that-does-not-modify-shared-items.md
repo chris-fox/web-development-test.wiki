@@ -4,9 +4,9 @@ In this scenario, you will first need to understand which items from your previo
 
 Each of the green process steps corresponds to its own page in the wiki. This is an iterative process as you will likely need to make changes to the items included in the solution as you discover issues in testing along the way.
 
-![Create a new solution that modifies items](https://github.com/user-attachments/assets/30089358-a470-4f44-bf67-230bbd8a093f)
+![Create a new version of a solution that does not modify shared items](https://github.com/user-attachments/assets/813f36a0-ffc5-486a-8ef3-f649db8bc863)
 
-To create a new solution that modifies existing items complete the following steps:
+To create a new version of a solution that does not modify shared items complete the following steps:
 
 1. [Update released templates](../wiki/Update-released-templates)
 
