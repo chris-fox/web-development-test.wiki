@@ -17,6 +17,20 @@ If you are making local edits to one or more solutions that has already been che
 
 1. Click **Create branch**. You will now make changes against this branch in your local repository.
 
+## Review local changes
+You can use GitHub Desktop to review changes to local files and compare the changes that were made. This is helpful to understand specifically what changes were made and if the correct changes were made. You also have the ability to discard changes that were not intended to be made. To review local changes complete the following steps:
+
+1. Open GitHub Desktop and from the **Current Branch** dropdown ensure your local branch your created previously is selected.
+
+1. From the **Changes** tab you can see the new, deleted and modified files.
+   > New files show with a green square with plus, modified files show with a yellow square with a dot, and deleted files show with a red square with a dash.
+
+1. Select a modified file to preview the changes. In the preview red lines show lines that were removed and green lines show lines that were added.
+
+1. To discard the changes to one or more files use ctrl+click or shift+click to select the files and then right-click and select **Discard changes** or **Discard X selected changes**.
+
+1. To discard specific edits within a file, select the file to preview the changes. Hover over the left-most column for the highlighted changes, right-click and select **Discard modified lines**.
+
 ## Edit local files
 
 ### JSON files
@@ -174,17 +188,3 @@ You can use the Batch Update Templates From Excel tool to apply the item propert
 1. In the **Template Properties Excel Table** parameter browse to the .XLSX file containing the modified item properties.
 
 1. Click **Run**.
-
-## Review local changes
-You can use GitHub Desktop to review changes to local files and compare the changes that were made. This is helpful to understand specifically what changes were made and if the correct changes were made. You also have the ability to discard changes that were not intended to be made. To review local changes complete the following steps:
-
-1. Open GitHub Desktop and from the **Current Branch** dropdown ensure your local branch your created previously is selected.
-
-1. From the **Changes** tab you can see the new, deleted and modified files.
-   > New files show with a green square with plus, modified files show with a yellow square with a dot, and deleted files show with a red square with a dash.
-
-1. Select a modified file to preview the changes. In the preview red lines show lines that were removed and green lines show lines that were added.
-
-1. To discard the changes to one or more files use ctrl+click or shift+click to select the files and then right-click and select **Discard changes** or **Discard X selected changes**.
-
-1. To discard specific edits within a file, select the file to preview the changes. Hover over the left-most column for the highlighted changes, right-click and select **Discard modified lines**.
