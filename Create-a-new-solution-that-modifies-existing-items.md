@@ -10,15 +10,15 @@ To create a new solution that modifies existing items complete the following ste
 
 1. [Update released templates](../wiki/Update-released-templates)
 
-   You will use the Update Released Templates tool to create a new version of the item(s) you want to modify and reuse. This tool will also update the version number of the solution(s) that share this item.
+   You will use the Update Released Templates tool to create a new version of the item(s) you want to modify. This tool will also update the version number of the solution(s) that share this item.
 
-1. [Upload solution item](../wiki/Upload-solution-item)
+1. [Upload solution items](../wiki/Upload-solution-item)
 
    Upload the solution that was updated in the previous step. If multiple solutions were updated upload each. Enable the **Insert Original ID Tags** parameter when you run the tool.
 
-1. [Deploy solution item](../wiki/Deploy-solution-item)
+1. [Deploy solution items](../wiki/Deploy-solution-item)
 
-   Deploy the solution(s) you uploaded in the previous step. This will create all the items for the updates solution(s).
+   Deploy the solution(s) you uploaded in the previous step. This will create all the items that you can modify for your new solution and the updated solutions.
 
 1. Author all of your items and groups for your new solution. Make the updates to the items you marked as being updated in step 1.
 
@@ -26,21 +26,21 @@ To create a new solution that modifies existing items complete the following ste
 
 1. [Create solution item](../wiki/Create-solution-item)
 
-   Create a solution item for you new solution.
+   Create a new solution item from the items and groups you authored in the previous step.
 
-1. [Recreate solution item](../wiki/Recreate-solution-item)
+1. [Recreate solution item(s)](../wiki/Recreate-solution-item)
 
-   Recreate solution item(s) from the deployed solution item(s) that was created in step 3.
+   Recreate solution item(s) from the deployed solution item(s) that you deployed in step 3. This will pickup all the edits you made to the deployed items and groups as well as any items or groups you added or removed.
 
-1. [Deploy solution item](../wiki/Deploy-solution-item)
+1. [Deploy solution items](../wiki/Deploy-solution-item)
 
-   You will now want to deploy the new solution and the updated solutions and verify all items were created successfully and all the solutions are functioning properly. If you discover issues or changes that need to be made, make these changes on the original items. You will then go back to step 5 to create the new solution and/or recreate the updated solution item(s). You may iterate on this workflow multiple times until all issues are resolved.
+   Deploy the all the solutions you created in the previous two steps to your organization to test and verify the items are created and behave as expected. If you discover issues or changes that need to be made, go back to step 4 and make the changes to the items. You will then create, deploy, and test the solutions again. You may iterate on this workflow multiple times until all issues are resolved.
 
-   When you have resolved all the issues and are ready to add your new solution to the repo you can proceed to the next step.
+   When you have resolved all the issues you can proceed to the next step where you will download the solution items to your local repository for further review and testing.
 
-1. [Download solution item](../wiki/Download-solution-item)
+1. [Download solution items](../wiki/Download-solution-item)
 
-   Download your new solution item and repeat for all the updated solution item(s) created in step 6.
+   Download your new solution item and repeat for all the updated solution items you tested and verified in the previous step.
 
 1. [Edit, test, check-in and certify solutions](../wiki/Edit,-test,-check‐in,-and-certify-solutions)
 
