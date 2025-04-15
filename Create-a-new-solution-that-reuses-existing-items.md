@@ -7,42 +7,31 @@ Each of the green process steps corresponds to its own page in the wiki. This is
 To create a new solution that reuses items complete the following steps:
 
 1. [Upload solution item](../wiki/Upload-solution-item)
-   > Upload the existing solution that has the item(s) you want to reuse. If there are multiple items across different solutions upload each. Enable the **Insert Original ID Tags** parameter when you run the tool.
+
+   Upload the existing solution that has the item(s) you want to reuse. If there are multiple items across different solutions upload each. Enable the **Insert Original ID Tags** parameter when you run the tool.
 
 1. [Deploy solution item](../wiki/Deploy-solution-item)
-   > Deploy the solution(s) you uploaded in the previous step. This will create the item(s) that you can reuse in your new solution.
 
-1. Author all of your items and groups for your solution in your organization.
-   > You can add or reference the items deployed above in your solution. Do not edit these items. If you need to modify these items follow the steps in the [Create a new solution that modifies items](../wiki/Create-a-new-solution-that-modifies-items) workflow instead.
+   Deploy the solution(s) you uploaded in the previous step. This will create the item(s) that you can reuse in your new solution.
+
+1. Author the items and groups for your solution.
+
+   In addition to creating the new items and groups for your solution you can also add or reference the items that you want to reuse from the solution(s) you deployed in the previous step. Do not edit the items you want to reuse. If you need to modify these items follow the steps in the [Create a new solution that modifies items](../wiki/Create-a-new-solution-that-modifies-items) workflow instead.
 
 1. [Create solution item](../wiki/Create-solution-item)
 
+   Create a new solution item from the items and groups you authored in the previous step.
+
 1. [Deploy solution item](../wiki/Deploy-solution-item)
-   > At this point you will test your solution and verify all items were created successfully and the solution is functioning properly. If you discover issues or changes that need to be made, go back to step 3 and make the changes to the items. You will then create, deploy, and test the solution again. You may iterate on this workflow multiple times until all issues are resolved.
-   >
-   > When you have resolved all the issues and are ready to add your solution to the repo you can proceed to the next step where you will download the solution item to your local repository for further review and testing.
+   
+    Deploy the solution you uploaded in the previous step to your organization to test and verify the items are created and behave as expected. If you discover issues or changes that need to be made, go back to step 3 and make the changes to the items. You will then create, deploy, and test the solution again. You may iterate on this workflow multiple times until all issues are resolved.
+
+   When you have resolved all the issues you can proceed to the next step where you will download the solution item to your local repository for further review and testing.
 
 1. [Download solution item](../wiki/Download-solution-item)
 
-1. [Make local edits](../wiki/Make-local-edits)
+   Download the latest solution item you tested and verified in the previous step.
 
-1. [Upload solution item](../wiki/Upload-solution-item)
-   > Enable the **Insert Original ID Tags** parameter when you run the tool.
+1. [Edit, test, check-in and certify solutions](../wiki/Edit,-test,-check‐in,-and-certify-solutions)
 
-1. [Deploy solution item](../wiki/Deploy-solution-item)
-   > At this point new items have been deployed to your organization. You will again test your solution and verify all the new items were created successfully and the solution is functioning properly.
-   >
-   > If you discover issues or changes that need to be made, make these changes on the newly deployed items. These items represent the latest version of your solution. **Important:** Do not go back to the original items, as you may have made updates to your solution since they were packaged. Returning to the original items could result in the loss of those changes. At this stage, you can also add new items or remove items from the solution as needed.
-   >
-   > After completing all your changes follow the steps in the [Recreate solution item](../wiki/Recreate-solution-item) topic to package a new solution item from the deployed items. You will then repeat steps 3 - 6 to download the changes, upload, and deploy the solution to verify the changes and items behave as expected. You may iterate on this workflow multiple times until all issues are resolved.
-   >
-   > When you have resolved all the issues and are ready to add your solution to the build for certification you can proceed to the next step check your solution files into the repo.
-
-1. [Check-in solution files](../wiki/Check‐in-solution-files)
-
-1. [Certify solution item](../wiki/Certify-solution-item)
-   > You will again test your solution, but this time using the Certify Deployment app. If you discover issues or changes that need to be made at this point you will want to return to step 5 to upload and then deploy your solution item. Once you make the desired changes you can recreate the solution item and download the changes. 
-   >
-   > This is also where you would share your solution with team members for testing or as part of our holistic testing phase. Issues that are discovered through this testing can be resolved in the same way.
-   >
-   > When you have resolved all the issues found during and testing and verified your solution in the Certify Deployment app your solution is ready for release.
+   You will now move to the **Edit, test, check-in and certify solutions** workflow. This is a shared workflow that is common across all solution development and allows you to work with you solution item directly in the solution-items repo. At this point you should no longer return to the original items you authored for your solution. Once downloaded to the repo, you can make changes to your items locally and returning to the original items could result in the loss of these changes. This workflow describes how you can test and make edits to your solution after it has been downloaded and ultimately check-in into the repo to include for release.
