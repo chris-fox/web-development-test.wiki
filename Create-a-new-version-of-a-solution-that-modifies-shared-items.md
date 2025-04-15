@@ -8,37 +8,37 @@ Each of the green process steps corresponds to its own page in the wiki. This is
 
 ![Create a new version of a solution that modifies shared items](https://github.com/user-attachments/assets/62d37962-35a4-40f3-8fd9-ca63880922f1)
 
-To create a new version of a solution that does not modify shared items complete the following steps:
+To create a new version of a solution that modifies shared items complete the following steps:
 
 1. [Update released templates](../wiki/Update-released-templates)
 
-   You will use the Update Released Templates tool to create a new version of the items you want to modify for the new version of your solution. This tool will also update the version number of the solution. **Important**: If any of the items or groups you want to modify appear under the **Templates - Shared** parameter you will need to follow the steps in the [Create a new version of a solution that modify shared items](../wiki/Create-a-new-version-of-a-solution-that-modify-shared-items) workflow.
+   You will use the Update Released Templates tool to create a new version of the items you want to modify for the new version of your solution. This tool will also update the version number of any solutions that share the item. **Important**: If you don't need to modify any of the items or groups that appear under the **Templates - Shared** parameter you will want to follow the steps in the [Create a new version of a solution that does not modify shared items](../wiki/Create-a-new-version-of-a-solution-that-does-not-modify-shared-items) workflow.
 
 1. [Upload solution items](../wiki/Upload-solution-item)
 
-   Upload your modified solution. Enable the **Insert Original ID Tags** parameter when you run the tool.
+   Upload all the solutions that were modified in the previous step. Enable the **Insert Original ID Tags** parameter when you run the tool.
 
 1. [Deploy solution items](../wiki/Deploy-solution-item)
 
-   Deploy the solution you uploaded in the previous step. This will create all the items that you can modify for your updated solution.
+   Deploy all the solutions you uploaded in the previous step. This will create all the items that you can modify for your updated solutions.
 
-1. Make the edits to the items you marked as being updated. Author new items or remove items from the solution.
+1. Make the edits to the items you marked as being updated. Author new items or remove items from the solutions.
 
    At this point you can make any edits to the updated items that were deployed in the previous step. You can also add new items or remove existing items. If you find that you need to edit items that you didn't create new templates for in step 1, you will need to return to step 1 and rerun the tool for these items.
 
-1. [Recreate solution item(s)](../wiki/Recreate-solution-item)
+1. [Recreate solution items](../wiki/Recreate-solution-item)
 
-   Recreate a solution item from the deployed solution item that you deployed in step 3. This will pickup all the edits you made to the deployed items and groups as well as any items or groups you added or removed.
+   Recreate a solution item for each of the deployed solution items that you deployed in step 3. This will pickup all the edits you made to the deployed items and groups as well as any items or groups you added or removed.
 
 1. [Deploy solution items](../wiki/Deploy-solution-item)
 
-   Deploy the solution you created in the previous step to your organization to test and verify the items are created and behave as expected. If you discover issues or changes that need to be made, go back to step 4 and make the changes to the items. You will then recreate, deploy, and test the solution again. You may iterate on this workflow multiple times until all issues are resolved.
+   Deploy the solutions you created in the previous step to your organization to test and verify the items are created and behave as expected. If you discover issues or changes that need to be made, go back to step 4 and make the changes to the items. You will then recreate, deploy, and test the solutions again. You may iterate on this workflow multiple times until all issues are resolved.
 
-   When you have resolved all the issues you can proceed to the next step where you will download the solution item to your local repository for further review and testing.
+   When you have resolved all the issues you can proceed to the next step where you will download the solution items to your local repository for further review and testing.
 
-1. [Download solution item](../wiki/Download-solution-item)
+1. [Download solution items](../wiki/Download-solution-item)
 
-   Download the latest solution item you tested and verified in the previous step.
+   Download the latest solution items you tested and verified in the previous step.
 
 1. [Edit, test, check-in and certify solutions](../wiki/Edit,-test,-check‐in,-and-certify-solutions)
 
