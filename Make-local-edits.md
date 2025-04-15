@@ -140,6 +140,7 @@ To define the related solutions for your solution complete the following steps:
                 "alt": "3D Buildings"
             }
         ]
+    }
    ```
 
 1. Click **Save**.
