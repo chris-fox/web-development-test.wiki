@@ -29,6 +29,7 @@ Each of the green process steps corresponds to its own page in the wiki. This is
    You may iterate on this workflow multiple times until all issues are resolved. When you have resolved all the issues and are ready to add your solution to the build for certification you can proceed to the next step check your solution files into the repo.
 
 1. [Check-in solution files](../wiki/Check‐in-solution-files)
+
    Create commits on your local branch to save your changes, push your branch to the remote repository, and submit a pull request to merge your changes into master or a release branch. 
 
 1. [Certify solution item](../wiki/Certify-solution-item)
