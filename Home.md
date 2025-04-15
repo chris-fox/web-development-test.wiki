@@ -3,3 +3,5 @@ Welcome to the Solution Items repo. This repository is used to store solution it
 This wiki provides helpful information on how to get started with the repo, how you can create your own solution item and check it into the repo. 
 
 Use the side bar to navigate the topics and workflows.
+
+If you find an error in the documentation or would like to request additional information or a new topic please [submit an issue](../issues/new/choose)
