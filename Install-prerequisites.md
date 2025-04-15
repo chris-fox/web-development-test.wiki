@@ -6,8 +6,7 @@ To do this you first need to install GitHub Desktop and the Git Large File Stora
 > Other git clients can be used to clone the repository locally but all the documentation in this wiki will assume you are using Github Desktop. Only use another client if you are already comfortable with this application and git workflows.
 
 1. Install [GitHub Desktop](https://github.com/apps/desktop).
-
-1. Install [Git Large File Storage](https://git-lfs.com/) extension.
+   > Github Desktop will automatically install Git and Git Large File Storage (Git LFS)
 
 1. Open GitHub Desktop and navigate to **File** > **Options**.
 
