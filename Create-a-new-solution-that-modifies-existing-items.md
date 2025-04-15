@@ -4,7 +4,7 @@ In this scenario, you will also need to modify and create a new version of any s
 
 Each of the green process steps corresponds to its own page in the wiki. This is an iterative process as you will likely need to make changes to the items included in the solution as you discover issues in testing along the way.
 
-![Create a new solution that modifies items](https://github.com/user-attachments/assets/30089358-a470-4f44-bf67-230bbd8a093f)
+![Create a new solution that modifies items](https://github.com/user-attachments/assets/dae63b2d-239f-4588-9337-addfe7a3ef64)
 
 To create a new solution that modifies existing items complete the following steps:
 
