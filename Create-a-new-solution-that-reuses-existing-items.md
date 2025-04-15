@@ -1,4 +1,4 @@
-This workflow is designed when you are creating a **new solution (version 1.0)** and **don't need to modify existing items** but want to **reuse existing items** from the solution-items repo as part of your solution. Reuse existing items means that you want to use items or groups already checked into the repo in your solution, but don't need to modify these items. For example, reuse a feature layer from another solution.
+This workflow is designed for when you are creating a **new solution (version 1.0)** and **don't need to modify existing items** but want to **reuse existing items** from the solution-items repo as part of your solution. Reuse existing items means that you want to use items or groups already checked into the repo in your solution, but don't need to modify these items. For example, reuse a feature layer from another solution.
 
 Each of the green process steps corresponds to its own page in the wiki. This is an iterative process as you will likely need to make changes to the items included in the solution as you discover issues in testing along the way.
 
