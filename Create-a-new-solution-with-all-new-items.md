@@ -6,7 +6,7 @@ Each of the green process steps corresponds to its own page in the wiki. This is
 
 To create a new solution with all new items complete the following steps:
 
-1. Author the items and groups for your solution.
+1. Author the items and groups for your solution
 
 1. [Create solution item](../wiki/Create-solution-item)
    
