@@ -11,7 +11,7 @@ Once you have created your solution item either by using the [Create Solution](h
 
    1. Click **Join this group**.
 
-1. Login into the organization that owns your solution item and browse to its item details page.
+1. Log into the organization that owns your solution item and browse to its item details page.
 
 1. Click **Share** and select **Everyone (public)**.
 
@@ -21,18 +21,18 @@ Once you have created your solution item either by using the [Create Solution](h
  
 1. Open the [Test Deployment](https://solutionstest.geocloud.com/online-test/index.html) app and sign into the organization you want to deploy the solution to.
 
-1. Search for your solution in the gallery and click it to open it.
+1. Search for your solution in the gallery and click it to open.
 
 1. Click **Deploy now**.
 
-   > This will open the My Solutions page and a progressor will display on the card as the solution item is being deployed. When it finishes you should receive a message that the solution was successfully deployed. If it fails, try it again as sometimes instability in ArcGIS Online or the network can result in failures. If it is still failing log a new [Troubleshooting Assistance](https://devtopia.esri.com/WebGIS/solutions-development-support/issues/new/choose) issue in the solutions-development-support repo.
+   > This will open the My Solutions page and a progressor will display on the card as the solution item is being deployed. When it finishes you should receive a message that the solution was successfully deployed. If it fails, try it again as sometimes instabilities in ArcGIS Online or the network can result in failures. If it is still failing log a new [Troubleshooting Assistance](https://devtopia.esri.com/WebGIS/solutions-development-support/issues/new/choose) issue in the solutions-development-support repo.
 
 1. Click the solution card to open the deployed Solution item details page in your org.
 
-1. Verify all items were created properly and the solution is functioning properly.
+1. Verify all items were created properly and the solution is functioning as expected.
 
 ## Deploy a solution item in ArcGIS Enterprise
-Solutions authored in ArcGIS Online can have feature services with mixed case fields and different editor tracking and shape length and area fields. These service will fail when deployed to Enterprise. To handle this we have logic in our Download Solution tool to find these field references and swap them out with a variable that we can replace when creating a new solution item using the Upload Solution tool. This allows you to create an Enterprise compatible version of your solution. 
+Solutions authored in ArcGIS Online can have feature services with mixed case fields and different editor tracking and shape length and area fields. These services will fail when deployed to Enterprise. To handle this we have logic in our Download Solution tool to find these field references and swap them out with a variable. We will then replace these variables when creating a new solution item using the Upload Solution tool. This allows you to create an Enterprise compatible version of your solution. 
 
 You can create an Enterprise compatible version of the solution by following the [Upload a Solution Item](https://devtopia.esri.com/WebGIS/solution-items/wiki/Upload-a-Solution-Item) workflow and enabling the **Format Solution for Enterprise** parameter.
 
@@ -44,13 +44,13 @@ You can create an Enterprise compatible version of the solution by following the
 
 1. The page displays a table listing all the portals available for Windows and Linux.
 
-   > The Last Updated column displays the date the machine was updated, the Build column displays the build of Enterprise, and the Authentication column displays the type of Authentication supported. To deploy a solution to Enterprise using the the [Deploy a Solution](https://solutionstest.geocloud.com/solution.js/demos/deploySolution/dist/) demo app the portal will need to support Built-In authentication. Select an environment with Built-In authentication.
+   > The Last Updated column displays the date the machine was updated, the Build column displays the build of Enterprise, and the Authentication column displays the type of authentication supported. To deploy a solution to Enterprise using the the [Deploy a Solution](https://solutionstest.geocloud.com/solution.js/demos/deploySolution/dist/) demo app the portal will need to support Built-In authentication. Select an environment with Built-In authentication.
 
 1. Go to one of the Portals by clicking the link in the Portal column.
    
-   > Depending on the type of Authentication for the Portal, on the Portal home page it may have a link like "Click Here for a list of available pre made users". This can be used to find all the pre-configured usernames and passwords for the Portal.
+   > Depending on the type of authentication for the Portal, on the Portal home page it may have a link like "Click Here for a list of available pre-made users". This can be used to find all the pre-configured usernames and passwords for the Portal.
 
-1. Login into the Portal
+1. Log into the Portal
 
 ### Deploy a solution item
 
