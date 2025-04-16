@@ -6,7 +6,7 @@ Each of the green process steps corresponds to its own page in the wiki. This is
 
 1. [Make local edits](../wiki/Make-local-edits)
 
-   Some local edits are required when authoring a new solution or a new version of an existing solution; follow the steps in the topic to make these changes. In addition, it is possible to make simple changes to the definition of individual items within a solution item by editing the corresponding file in the solution-items repo. For all other edits to the solution, you will make these changes directly to new items you deploy in your organization, recreate a solution item and download the changes by following the next steps.
+   Some local edits are required when authoring a new solution or a new version of an existing solution; follow the steps in the topic to make these changes. In addition, it is possible to make simple changes to the definition of individual items within a solution item by editing the corresponding file in the solution-items repo. For all other edits to the solution, you will make these changes directly to new items you deploy in your organization, recreate a solution item, and download the changes by following the next steps.
 
 1. [Upload solution item](../wiki/Upload-solution-item)
 
