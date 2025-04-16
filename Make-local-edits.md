@@ -35,6 +35,26 @@ If you are making local edits to one or more solutions that has already been che
 
    * If the file has a different name, copy the file name of the original file and delete the original file. Rename the new file to the same name as the original file.
 
+## Edit solution item details
+The solution item.json has some key properties that are used by the Solutions app and must be included with each solution item, such as the description, tags, categories, help URL or version. In some cases, it may be easier to edit these properties directly in the item.json file of a solution. Refer to the [Solution (Template) item JSON](../wiki/Solution-item-definition#solution-template-item-json) topic to view an example JSON file and the definitions of the key properties.
+
+1. Browse to the `C:\git\solution-items\solutions` folder and open the folder corresponding to your solution.
+
+1. Open the item.json file in Notepad++.
+
+1. Make the desired edits in the file.
+
+1. Click **Save**.
+
+### ZIP or Image files
+1. Browse to the file under `C:\git\solution-items\` that you want to replace.
+
+1. Copy and paste the new file into the folder.
+
+   * If it has the same name click **Replace the file in the destination** to overwrite the original file.
+
+   * If the file has a different name, copy the file name of the original file and delete the original file. Rename the new file to the same name as the original file.
+
 ## Edit the manifest
 The manifest file in the repository is used to define the solutions that should be built for ArcGIS Online or ArcGIS Enterprise. If you are adding a new solution, removing a solution, or want to add an existing solution to the ArcGIS Online or ArcGIS Enterprise release you will need to edit the manifest.json file.
 
