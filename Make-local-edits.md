@@ -14,7 +14,7 @@ Jump to topics on this page
 * [Edit related solutions](#Edit-related-solutions)
 * [Edit gallery images](#Edit-gallery-images)
 * [Batch update templates properties](#Batch-update-templates-properties)
-* [Require Hub Premium](#Require-hub-premium)
+* [Require Hub Premium](#Require-Hub-Premium)
 * [Review local changes](#Review-local-changes)
 
 ## Create a local branch
@@ -197,6 +197,28 @@ You can use the Batch Update Templates From Excel tool to apply the item propert
 1. In the **Template Properties Excel Table** parameter browse to the .XLSX file containing the modified item properties.
 
 1. Click **Run**.
+
+## Require Hub Premium
+Some solutions require ArcGIS Hub Premium be enabled and licensed in the user's organization for the solution to function properly. It is possible to define this in the solution so that users without Hub Premium enabled can not deploy the solution and receive a message that they need Hub Premium before they can deploy the solution. This is set via a typeKeyword in the solution item.json.
+
+1. Browse to the `C:\git\solution-items\solutions` folder and open the folder corresponding to your solution.
+
+1. Open the item.json file in Notepad++.
+
+1. In the typeKeywords property add the keyword `HubPremium`. For example:
+
+   ```json
+    "typeKeywords": [
+        "ArcGIS Solution",
+        "Solution",
+        "solutionid-9r9knqiakxrvw9qc7jzkju4b088byhgj",
+        "solutionversion-4.0",
+        "Template",
+        "HubPremium"
+    ]
+   ```
+
+1. Click **Save**.
 
 ## Review local changes
 You can use GitHub Desktop to review changes to local files and compare the changes that were made. This is helpful to understand specifically what changes were made and if the correct changes were made. You also have the ability to discard changes that were not intended to be made. To review local changes complete the following steps:
