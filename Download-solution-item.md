@@ -28,7 +28,7 @@ To download a solution item to your local repository complete the following step
 
    > The tool will display two read-only parameters listing all the templates included in the solution by their release status. Released templates are versions of an item or group that have gone out to users in a release of a solution and it means they may have already been deployed to a user. Not Released templates are versions of an item or group that has not gone out in a release of a solution. 
    >
-   > This is important because if you make a silent update (modify a released template), users with the same version of the solution may have different functionality or capabilities between their versions. Silent updates should only be reserved for functionality that does not significantly impact the capabilities of the solution and is not important to note in a release note for users and technical support.
+   > This is important because if you make a silent update (modify a released template), users with the same version of the solution may have different functionality or capabilities between their versions depending on when they deployed your solution. Silent updates should only be reserved for functionality that does not significantly impact the capabilities of the solution and is not important to note in a release note for users and technical support.
 
 1. Click **Run**.
 
