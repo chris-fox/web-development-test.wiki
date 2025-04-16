@@ -199,7 +199,7 @@ You can use the Batch Update Templates From Excel tool to apply the item propert
 1. Click **Run**.
 
 ## Require Hub Premium
-Some solutions require ArcGIS Hub Premium be enabled and licensed in the user's organization for the solution to function properly. It is possible to define this in the solution so that users without Hub Premium enabled can not deploy the solution and receive a message that they need Hub Premium before they can deploy the solution. This is set via a typeKeyword in the solution item.json.
+Some solutions require ArcGIS Hub Premium be enabled and licensed in the user's organization for the solution to function properly. It is possible to define this in the solution so that users without Hub Premium enabled can not deploy the solution without ArcGIS Hub Premium activated in their organization. To require ArcGIS Hub Premium you need to add a typeKeyword in the solution item.json file.
 
 1. Browse to the `C:\git\solution-items\solutions` folder and open the folder corresponding to your solution.
 
