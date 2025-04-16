@@ -1,1 +1,1 @@
-Hello
+A silent update means you would like to make a change to a released solution, but are not creating any new templates for released items and are not updating the version of the solution. 
