@@ -34,7 +34,7 @@ Once you have created your solution item either by using the [Create Solution](h
 ## Deploy a solution item in ArcGIS Enterprise
 Solutions authored in ArcGIS Online can have feature services with mixed case fields and different editor tracking and shape length and area fields. These services will fail when deployed to Enterprise. To handle this we have logic in our Download Solution tool to find these field references and swap them out with a variable. We will then replace these variables when creating a new solution item using the Upload Solution tool. This allows you to create an Enterprise compatible version of your solution. 
 
-You can create an Enterprise compatible version of the solution by following the [Upload a Solution Item](https://devtopia.esri.com/WebGIS/solution-items/wiki/Upload-a-Solution-Item) workflow and enabling the **Format Solution for Enterprise** parameter.
+You can create an Enterprise compatible version of the solution by following the [Upload a Solution Item](..\wiki\Upload-a-Solution-Item) workflow and enabling the **Format Solution for Enterprise** parameter.
 
 ### Find an Enterprise environment for testing
 
