@@ -8,6 +8,7 @@
 * [Solution item definition](../wiki/Solution-item-definition)
 * [Understanding this repository](../wiki/Understanding-this-repository)
 * [Solution item versioning](../wiki/Solution-item-versioning)
+* [Release schedule and branch information](../wiki/Release-schedule-and-branch-information)
 * [Helpful tools](../wiki/Helpful-tools)
 
 # Workflows
