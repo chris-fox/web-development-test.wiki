@@ -7,7 +7,7 @@ To assist with your active development work and planning when you need to make c
 ### May 7th (Enterprise 11.5 Cert/Dev Complete)
 The master branch will be used for changes that are going into May Enterprise 11.5 and July AGOL release.
  
-Anything checked in during this time will be released in the May Enterprise 11.5 release if that solution is in the manifest for Enterprise. You should only check in changes for solutions that are not in the Enterprise manifest or changes that are planned to go out in the Enterprise 11.5 release on May 22nd.
+Anything checked in during this time will be released in the May Enterprise 11.5 release if the solution is in the manifest for Enterprise. You should only check in changes for solutions that are not in the Enterprise manifest or changes that are planned to go out in the Enterprise 11.5 release on May 22nd.
  
 ### Jun 11th (Holistic Complete)
 On March 8th we will turn of the automatic Enterprise build, tag the master branch, and create a release for Enterprise 11.5. This will be the official 11.5 May release. We will then create a release/enterprise-11.5 branch from master.
