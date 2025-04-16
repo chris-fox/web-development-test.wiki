@@ -26,7 +26,7 @@ A Solution item with the typeKeyword of 'Deployed' represents a solution that ha
 * The solution’s item details page provides visual of items included and their dependencies
   * Allows quick access to individual items included in the Solution
 
-## Solution (Template) item json
+## Solution (Template) item JSON
 The Solution item.json has some key properties that are used by the Solutions app and must be included with each solution item. The example below provides all of these required properties and a description of each.
 
 ### Example item.json
@@ -105,7 +105,7 @@ The Solution item.json has some key properties that are used by the Solutions ap
 * **title**: The name of the solution.
 * **typeKeywords**: The five typeKeywords shown are required. solutionversion-X.X identifies the version of the solution. solutionid-XXXXX uniquely identifies the solution and is the same across different versions of the solution. This should be a 32 alphanumeric character string.
 
-## Solution (Template) data json
+## Solution (Template) data JSON
 The Solution data.json defines all the item and groups deployed with the solution. The example below shows a simplified version of all of these properties and a description of each.
 
 ### Example data.json
