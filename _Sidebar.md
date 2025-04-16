@@ -22,5 +22,5 @@
 * [That modifies shared items](../wiki/Create-a-new-version-of-a-solution-that-modifies-shared-items)
 
 ## Shared workflows
-* [Make a silent update](../wiki/make-a-silent-update)
+* [Make a silent update](../wiki/Make-a-silent-update)
 * [Edit, test, check‐in, and certify solutions](../wiki/Edit,-test,-check‐in,-and-certify-solutions)
