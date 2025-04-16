@@ -8,6 +8,10 @@ Some local edits are required when authoring a new solution or a new version of 
 
 Jump to topics on this page
 * [Create a local branch](#create-a-local-branch)
+* [Create a local branch](#create-a-local-branch)
+* [Create a local branch](#create-a-local-branch)
+* [Create a local branch](#create-a-local-branch)
+* [Create a local branch](#create-a-local-branch)
 
 ## Create a local branch
 If you are making local edits to one or more solutions that has already been checked into the repo you will need to first create a local branch to edit against. You can skip these steps if you have already created a branch prior to [downloading a solution item](../wiki/Download-solution-item) or [updating the released templates](../wiki/Update-released-templates).
