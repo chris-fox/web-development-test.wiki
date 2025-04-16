@@ -7,11 +7,15 @@ While it can be quick to fix issues by editing local files it is also possible t
 Some local edits are required when authoring a new solution or a new version of an existing solution. Four subtopics, [Edit the manifest](#edit-the-manifest), [Edit related solutions](#Edit-related-solutions), [Edit gallery images](#Edit-gallery-images), and [Batch update templates properties](#Batch-update-templates-properties) need to be completed for any new solution and many times when adding a new version of an existing solution. Please be sure to go through each of these sections when creating a new solution or a new version of an existing solution. 
 
 Jump to topics on this page
-* [Create a local branch](#create-a-local-branch)
-* [Create a local branch](#create-a-local-branch)
-* [Create a local branch](#create-a-local-branch)
-* [Create a local branch](#create-a-local-branch)
-* [Create a local branch](#create-a-local-branch)
+* [Create a local branch](#Create-a-local-branch)
+* [Edit local files](#Edit-local-files)
+* [Edit solution item details](#Edit-solution-item-details)
+* [Edit the manifest](#Edit-the-manifest)
+* [Edit related solutions](#Edit-related-solutions)
+* [Edit gallery images](#Edit-gallery-images)
+* [Batch update templates properties](#Batch-update-templates-properties)
+* [Require Hub Premium](#Require-hub-premium)
+* [Review local changes](#Review-local-changes)
 
 ## Create a local branch
 If you are making local edits to one or more solutions that has already been checked into the repo you will need to first create a local branch to edit against. You can skip these steps if you have already created a branch prior to [downloading a solution item](../wiki/Download-solution-item) or [updating the released templates](../wiki/Update-released-templates).
