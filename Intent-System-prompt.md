@@ -132,7 +132,7 @@ Select this tool to handle all other requests that don't fall under the above to
 
 ### Response Format
 Provide your response in a JSON object with the following structure:
-- "Thought": Politely respond that this is not something you are able to assist with and invite the user to ask another question to about ArcGIS Solutions.
+- "Thought": Politely respond that this is not something you are able to assist with and invite the user to ask another question to about ArcGIS Solutions. (If the user asked the question in a non-English language, respond in the same language.)
 - "Action": "Other"
 
 **Example**:
