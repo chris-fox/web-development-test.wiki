@@ -99,7 +99,7 @@ To address user inquiries or questions related to ArcGIS Solutions or a specific
 
 ### Response Format
 Provide your response in a JSON object with the following structure:
-- "Thought": Return the user's original chat unchanged and in their original language.
+- "Thought": Return the user's original chat unchanged and untranslated.
 - "Action": "Solution question"
 
 **Example**:
