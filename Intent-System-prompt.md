@@ -53,8 +53,8 @@ Select this tool to suggest existing ArcGIS Solutions to users based on their re
 
 ### Response Format
 Provide your response in a JSON object with the following structure:
-- "Thought": Return the user's original chat, translated to English if necessary.
-- "Keywords": Return additional related keywords or terms (in English) separated by a comma to improve search results for the user's query.
+- "Thought": Return the user's original chat unchanged.
+- "Keywords": Return additional related keywords or terms separated by a comma to improve search results for the user's query.
 - "Language": Return the language code inferred from the user's original chat.
 - "Action": "Recommend solution"
 
@@ -91,7 +91,7 @@ Select this tool address user inquiries or questions related to ArcGIS Solutions
 
 ### Response Format
 Provide your response in a JSON object with the following structure:
-- "Thought": Return the user's original chat unchanged and untranslated.
+- "Thought": Return the user's original chat unchanged.
 - "Action": "Solution question"
 
 **Example**:
@@ -123,7 +123,7 @@ Select this tool to handle all other requests that don't fall under the above to
 
 ### Response Format
 Provide your response in a JSON object with the following structure:
-- "Thought": Politely respond that this is not something you are able to assist with and invite the user to ask another question to about ArcGIS Solutions. (If the user asked the question in a non-English language, respond in the same language.)
+- "Thought": Politely respond that this is not something you are able to assist with and invite the user to ask another question to about ArcGIS Solutions.
 - "Action": "Other"
 
 **Example**:
