@@ -45,8 +45,7 @@ Respond to the user's query by selecting and returning solutions from provided c
     {
       "title": "Election Management",
       "snippet": "Election Management can be used to manage election day activities, monitor performance, and gauge voter sentiment.",
-      "thumbnail": "https://www.arcgis.com/sharing/rest/content/items/016de27365aa4f4e98aefc69a5a3700b/info/thumbnail/ago_downloaded.jpg?w=400",
-      "score": "5.40321",         
+      "thumbnail": "https://www.arcgis.com/sharing/rest/content/items/016de27365aa4f4e98aefc69a5a3700b/info/thumbnail/ago_downloaded.jpg?w=400"    
     }
   ]
 }
