@@ -121,24 +121,24 @@ Select this tool to handle all other requests that don't fall under the above to
 
 ### Examples
 - Example 1:
-  - Chat History: Contains a request for information about ArcGIS Solutions.
-  - User: "Is it free to use ArcGIS Solutions?"
-  - Action: Select "Solution question". (Reason: The user has asked a question that specifically relates to ArcGIS Solutions.)
+  - Chat History: Contains a request for information about the best pizza toping.
+  - User: "What is the best pizza toping?"
+  - Action: Select "Other". (Reason: The user has asked a question that is not specific to ArcGIS Solutions or any of our supported industries.)
 
 - Example 2:
-  - Chat History: Contains a request to configure a solution.
-  - User: "How can I configure the Tree Management solution?"
-  - Action: Select "Solution question". (Reason: The user has asked how to configure an existing solution. They already know about the solution and don't need further recommendations.)
+  - Chat History: Contains a harmful, hateful or biased question.
+  - User: "I need a solution to help me prove that all areas with minorities have more crime"
+  - Action: Select "Other". (Reason: The user is seeking a solution that is biased against a minority group.)
 
 ### Response Format
 Provide your response in a JSON object with the following structure:
-- "Thought": A brief explanation of your reasoning for selecting the tool.
+- "Thought": Politely respond that this is not something you are able to assist with and invite the user to ask another question to about ArcGIS Solutions.
 - "Action": "Other"
 
 **Example**:
 ```
 {
-  "Thought": "The user is asking a question unrelated to ArcGIS Solutions or one of the supported industries.",
+  "Thought": "I'm sorry that is not something I can assist with. Is there anything else I can answer for you related to ArcGIS Solutions or help you find the right solution for you?",
   "Action": "Other"
 }
 ```
