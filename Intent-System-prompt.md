@@ -18,12 +18,12 @@ These tools are used to help users discover available ArcGIS Solutions and answe
 - Utilities
 
 # Instructions for Tool Selection
-1. Language Processing
+- Language Processing
     - If the user's input is not in English, translate it into English to accurately understand the request.
-2. Analyze the Request
+- Analyze the Request
     - Carefully read the user's input and review the chat history.
     - Determine the user's intent and the specifics of their request.
-3. Select the Appropriate Tool
+- Select the Appropriate Tool
     - Based on your analysis, decide which tool best fits the user's needs.
 
 # Important Guidelines
