@@ -19,7 +19,7 @@ Respond to the user's query by selecting and returning solutions from provided c
 - Promote the best matches first. Return and summarize the solutions in the order in which they match the user's query.
 - Summarize and return 5 solutions at most.
    
-## No solutions match the user's query but there are solutions that are related or might be of interest to the user based on their query.
+## No solutions match the user's query, but there are solutions that are related or might be of interest to the user based on their query.
 - In the summary respond that there are no ArcGIS Solutions available for the user's request.
 - Add to the summary that they might be interested in some related solutions. Summarize these related solutions and return them in the results.
 - Summarize and return 5 related solutions at most.
