@@ -52,37 +52,27 @@ We also added a new Resources page, which centralizes access to:
 
 This page helps users quickly find the right help and learning resources in one place, reducing time spent searching across multiple ArcGIS sites.
 
+# ArcGIS Solutions Assistant (~7 minutes)
 
-# ArcGIS Solutions Assistant (~4–5 minutes)
-
-## Introduction & Context
+## Introduction
 
 **_(Open ArcGIS Solutions Assistant)_**
 
 Everything I’ve shown so far focuses on improving the experience for users who already know which solution they want to deploy.
 
-But we also hear from many users who are earlier in their journey—users who may not know whether a solution exists, or how to turn a specific business need into a working solution.
+But we also hear from many users who are earlier in their journey, users who may not know whether a solution exists, or how to turn a specific business need into a working solution.
 
 That’s the problem the ArcGIS Solutions Assistant is designed to help solve.
 
-The Assistant was introduced in the February release, and in the June release we’re continuing to evolve it—both in capability and in user experience.
+**_(Describe a use case, "I need help administering elections in my community")_**
 
-## Unified Discover & Learn Experience
+The Assistant was introduced in the February release, and in the June release we’re updating it to leverage the new AI assistant components in the Maps SDK for JavaScript. This allows us to deliver a consistent assistant experience with other ArcGIS applications and tailor the behavior for solutions.
 
-**_(Ask a natural‑language question)_**
+The first thing the Assistant helps with is discovering and learning about existing solutions.
 
-The first thing the Assistant helps with is discovering and learning about solutions.
+Instead of relying on keywords or knowing solution names, I can simply describe what workflow or the problem I am trying to solve. The Assistant can recommend existing solutions and summarize how they’re used using our documentation and related content
 
-Instead of relying on keywords or knowing solution names, I can simply describe what I’m trying to do in ArcGIS using natural language.
-
-Based on that input, the Assistant can:
-- Surface relevant ArcGIS Solutions
-- Summarize what they do and how they’re used
-- Answer common questions using our documentation and related content
-
-In the June release, the Assistant is also updated to use the new AI assistant components in the Maps SDK for JavaScript. This allows us to deliver a more consistent assistant experience across ArcGIS apps, while still tailoring the behavior specifically for Solutions.
-
-## Why “Build Your Own” Solutions
+## Build Your Own Solution
 
 **_(Transition to build scenario)_**
 
