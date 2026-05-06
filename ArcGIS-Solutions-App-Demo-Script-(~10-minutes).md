@@ -90,50 +90,27 @@ From there, the Assistant matches my use case against the available set of prede
 
 **_(Select inspection pattern and click Submit)_**
 
-Next, If my use case closely aligns with an existing ArcGIS Solution, the Assistant will also suggest an existing solution in a separate step and give me the option to either deploy it as‑is or continue building my own.
+Next, If my use case closely aligns with an existing ArcGIS Solution, the Assistant will suggest that there is an existing solution that closely matches my use case and asks if I would like to continue building my own solution. 
 
 This keeps users from reinventing something that already exists, while still giving them full control over how they proceed.
 
 **_(Click Submit to continue)_**
 
-Next the Assistant will begin assembling all of the pieces needed for the solution using the selected pattern and tailoring it to the specific use case I described.
+When I continue the Assistant will begin assembling all of the pieces needed for the solution using the selected pattern and tailoring it to the specific use case I described. The Assistant provide a design that includes:
 
-This is where we bridge the gap between an idea and something that can actually be deployed and used.
-
-This Solution design includes:
 - The solution name and description
-- The items that will be created, along with their titles and descriptions
-- And the initial layer schema for the workflow
+- The items that will be included, along with their titles and descriptions
+- And the initial layer schema to support the workflow
 
-## Solution Design Generation
-
-**_(Trigger design generation)_**
-
-Once I select a pattern, the Assistant generates a complete solution design.
-
-This includes:
-- The solution name and description
-- The items that will be created, along with their titles and descriptions
-- And the initial layer schema for the workflow
-
-Generating this design takes about 20 to 25 seconds.
-
-**_(While generating, talk)_**
-
-During this step, the Assistant is assembling all of the pieces needed for a deployable solution using the selected pattern, while tailoring it to the specific use case I described.
-
-This is where we bridge the gap between an idea and something that can actually be deployed and used.
-
-## Reviewing and Iterating on the Design
+This is where we go from the an idea to something that can be deployed and used in a matter of minutes.
 
 **_(Design UI appears)_**
 
 Once the design is ready, I can review and edit it before anything is created.
 
 I can:
-- Update the solution name or description
-- Review item titles and descriptions
-- Inspect the layer schema, including fields and domains
+- Update the solution and item names and descriptions
+- And review the feature layer schema, including fields and domains definitions
 
 I can make changes directly in the UI, or I can continue iterating conversationally through the Assistant—for example, asking to add new fields or adjust existing ones.
 
