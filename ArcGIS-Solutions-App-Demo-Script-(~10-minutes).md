@@ -1,5 +1,3 @@
-ArcGIS Solutions App Demo Script (~10 minutes)
-
 # Introduction & Context (~1 minute)
 
 **_(Show ArcGIS Solutions app)_**
