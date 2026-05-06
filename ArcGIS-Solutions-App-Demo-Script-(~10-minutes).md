@@ -5,11 +5,11 @@
 
 The ArcGIS Solutions app is where users discover, deploy, and manage industry‑specific solutions in ArcGIS Online and ArcGIS Enterprise.
 
-We first released the Solutions app about six years ago, and since then it’s been used by more than 25,000 organizations to deploy over 175,000 solutions in ArcGIS Online alone, and many more in ArcGIS Enterprise.
+We first released the Solutions app six years ago, and since then it’s been used by more than 25,000 organizations to deploy over 175,000 solutions in ArcGIS Online alone, and many more in ArcGIS Enterprise.
 
 In the February update of ArcGIS Online, we delivered a major update to the Solutions app focused on making it easier to discover solutions, get started after deployment, and manage them over time.
 
-Today, I’ll highlight some of these new features and then demo some new capabilities coming in the June update.
+Today, I’ll highlight some of these new features and demo some new capabilities coming in the June update.
 
 # February Release Overview (~3 minutes)
 
@@ -27,17 +27,15 @@ From here, I can quickly:
 - Check release notes to see what’s new or changed
 - And discover related solutions
 
-Once I’ve evaluated the solution, I can also deploy it directly from this page. When deployment completes, I’m taken straight into the deployed solution experience.
-
-These pages are also optimized so solutions are easier to discover through search engines.
+These pages are also optimized so solutions are easier to discover through search engines. Once I’ve evaluated the solution and I am ready to use it, I can deploy it directly from this page. 
 
 ## Deployed Solution Page
 
 **_(Show deployed solution page)_**
 
-A common question we hear from users is, “I deployed a solution… now what do I do?”
+A common question we hear from users is, “I deployed a solution…how do I get started?”
 
-To address that, we introduced a new deployed solution page. This is what users see immediately after deployment, and it shows everything that was included—the apps, maps, layers, and supporting items.
+To address that, we introduced a new deployed solution page. This is what users see immediately after deployment, and it shows everything that was created with the solution such as the apps, maps, layers, and other supporting items.
 
 From here, I get direct links to help documentation and quick access to management and configuration tools, including the new rename items tool.
 
