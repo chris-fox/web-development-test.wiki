@@ -72,25 +72,23 @@ In the June release, we’re updating the Assistant to leverage the new AI compo
 
 **_(Click New Conversation)_**
 
-While discovering existing solutions is often enough, users sometimes have a specific need that doesn’t map cleanly to an existing solution.
+While discovering existing solutions is often enough, users sometimes have a specific need that doesn’t fit an existing solution.
 
-There are nearly endless use cases for geospatial solutions across the industries we support, and we also see growing competition from point solutions—many of which are built on maps and location data.
-
-We know we cannot build every solution, but over time we have identified common, repeatable patterns we can leverage and apply to a variety of use cases. 
+We know we can’t build a solution for every use case, but we have identified common, repeatable patterns we can leverage and apply to a variety of use cases. 
 
 **_(Click “I want to build my own solution” prompt)_**
 
-So to support, in the June release we are also introducing an exciting new feature that will allow users to build their own solution. Allowing them to leverage these patterns to turn an idea into a deployable solution in a matter of minutes.
-
-The workflow starts by describing the use case.
+In the June release we are also introducing an exciting new feature that will allow users to build their own solution. Allowing them to leverage these patterns to turn an idea into a deployable solution in a matter of minutes.
 
 **_(Enter use case: “I want to inspect my bus stops and assess their ADA compliance”)_**
+
+The workflow starts by describing the use case.
 
 Based on that description, the Assistant matches the use case to a set of predefined patterns and asks the user to select the one that best fits.
 
 **_(Select inspection pattern and click Submit)_**
 
-If the use case closely aligns with an existing ArcGIS Solution, the Assistant also surfaces that solution and gives me the option to use it instead or continue building my own.
+If the use case closely aligns with an existing ArcGIS Solution, the Assistant will recommend the solution and give the user the option to use it instead or continue building their own.
 
 This helps users avoid recreating something that already exists, while still keeping them in control.
 
