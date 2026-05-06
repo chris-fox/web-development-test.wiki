@@ -56,11 +56,11 @@ This page helps users quickly find the right help and learning resources in one 
 
 ## Introduction
 
-**_(Open ArcGIS Solutions Assistant)_**
-
 Everything I’ve shown so far focuses on improving the experience for users who already know which solution they want to deploy.
 
 But we also hear from many users who are earlier in their journey, users who may not know whether a solution exists, or how to turn a specific business need into a working solution.
+
+**_(Open ArcGIS Solutions Assistant)_**
 
 That’s the problem the ArcGIS Solutions Assistant is designed to help solve.
 
@@ -74,35 +74,36 @@ Instead of relying on keywords or knowing solution names, I can simply describe 
 
 ## Build Your Own Solution
 
-**_(Transition to build scenario)_**
+**_(Click New Conversion)_**
 
-Today, there are nearly endless use cases for geospatial solutions across the industries we support, and we hear new ideas from our users all the time.
+Today, there are nearly endless use cases for geospatial solutions across the industries we support, and we hear new ideas from our users all the time. At the same time, we see increasing competition from point solutions in these industries—many of which are built around maps and location data.
 
-At the same time, we see increasing competition from point solutions in these industries—many of which are built around maps and location data.
+We know we cannot build every solution, but over time we have identified common, repeatable patterns we can leverage and apply to a variety of use cases. 
 
-We know we can’t build a solution for every possible scenario. But over time, we’ve identified common, repeatable patterns—like inspections, inventories, and reporting workflows—that can be applied across many use cases.
+**_(Click 'I want to build my own solution' prompt)_**
 
-The new “Build Your Own Solution” capability is designed to let users take advantage of those patterns and quickly turn their ideas into working solutions.
+The new Build Your Own solution capability is designed to let users take advantage of those patterns and quickly turn their ideas into working solutions. The workflow starts by describing the use case, what they want to do or what business challenge they want to solve.
 
-## Starting a “Build Your Own” Solution
+**_(Enter the use case `I want to inspect my bus stops and assess their ADA compliance)_**
 
-**_(User explicitly chooses Build Your Own)_**
+From there, the Assistant matches my use case against the available set of predefined patterns. If one or more patterns could fit my use case, the Assistant will present the available options for me to choose from.
 
-In the June release, users can explicitly choose to build their own solution using the Assistant.
+**_(Select inspection pattern and click Submit)_**
 
-The workflow starts by describing the use case—what they want to do, who it’s for, and what kind of workflow they need.
-
-From there, the Assistant matches that description against a set of predefined templates or patterns.
-
-## Human‑in‑the‑Loop Pattern Selection
-
-**_(Show HIL interrupt)_**
-
-Based on my description, the Assistant presents one or more pattern options and asks me to select the one that best fits my use case.
-
-If my use case closely aligns with an existing ArcGIS Solution, the Assistant will also surface that solution in a separate step and give me the option to either deploy it as‑is or continue building my own.
+Next, If my use case closely aligns with an existing ArcGIS Solution, the Assistant will also suggest an existing solution in a separate step and give me the option to either deploy it as‑is or continue building my own.
 
 This keeps users from reinventing something that already exists, while still giving them full control over how they proceed.
+
+**_(Click Submit to continue)_**
+
+Next the Assistant will begin assembling all of the pieces needed for the solution using the selected pattern and tailoring it to the specific use case I described.
+
+This is where we bridge the gap between an idea and something that can actually be deployed and used.
+
+This Solution design includes:
+- The solution name and description
+- The items that will be created, along with their titles and descriptions
+- And the initial layer schema for the workflow
 
 ## Solution Design Generation
 
