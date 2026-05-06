@@ -54,21 +54,22 @@ This page helps users quickly find the right help and learning resources in one 
 
 # ArcGIS Solutions Assistant (~7 minutes)
 
+
+# ArcGIS Solutions assistant (~7 minutes)
+
 ## Introduction
 
-Everything I’ve shown so far focuses on improving the experience for users who already know which solution they want to deploy.
-
-But we also hear from many users who are earlier in their journey—users who may not know whether a solution exists, or how to turn a specific business need into a working solution.
+Next, let’s take a look at the ArcGIS Solutions assistant.
 
 **_(Open ArcGIS Solutions Assistant)_**
 
-That’s the problem the ArcGIS Solutions Assistant is designed to help solve.
+The ArcGIS Solutions assistant builds on the experiences we’ve demonstrated by adding a conversational way to work within the app.
 
 **_(Describe a use case: “I need help administering elections in my community”)_**
 
-The Assistant was introduced in the February release and today it helps users discover and learn about solutions. Instead of relying on keywords or knowing solution names, I can simply describe the workflow or problem I’m trying to solve, and the Assistant can recommend relevant solutions and summarize how they’re used.
+The Assistant was introduced in the February release and helps users discover and learn about solutions using natural language. Instead of relying on keywords or knowing solution names, I can describe the workflow or problem I’m trying to solve, and the Assistant can recommend relevant solutions and summarize how they’re used.
 
-In the June release we’re updating the Assistant to leverage the new AI Components in the Maps SDK for JavaScript shown here. This helps create a more consistent experience across ArcGIS applications, while allowing us to tailor the capabilities for ArcGIS Solutions.
+In the June release, we’re updating the Assistant to leverage the new AI components in the Maps SDK for JavaScript shown here. This helps create a more consistent experience across ArcGIS applications, while still allowing us to tailor the behavior specifically for ArcGIS Solutions.
 
 ## Build Your Own Solution
 
