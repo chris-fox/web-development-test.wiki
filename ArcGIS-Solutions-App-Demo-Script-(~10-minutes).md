@@ -104,7 +104,7 @@ When I continue the Assistant will begin assembling all of the pieces needed for
 
 This is where we go from the an idea to something that can be deployed and used in a matter of minutes.
 
-**_(Design UI appears)_**
+**_(Solution Builder UI appears with solution draft design)_**
 
 Once the design is ready, I can review and edit it before anything is created.
 
@@ -118,16 +118,14 @@ I can make changes directly in the UI, or I can continue iterating conversationa
 
 This allows users to refine the design iteratively until it meets their needs.
 
-## Deploying the Solution & Global Reach
-
-**_(Start deployment)_**
-
 When I’m satisfied with the design, I can deploy the solution.
+
+**_(Click Deploy)_**
 
 Deployment takes about 30 seconds, during which the Solutions app creates all of the maps, layers, apps, and supporting content defined in the design.
 
-**_(While deploying)_**
+**_(Open other tab, pre-populated with localized solution design)_**
 
 One additional benefit of this approach is that the Assistant supports building solutions in different languages. Users can interact with the Assistant and generate solution content in their own language, which helps us better serve a global audience.
 
-Once deployment completes, I’m taken directly into the deployed solution page, just like with any other ArcGIS Solution, and I can start configuring and using it immediately.
+When deployment completes, I’m taken directly into the deployed solution page, just like with any other ArcGIS Solution, and I can start configuring and using it immediately.
