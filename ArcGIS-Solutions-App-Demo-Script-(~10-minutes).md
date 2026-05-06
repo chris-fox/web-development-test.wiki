@@ -19,12 +19,10 @@ Today, I’ll highlight some of these new features and demo some new capabilitie
 The first enhancement I want to highlight is the new solution details page. This page is designed to act like a marketplace or app‑store listing for a solution. The solution pages are optimized for search engines so new and existing users can easily discover an ArcGIS Solution. 
 
 From here, I can quickly:
-- Understand what the solution does
-- Access help documentation and watch a demonstration video
-- Preview screenshots of the information products included
-- Review the info products descriptions and their requirements
-- Check release notes to see what’s new or changed
-- And discover related solutions
+- Understand what the solution does and how it’s used
+- Learn more through documentation and videos
+- Review what will be deployed and what’s required
+- Read about what’s new and discover related solutions
 
 Once I’ve evaluated the solution and I am ready to use it, I can deploy it directly from this page. 
 
