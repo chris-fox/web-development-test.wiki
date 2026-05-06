@@ -40,7 +40,7 @@ From here, I get direct links to help documentation and quick access to manageme
 
 **_(Show rename items UI)_**
 
-Many users manage multiple deployments of the same solution. With the rename items tool, I can apply a prefix or suffix across all items in a deployment, making it much easier to identify solution content in my organization.
+Many users manage multiple deployments of the same solution. With the rename items tool, I can apply a prefix or suffix across all items in a deployment, making it much easier to identify solution related content in my organization.
 
 ## Resources Page
 
@@ -51,3 +51,5 @@ We also added a new Resources page, which centralizes access to:
 - Blogs and videos
 - Esri Community and ArcGIS Ideas
 - And technical support
+
+This page helps users quickly find the right help and learning resources in one place, reducing time spent searching across multiple ArcGIS sites.
