@@ -52,80 +52,84 @@ We also added a new Resources page, which centralizes access to:
 
 This page helps users quickly find the right help and learning resources in one place, reducing time spent searching across multiple ArcGIS sites.
 
-# ArcGIS Solutions Assistant (~7 minutes)
+
+# ArcGIS Solutions Assistant (~5–6 minutes)
 
 ## Introduction
 
 Everything I’ve shown so far focuses on improving the experience for users who already know which solution they want to deploy.
 
-But we also hear from many users who are earlier in their journey, users who may not know whether a solution exists, or how to turn a specific business need into a working solution.
+But we also hear from many users who are earlier in their journey—users who may not know whether a solution exists, or how to turn a specific business need into a working solution.
 
 **_(Open ArcGIS Solutions Assistant)_**
 
 That’s the problem the ArcGIS Solutions Assistant is designed to help solve.
 
-**_(Describe a use case, "I need help administering elections in my community")_**
+**_(Describe a use case: “I need help administering elections in my community”)_**
 
-The Assistant was introduced in the February release, and in the June release we’re updating it to leverage the new AI assistant components in the Maps SDK for JavaScript. This allows us to deliver a consistent assistant experience with other ArcGIS applications and tailor the behavior for solutions.
+The Assistant was introduced in the February release, and in the June release we’re updating it to leverage the new AI assistant components in the Maps SDK for JavaScript. This helps create a more consistent assistant experience across ArcGIS applications, while tailoring the behavior specifically for ArcGIS Solutions.
 
-The first thing the Assistant helps with is discovering and learning about existing solutions.
+The Assistant helps users discover and learn about solutions using natural language.
 
-Instead of relying on keywords or knowing solution names, I can simply describe what workflow or the problem I am trying to solve. The Assistant can recommend existing solutions and summarize how they’re used using our documentation and related content
+Instead of relying on keywords or knowing solution names, I can describe the workflow or problem I’m trying to solve, and the Assistant can recommend relevant solutions and summarize how they’re used.
 
 ## Build Your Own Solution
 
-**_(Click New Conversion)_**
+**_(Click New Conversation)_**
 
-Today, there are nearly endless use cases for geospatial solutions across the industries we support, and we hear new ideas from our users all the time. At the same time, we see increasing competition from point solutions in these industries—many of which are built around maps and location data.
+Of course, we know we can’t build a solution for every possible scenario.
 
-We know we cannot build every solution, but over time we have identified common, repeatable patterns we can leverage and apply to a variety of use cases. 
+There are nearly endless use cases for geospatial solutions across the industries we support, and we also see growing competition from point solutions—many of which are built on maps and location data.
 
-**_(Click 'I want to build my own solution' prompt)_**
+Over time, we’ve identified common, repeatable patterns—like inspections, inventories, and reporting workflows—that apply across many use cases.
 
-The new Build Your Own solution capability is designed to let users take advantage of those patterns and quickly turn their ideas into working solutions. The workflow starts by describing the use case, what they want to do or what business challenge they want to solve.
+**_(Click “I want to build my own solution” prompt)_**
 
-**_(Enter the use case `I want to inspect my bus stops and assess their ADA compliance)_**
+The new Build Your Own Solution capability gives users a way to apply those patterns and turn an idea into a deployable solution.
 
-From there, the Assistant matches my use case against the available set of predefined patterns. If one or more patterns could fit my use case, the Assistant will present the available options for me to choose from.
+The workflow starts by describing the use case.
+
+**_(Enter use case: “I want to inspect my bus stops and assess their ADA compliance”)_**
+
+Based on that description, the Assistant matches the use case to a set of predefined patterns and asks me to select the one that best fits.
 
 **_(Select inspection pattern and click Submit)_**
 
-Next, If my use case closely aligns with an existing ArcGIS Solution, the Assistant will suggest that there is an existing solution that closely matches my use case and asks if I would like to continue building my own solution. 
+If the use case closely aligns with an existing ArcGIS Solution, the Assistant also surfaces that solution and gives me the option to use it instead or continue building my own.
 
-This keeps users from reinventing something that already exists, while still giving them full control over how they proceed.
+This helps users avoid recreating something that already exists, while still keeping them in control.
 
-**_(Click Submit to continue)_**
+## Solution Draft Design
 
-When I continue the Assistant will begin assembling all of the pieces needed for the solution using the selected pattern and tailoring it to the specific use case I described. The Assistant provide a design that includes:
+When I continue, the Assistant generates a **draft solution design** based on the selected pattern and my use case.
 
-- The solution name and description
-- The items that will be included, along with their titles and descriptions
-- And the initial layer schema to support the workflow
+This draft includes:
+- A proposed solution name and description
+- The items that would be created
+- And an initial layer schema to support the workflow
 
-This is where we go from the an idea to something that can be deployed and used in a matter of minutes.
+At this stage, nothing is created yet. This is a design I can review and refine before deployment.
 
-**_(Solution Builder UI appears with solution draft design)_**
+**_(Solution Builder UI appears)_**
 
-Once the design is ready, I can review and edit it before anything is created.
+## Review, Iterate, and Deploy
 
-I can:
-- Update the solution and item names and descriptions
-- And review the feature layer schema, including fields and domains definitions
+Once the draft is ready, I can review and edit it.
 
-I can make changes directly in the UI, or I can continue iterating conversationally through the Assistant—for example, asking to add new fields or adjust existing ones.
+I can adjust the solution and item names, review the layer schema, and make changes either directly in the UI or conversationally through the Assistant—for example, by adding or updating fields.
 
 **_(Demo schema change through Assistant)_**
 
-This allows users to refine the design iteratively until it meets their needs.
+This allows users to iterate on the design until it meets their needs.
 
-When I’m satisfied with the design, I can deploy the solution.
+When I’m satisfied, I can deploy the solution.
 
 **_(Click Deploy)_**
 
-Deployment takes about 30 seconds, during which the Solutions app creates all of the maps, layers, apps, and supporting content defined in the design.
+This is the point where the Solutions app creates all of the maps, layers, apps, and supporting content defined in the design.
 
-**_(Open other tab, pre-populated with localized solution design)_**
+**_(Show localized solution example)_**
 
-One additional benefit of this approach is that the Assistant supports building solutions in different languages. Users can interact with the Assistant and generate solution content in their own language, which helps us better serve a global audience.
+Another benefit of this approach is support for multiple languages. Users can interact with the Assistant and generate solution content in their own language, helping us reach a global audience.
 
-When deployment completes, I’m taken directly into the deployed solution page, just like with any other ArcGIS Solution, and I can start configuring and using it immediately.
+When deployment completes, I’m taken directly into the deployed solution page and can begin configuring and using the solution immediately.
