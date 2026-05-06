@@ -1,11 +1,15 @@
+
 # Introduction & Context (~1 minute)
 
 **_(Show ArcGIS Solutions app)_**
 
-The ArcGIS Solutions app is where users can discover, deploy, and manage those solutions in ArcGIS Online and ArcGIS Enterprise.
-We first released the Solutions app about six years ago, and since then it’s been used by more than 25,000 organizations to deploy 175,000 solutions in ArcGIS Online alone and many more in ArcGIS Enterprise.
+The ArcGIS Solutions app is where users discover, deploy, and manage industry‑specific solutions in ArcGIS Online and ArcGIS Enterprise.
 
-In the February update of ArcGIS Online we delivered a major update to the Solutions app. Today I will highlight some of the new features released with this update and demonstrate new capabilities coming in the June update of ArcGIS Online.
+We first released the Solutions app about six years ago, and since then it’s been used by more than 25,000 organizations to deploy over 175,000 solutions in ArcGIS Online alone, and many more in ArcGIS Enterprise.
+
+In the February update of ArcGIS Online, we delivered a major update to the Solutions app focused on making it easier to discover solutions, get started after deployment, and manage them over time.
+
+Today, I’ll highlight some of these new features and then demo some new capabilities coming in the June update.
 
 # February Release Overview (~3 minutes)
 
@@ -13,26 +17,33 @@ In the February update of ArcGIS Online we delivered a major update to the Solut
 
 **_(Show solution details page)_**
 
-The first enhancement I want to highlight is the new solution details page. This page is designed to act like a marketplace or app store listing for a given solution. From here, I can quickly:
+The first enhancement I want to highlight is the new solution details page. This page is designed to act like a marketplace or app‑store listing for a solution.
 
+From here, I can quickly:
 - Understand what the solution does
 - Access help documentation and watch a demonstration video
-- Preview screenshots of the information products included and understand how they are used
-- Review the information products that will be deployed and what they require
-- Check release notes to understand what’s new or changed
-- And discover related solutions if I want to explore further
+- Preview screenshots of the information products included
+- Review the information products that will be deployed and their requirements
+- Check release notes to see what’s new or changed
+- And discover related solutions
 
-These pages are optimized so solutions are easier to discover through search engines as well.
+Once I’ve evaluated the solution, I can also deploy it directly from this page. When deployment completes, I’m taken straight into the deployed solution experience.
+
+These pages are also optimized so solutions are easier to discover through search engines.
 
 ## Deployed Solution Page
 
 **_(Show deployed solution page)_**
 
-Another common piece of feedback we’ve heard for our customers is “I deployed a solution… now what do I do?”. To address that, we have introduced a new deployed solution page. This page shows everything that was included in the deployment—the apps, maps, layers, and other supporting items. From here, I also get links to our help documentation and quick access to management and configuration tools such as the new rename items tool.
+A common question we hear from users is, “I deployed a solution… now what do I do?”
 
-**_(Show bulk rename UI)_**
+To address that, we introduced a new deployed solution page. This is what users see immediately after deployment, and it shows everything that was included—the apps, maps, layers, and supporting items.
 
-Users often manage multiple deployments of the same solution. With the rename items tool, I can apply a prefix or suffix across all items in a deployment, making it easier to understand which items belong to which solution from within my content.
+From here, I get direct links to help documentation and quick access to management and configuration tools, including the new rename items tool.
+
+**_(Show rename items UI)_**
+
+Many users manage multiple deployments of the same solution. With the rename items tool, I can apply a prefix or suffix across all items in a deployment, making it much easier to identify solution content in my organization.
 
 ## Resources Page
 
@@ -42,4 +53,4 @@ We also added a new Resources page, which centralizes access to:
 - Help documentation
 - Blogs and videos
 - Esri Community and ArcGIS Ideas
-- Technical support
+- And technical support
