@@ -52,7 +52,6 @@ We also added a new Resources page, which centralizes access to:
 
 This page helps users quickly find the right help and learning resources in one place, reducing time spent searching across multiple ArcGIS sites.
 
-
 # ArcGIS Solutions Assistant (~7 minutes)
 
 ## Introduction
@@ -67,9 +66,9 @@ That’s the problem the ArcGIS Solutions Assistant is designed to help solve.
 
 **_(Describe a use case: “I need help administering elections in my community”)_**
 
-The Assistant was introduced in the February release and today it helps users discover and learn about solutions using natural language. Instead of relying on keywords or knowing solution names, I can describe the workflow or problem I’m trying to solve, and the Assistant can recommend relevant solutions and summarize how they’re used.
+The Assistant was introduced in the February release and today it helps users discover and learn about solutions. Instead of relying on keywords or knowing solution names, I can simply describe the workflow or problem I’m trying to solve, and the Assistant can recommend relevant solutions and summarize how they’re used.
 
-In the June release we’re updating it to leverage the new AI assistant components in the Maps SDK for JavaScript seen here. This helps create a more consistent assistant experience across ArcGIS applications, while tailoring the behavior specifically for ArcGIS Solutions.
+In the June release we’re updating the Assistant to leverage the new AI Components in the Maps SDK for JavaScript shown here. This helps create a more consistent experience across ArcGIS applications, while allowing us to tailor the capabilities for ArcGIS Solutions.
 
 ## Build Your Own Solution
 
