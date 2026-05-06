@@ -1,6 +1,6 @@
 # Introduction & Context (~1 minute)
 
-**_(Show ArcGIS Solutions app)_**
+**_(Open ArcGIS Solutions app)_**
 
 The ArcGIS Solutions app is where users discover, deploy, and manage industry‑specific solutions in ArcGIS Online and ArcGIS Enterprise.
 
@@ -52,72 +52,114 @@ We also added a new Resources page, which centralizes access to:
 
 This page helps users quickly find the right help and learning resources in one place, reducing time spent searching across multiple ArcGIS sites.
 
-# ArcGIS Solutions Assistant (~6 minutes)
+
+# ArcGIS Solutions Assistant (~4–5 minutes)
 
 ## Introduction & Context
 
 **_(Open ArcGIS Solutions Assistant)_**
 
-Everything I’ve shown so far focuses on making it easier to evaluate, deploy, and manage solutions when you already know what you’re looking for.
+Everything I’ve shown so far focuses on improving the experience for users who already know which solution they want to deploy.
 
-But we also hear from many users who aren’t sure which solution to start with, or even whether a solution exists for their specific use case.
+But we also hear from many users who are earlier in their journey—users who may not know whether a solution exists, or how to turn a specific business need into a working solution.
 
-That’s where the ArcGIS Solutions Assistant comes in.
+That’s the problem the ArcGIS Solutions Assistant is designed to help solve.
 
-The Solutions Assistant was introduced as a beta capability in the February release, and in the June release we’re expanding and refining how it helps users discover and create solutions.
+The Assistant was introduced in the February release, and in the June release we’re continuing to evolve it—both in capability and in user experience.
 
-## Discover Existing Solutions
+## Unified Discover & Learn Experience
 
 **_(Ask a natural‑language question)_**
 
-Today, users typically search for solutions using keywords. But that assumes they know the right terms to use.
+The first thing the Assistant helps with is discovering and learning about solutions.
 
-With the Assistant, I can simply describe what I’m trying to do in ArcGIS, using my own words.
+Instead of relying on keywords or knowing solution names, I can simply describe what I’m trying to do in ArcGIS using natural language.
 
-Based on that description, the Assistant can:
-- Identify relevant ArcGIS Solutions
-- Summarize what each solution does
-- And return the best matches first
+Based on that input, the Assistant can:
+- Surface relevant ArcGIS Solutions
+- Summarize what they do and how they’re used
+- Answer common questions using our documentation and related content
 
-From here, I can select a solution to learn more, ask follow‑up questions, or deploy it directly—without leaving the Solutions app.
+In the June release, the Assistant is also updated to use the new AI assistant components in the Maps SDK for JavaScript. This allows us to deliver a more consistent assistant experience across ArcGIS apps, while still tailoring the behavior specifically for Solutions.
 
-This helps users find the right solution faster, even if they’re unfamiliar with our solution names or terminology.
+## Why “Build Your Own” Solutions
 
-## Ask Questions About Solutions
+**_(Transition to build scenario)_**
 
-**_(Ask a follow‑up question)_**
+Today, there are nearly endless use cases for geospatial solutions across the industries we support, and we hear new ideas from our users all the time.
 
-The Assistant can also answer common questions about ArcGIS Solutions, such as how to configure them, what’s required, or how they’re typically used.
+At the same time, we see increasing competition from point solutions in these industries—many of which are built around maps and location data.
 
-It does this by pulling from our solutions documentation, blogs, and related content, so users can get answers directly in the app instead of searching across multiple sites.
+We know we can’t build a solution for every possible scenario. But over time, we’ve identified common, repeatable patterns—like inspections, inventories, and reporting workflows—that can be applied across many use cases.
 
-This is especially helpful when users are just getting started or need a quick reminder while working through deployment or configuration.
+The new “Build Your Own Solution” capability is designed to let users take advantage of those patterns and quickly turn their ideas into working solutions.
 
-## Build a New Solution When One Doesn’t Exist
+## Starting a “Build Your Own” Solution
 
-**_(Describe a custom use case)_**
+**_(User explicitly chooses Build Your Own)_**
 
-Of course, we also know we can’t build a solution for every possible use case.
+In the June release, users can explicitly choose to build their own solution using the Assistant.
 
-When the Assistant doesn’t find an exact match, it can help users build their own solution using proven patterns.
+The workflow starts by describing the use case—what they want to do, who it’s for, and what kind of workflow they need.
 
-For example, if I describe a need like inspecting bus stops for ADA compliance, the Assistant will first attempt to find an existing solution. If none exist, it may suggest related solutions and then offer to help me build a new one.
+From there, the Assistant matches that description against a set of predefined templates or patterns.
 
-## Guided “Build Your Own” Flow
+## Human‑in‑the‑Loop Pattern Selection
 
-**_(Continue the build flow)_**
+**_(Show HIL interrupt)_**
 
-When I choose to build my own solution, the Assistant:
-- Outlines the items that will be created, such as maps, layers, or dashboards
-- Recommends an initial data structure based on the workflow
-- And allows me to iterate by adding or adjusting fields based on my requirements
+Based on my description, the Assistant presents one or more pattern options and asks me to select the one that best fits my use case.
 
-Once I’m satisfied, I can deploy the solution, and the Solutions app creates everything based on that design—just like deploying a traditional ArcGIS Solution.
+If my use case closely aligns with an existing ArcGIS Solution, the Assistant will also surface that solution in a separate step and give me the option to either deploy it as‑is or continue building my own.
 
-This allows users to move from an idea to a working solution much more quickly, even when an out‑of‑the‑box solution isn’t available.
+This keeps users from reinventing something that already exists, while still giving them full control over how they proceed.
 
-## Transition to Wrap‑Up
+## Solution Design Generation
 
-The Solutions Assistant complements the updates I showed earlier by helping users discover solutions when they don’t know where to start, get answers as they work, and build solutions when they need something tailored.
-``
+**_(Trigger design generation)_**
 
+Once I select a pattern, the Assistant generates a complete solution design.
+
+This includes:
+- The solution name and description
+- The items that will be created, along with their titles and descriptions
+- And the initial layer schema for the workflow
+
+Generating this design takes about 20 to 25 seconds.
+
+**_(While generating, talk)_**
+
+During this step, the Assistant is assembling all of the pieces needed for a deployable solution using the selected pattern, while tailoring it to the specific use case I described.
+
+This is where we bridge the gap between an idea and something that can actually be deployed and used.
+
+## Reviewing and Iterating on the Design
+
+**_(Design UI appears)_**
+
+Once the design is ready, I can review and edit it before anything is created.
+
+I can:
+- Update the solution name or description
+- Review item titles and descriptions
+- Inspect the layer schema, including fields and domains
+
+I can make changes directly in the UI, or I can continue iterating conversationally through the Assistant—for example, asking to add new fields or adjust existing ones.
+
+**_(Demo schema change through Assistant)_**
+
+This allows users to refine the design iteratively until it meets their needs.
+
+## Deploying the Solution & Global Reach
+
+**_(Start deployment)_**
+
+When I’m satisfied with the design, I can deploy the solution.
+
+Deployment takes about 30 seconds, during which the Solutions app creates all of the maps, layers, apps, and supporting content defined in the design.
+
+**_(While deploying)_**
+
+One additional benefit of this approach is that the Assistant supports building solutions in different languages. Users can interact with the Assistant and generate solution content in their own language, which helps us better serve a global audience.
+
+Once deployment completes, I’m taken directly into the deployed solution page, just like with any other ArcGIS Solution, and I can start configuring and using it immediately.
