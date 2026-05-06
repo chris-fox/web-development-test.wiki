@@ -53,7 +53,7 @@ We also added a new Resources page, which centralizes access to:
 This page helps users quickly find the right help and learning resources in one place, reducing time spent searching across multiple ArcGIS sites.
 
 
-# ArcGIS Solutions Assistant (~5–6 minutes)
+# ArcGIS Solutions Assistant (~7 minutes)
 
 ## Introduction
 
@@ -67,31 +67,27 @@ That’s the problem the ArcGIS Solutions Assistant is designed to help solve.
 
 **_(Describe a use case: “I need help administering elections in my community”)_**
 
-The Assistant was introduced in the February release, and in the June release we’re updating it to leverage the new AI assistant components in the Maps SDK for JavaScript. This helps create a more consistent assistant experience across ArcGIS applications, while tailoring the behavior specifically for ArcGIS Solutions.
+The Assistant was introduced in the February release and today it helps users discover and learn about solutions using natural language. Instead of relying on keywords or knowing solution names, I can describe the workflow or problem I’m trying to solve, and the Assistant can recommend relevant solutions and summarize how they’re used.
 
-The Assistant helps users discover and learn about solutions using natural language.
-
-Instead of relying on keywords or knowing solution names, I can describe the workflow or problem I’m trying to solve, and the Assistant can recommend relevant solutions and summarize how they’re used.
+In the June release we’re updating it to leverage the new AI assistant components in the Maps SDK for JavaScript seen here. This helps create a more consistent assistant experience across ArcGIS applications, while tailoring the behavior specifically for ArcGIS Solutions.
 
 ## Build Your Own Solution
 
 **_(Click New Conversation)_**
 
-Of course, we know we can’t build a solution for every possible scenario.
-
 There are nearly endless use cases for geospatial solutions across the industries we support, and we also see growing competition from point solutions—many of which are built on maps and location data.
 
-Over time, we’ve identified common, repeatable patterns—like inspections, inventories, and reporting workflows—that apply across many use cases.
+We know we cannot build every solution, but over time we have identified common, repeatable patterns we can leverage and apply to a variety of use cases. 
 
 **_(Click “I want to build my own solution” prompt)_**
 
-The new Build Your Own Solution capability gives users a way to apply those patterns and turn an idea into a deployable solution.
+So to support, in the June release we are also introducing an exciting new feature that will allow users to build their own solution. Allowing them to leverage these patterns to turn an idea into a deployable solution in a matter of minutes.
 
 The workflow starts by describing the use case.
 
 **_(Enter use case: “I want to inspect my bus stops and assess their ADA compliance”)_**
 
-Based on that description, the Assistant matches the use case to a set of predefined patterns and asks me to select the one that best fits.
+Based on that description, the Assistant matches the use case to a set of predefined patterns and asks the user to select the one that best fits.
 
 **_(Select inspection pattern and click Submit)_**
 
