@@ -94,9 +94,9 @@ This helps users take advantage of existing solutions when they apply, while sti
 
 When I continue, the assistant begins generating a solution design. The assistant is taking the workflow I described and applying guidance from the pattern to assemble a complete design. This includes updating the solution name and description, defining the items that will be included, and generating an initial schema for the feature layers, including the field names, types, descriptions, and any domains.
 
-The pattern provides the structure for what needs to be included and the assistant adapts those details to fit my specific use case.
+The pattern provides the structure for what needs to be included and the assistant adapts those details to fit the specific use case.
 
-Nothing is created yet. What’s generated here is a draft design that I can review and refine before deployment.
+Items are not being created yet. What’s generated here is a draft design that I can review and refine before deployment.
 
 **_(Solution Builder UI appears)_**
 
