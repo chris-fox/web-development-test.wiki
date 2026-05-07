@@ -111,14 +111,19 @@ Changes can be made directly in the UI or conversationally through the assistant
 
 This allows users to quickly iterate on the design until it meets their needs. When they’re happy with the design, they can deploy the solution.
 
+
 **_(Click Deploy)_**
 
-# Deploy solution
+## Deploy solution and localized solutions
 
-This is the point where the Solutions app creates all of the maps, layers, apps, and supporting content defined in the design.
+At this point, the deployment experience is consistent with other ArcGIS Solutions. The Solutions app is now creating all of the content defined in the solution design, including the apps, maps, and layers.
 
-**_(Show localized solution example)_**
+**_(Show localized solution example in separate tab)_**
 
-Another benefit of this approach is support for multiple languages. Users can interact with the Assistant and generate solution content in their own language, helping us reach a global audience.
+While that’s deploying, I want to highlight another benefit of this capability.
 
-When deployment completes, I’m taken directly into the deployed solution page and can begin configuring and using the solution immediately.
+Because users interact with the Assistant in their own language, they can generate solution content that reflects not only that language, but also their local standards, terminology, and practices. This goes beyond language alone and allows solutions to better align with how work is done in different regions—something our existing solutions don’t fully support today.
+
+**_(Go back to original tab)_**
+
+When deployment completes, I’m taken directly to the deployed solution page. Everything that was reviewed and refined in the solution design is now created and ready to use.
