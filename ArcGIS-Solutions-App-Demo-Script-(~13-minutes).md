@@ -78,15 +78,15 @@ A pattern we see all the time is a GIS professional being asked by a business te
 
 In many cases, the hardest part isn’t the technology — it’s quickly turning an idea into something concrete that people can react to, refine, and improve.
 
-Let’s walk through that scenario. A transit team comes to a GIS professional in the morning and says: “We need a better way to inspect our bus stops and understand ADA compliance.” There isn’t a perfect, out‑of‑the‑box solution for that exact need — but there is a clear workflow.
+Let’s walk through that scenario. The transit team comes to a GIS professional in the morning and says: “We need a better way to inspect our bus stops and understand ADA compliance.” There isn’t a perfect, out‑of‑the‑box solution for that exact need — but there is a clear workflow.
 
 **_(Click “I want to build my own solution” prompt)_**
 
-To better support this scenario, the June release introduces a new Build Your Own Solution capability that allows users to leverage these patterns and turn ideas into deployable solutions in minutes.
-
-**_(Enter use case: “I want to inspect my bus stops and assess their ADA compliance”)_**
+To better support this scenario, the June release introduces a new Build Your Own Solution capability that allows users to turn ideas into deployable solutions in minutes.
 
 Instead of starting with data models or app configuration, the GIS professional simply describes the need in plain language.
+
+**_(Enter use case: “I want to inspect my bus stops and assess their ADA compliance”)_**
 
 Based on that description, the assistant recognizes this as a common inspection workflow and suggests an inspection pattern that’s grounded in ArcGIS best practices.
 
