@@ -72,17 +72,25 @@ In the June release, we’re updating the assistant to leverage the new AI compo
 
 **_(Click New Conversation)_**
 
-While our solutions address a wide range of common workflows, we know we can’t build a solution for every use case. As we’ve developed our solutions, we’ve identified common, repeatable patterns that can be applied across many workflows and industries.
+While our solutions address a wide range of common workflows, we know we can’t build a solution for every use case.
+
+A pattern we see all the time is a GIS professional being asked by a business team, “Can we do something like this with GIS?”
+
+In many cases, the hardest part isn’t the technology — it’s quickly turning an idea into something concrete that people can react to, refine, and improve.
+
+Let’s walk through that scenario. A transit team comes to a GIS professional in the morning and says: “We need a better way to inspect our bus stops and understand ADA compliance.” There isn’t a perfect, out‑of‑the‑box solution for that exact need — but there is a clear workflow.
 
 **_(Click “I want to build my own solution” prompt)_**
 
-To better support these scenarios, the June release introduces a new Build Your Own Solution capability that allows users to leverage these patterns and turn ideas into deployable solutions in minutes.
+To better support this scenario, the June release introduces a new Build Your Own Solution capability that allows users to leverage these patterns and turn ideas into deployable solutions in minutes.
 
 **_(Enter use case: “I want to inspect my bus stops and assess their ADA compliance”)_**
 
-The workflow starts by describing the use case.
+Instead of starting with data models or app configuration, the GIS professional simply describes the need in plain language.
 
-The assistant uses that description to identify relevant patterns and, when more than one applies, presents the available options for the user to select from.
+Based on that description, the assistant recognizes this as a common inspection workflow and suggests an inspection pattern that’s grounded in ArcGIS best practices.
+
+These patterns represent what we’ve learned from building and supporting hundreds of solutions across industries — they provide structure without prescribing the outcome.
 
 **_(Select inspection pattern and click Submit)_**
 
