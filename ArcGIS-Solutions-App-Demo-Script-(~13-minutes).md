@@ -88,9 +88,7 @@ Instead of starting with data models or app configuration, the GIS professional 
 
 **_(Enter use case: “I want to inspect my bus stops and assess their ADA compliance”)_**
 
-Based on that description, the assistant recognizes this as a common inspection workflow and suggests an inspection pattern that’s grounded in ArcGIS best practices.
-
-These patterns represent what we’ve learned from building and supporting hundreds of solutions across industries — they provide structure without prescribing the outcome.
+Based on that description, the assistant recognizes this as a common inspection workflow and suggests an field inspection pattern that’s grounded in ArcGIS best practices. These patterns represent what we’ve learned from building and supporting hundreds of solutions across industries.
 
 **_(Select inspection pattern and click Submit)_**
 
