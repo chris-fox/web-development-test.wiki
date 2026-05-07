@@ -1,4 +1,4 @@
-# Introduction & Context (~1 minute)
+# Introduction (~1 minute)
 
 **_(Open ArcGIS Solutions app)_**
 
@@ -134,3 +134,11 @@ When deployment completes, I’m taken directly to the deployed solution page, w
 I can open one of the information products and start working with it, for example, let's look at the Field Map in the map viewer and create some new data.
 
 **_(Add a new feature and related inspection)_**
+
+# Conclusion
+
+Today, we’ve shown how the updated ArcGIS Solutions app helps users more easily discover, deploy, and manage solutions, and how the Solutions assistant extends that experience.
+
+With Build Your Own Solution, users can move from an idea to a working solution using proven patterns, and shape the design to fit their specific workflows, standards, and practices.
+
+This is a foundation we’ll continue to build on, and we’re excited to see the new ways our users apply ArcGIS to solve real‑world challenges.
