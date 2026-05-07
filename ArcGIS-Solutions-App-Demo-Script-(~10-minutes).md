@@ -84,7 +84,7 @@ In the June release we are introducing an exciting new feature that will allow u
 
 The workflow starts by describing the use case.
 
-Based on the description, the assistant matches the use case to a set of predefined patterns. If more than one patterns could fit the use case, the Assistant will present the options to choose from.
+The assistant uses the description to identify relevant predefined patterns and, when more than one applies, presents those options for the user to select from.
 
 **_(Select inspection pattern and click Submit)_**
 
