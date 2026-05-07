@@ -76,9 +76,9 @@ While our solutions address a wide range of common workflows, we know we can’t
 
 A pattern we see all the time is a GIS professional being asked by a business team, “Can we do something like this with GIS?”
 
-In many cases, the hardest part isn’t the technology — it’s quickly turning an idea into something concrete that people can react to, refine, and improve.
+In many cases, the hardest part isn’t the technology, it’s quickly turning an idea into something concrete that people can react to, refine, and improve.
 
-Let’s walk through that scenario. The transit team comes to a GIS professional in the morning and says: “We need a better way to inspect our bus stops and understand ADA compliance.” There isn’t a perfect, out‑of‑the‑box solution for that exact need — but there is a clear workflow.
+Let’s walk through that scenario. The transit team comes to a GIS professional in the morning and says: “We need a better way to inspect our bus stops and understand ADA compliance.” There isn’t a perfect, out‑of‑the‑box solution for that exact need, but there is a clear workflow.
 
 **_(Click “I want to build my own solution” prompt)_**
 
