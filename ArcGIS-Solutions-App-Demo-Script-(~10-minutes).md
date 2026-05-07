@@ -6,9 +6,9 @@ The ArcGIS Solutions app is where users discover, deploy, and manage industry‑
 
 We first released the Solutions app six years ago, and since then it’s been used by more than 25,000 organizations to deploy over 175,000 solutions in ArcGIS Online alone, and many more in ArcGIS Enterprise.
 
-In the February update of ArcGIS Online, we delivered a major update to the Solutions app focused on making it easier to discover solutions, get started after deployment, and manage them over time.
+In the February update of ArcGIS Online, we delivered a major update to the Solutions app focused on making it easier to discover solutions and manage them after deployment.
 
-Today, I’ll highlight some of these new features and demo some new capabilities coming in the June update.
+Today, I’ll highlight some of these enhancements and demo some new capabilities coming in the June update.
 
 # February Release Overview (~3 minutes)
 
@@ -90,31 +90,30 @@ If the use case closely aligns with an existing ArcGIS Solution, the assistant r
 
 This helps users take advantage of existing solutions when they apply, while still keeping them in control.
 
+
 ## Generate solution design
 
-When I continue, the assistant begins generating a solution design. The assistant is taking the workflow I described and applying guidance from the pattern to assemble a complete design. This includes updating the solution name and description, defining the items that will be included, and generating an initial schema for the feature layers, including the field names, types, descriptions, and any domains.
+If they choose to continue, the assistant begins generating a solution design. It takes their use case and applies guidance from the selected pattern to assemble a complete design. This includes updating the solution name and description, defining the items that will be included, and generating an initial schema for the feature layers including field names, types, descriptions, and domains.
 
-The pattern provides the structure for what needs to be included and the assistant adapts those details to fit the specific use case.
+The pattern provides the structure for what needs to be included, and the assistant adapts those details to fit the specific use case.
 
-Items are not being created yet. What’s generated here is a draft design that I can review and refine before deployment.
+Items are not being created yet. What’s generated here is a solution draft that users can review and refine before deploying the solution.
 
-**_(Solution Builder UI appears)_**
+**_(Solution Builder UI displays)_**
 
 ## Iterate on design
 
-Once the draft is ready, I can review and edit it.
+From here, users can review the solution and item names and descriptions, as well as the proposed feature layer schema.
 
-I can adjust the solution and item names, review the layer schema, and make changes either directly in the UI or conversationally through the Assistant—for example, by adding or updating fields.
+Changes can be made directly in the UI or conversationally through the assistant, for example, by adding or adjusting fields.
 
-**_(Demo schema change through Assistant)_**
+**_(Demo schema change through assistant)_**
 
-This allows users to iterate on the design until it meets their needs.
-
-When I’m satisfied, I can deploy the solution.
-
-# Deploy solution
+This allows users to quickly iterate on the design until it meets their needs. When they’re happy with the design, they can deploy the solution.
 
 **_(Click Deploy)_**
+
+# Deploy solution
 
 This is the point where the Solutions app creates all of the maps, layers, apps, and supporting content defined in the design.
 
