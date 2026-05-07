@@ -135,10 +135,8 @@ I can open one of the information products and start working with it, for exampl
 
 **_(Add a new feature and related inspection)_**
 
-# Conclusion
+# Conclusion (~1 minute)
 
 Today, we’ve shown how the updated ArcGIS Solutions app helps users more easily discover, deploy, and manage solutions, and how the Solutions assistant extends that experience.
 
-With Build Your Own Solution, users can move from an idea to a working solution using proven patterns, and shape the design to fit their specific workflows, standards, and practices.
-
-This is a foundation we’ll continue to build on, and we’re excited to see the new ways our users apply ArcGIS to solve real‑world challenges.
+With Build Your Own Solution, users can move from an idea to a working solution using proven patterns, while shaping the design to fit their specific workflows, standards, and practices. With this feature we’re excited to see the innovative solutions our users create to apply ArcGIS to solve real‑world challenges.
