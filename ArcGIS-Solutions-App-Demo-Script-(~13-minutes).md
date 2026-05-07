@@ -70,13 +70,13 @@ In the June release, we’re updating the assistant to leverage the new AI compo
 
 ## Build Your Own Solution
 
-**_(Click New Conversation)_**
-
 While our solutions address a wide range of common workflows, we know we can’t build a solution for every use case.
 
 A pattern we see all the time is a GIS professional being asked by a business team, “Can we do something like this with GIS?”
 
 In many cases, the hardest part isn’t the technology, it’s quickly turning an idea into something concrete that people can react to, refine, and improve.
+
+**_(Click New Conversation)_**
 
 Let’s walk through that scenario. The transit team comes to a GIS professional in the morning and says: “We need a better way to inspect our bus stops and understand ADA compliance.” There isn’t a perfect, out‑of‑the‑box solution for that exact need, but there is a clear workflow.
 
