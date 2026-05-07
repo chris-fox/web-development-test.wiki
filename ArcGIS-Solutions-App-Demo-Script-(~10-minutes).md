@@ -111,12 +111,11 @@ Changes can be made directly in the UI or conversationally through the assistant
 
 This allows users to quickly iterate on the design until it meets their needs. When they’re happy with the design, they can deploy the solution.
 
-
 **_(Click Deploy)_**
 
 ## Deploy solution and localized solutions
 
-At this point, the deployment experience is consistent with other ArcGIS Solutions. The Solutions app is now creating all of the content defined in the solution design, including the apps, maps, and layers.
+At this point, the deployment experience is consistent with other solutions. The Solutions app is now creating all of the content defined in the solution design, including the apps, maps, and layers.
 
 **_(Show localized solution example in separate tab)_**
 
