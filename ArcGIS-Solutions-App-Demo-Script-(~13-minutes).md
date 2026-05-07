@@ -136,9 +136,17 @@ When deployment completes, I’m taken directly to the deployed solution page, w
 
 **_(Open the Field Maps map in the map viewer)_**
 
-I can open one of the information products and start working with it, for example, let's look at the Field Map in the map viewer and create some new data.
+I can open one of the information products and start working with it, for example, let's look at the Field Map in the map viewer and create some new data. 
 
 **_(Add a new feature and related inspection)_**
+
+This is where the conversation with stakeholders changes. Instead of talking abstractly about what’s possible, they’re interacting with real apps, seeing real data, and reacting to actual workflows.
+
+That feedback, what’s missing, what needs to change, what could come next becomes immediately clear.
+
+From here, there are two common paths.
+- The GIS professional can take this deployed solution and continue to evolve it using the full set of ArcGIS tools, modifying the schema, adding new information products, integrating additional data, or refining apps to meet production needs.
+- Or because the assistant makes it so fast to go from idea to deployment, they can just as easily start again, incorporating what they learned and deploying a revised version.
 
 # Conclusion (~1 minute)
 
