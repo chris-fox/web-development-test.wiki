@@ -92,18 +92,15 @@ This helps users take advantage of existing solutions when they apply, while sti
 
 ## Solution Draft Design
 
-If the user continues, the Assistant will generate a **draft solution design** based on the selected pattern and my use case.
+When I continue, the assistant begins generating a solution design. The assistant is taking the workflow I described and applying guidance from the pattern to assemble a complete design. This includes updating the solution name and description, defining the items that will be included, and generating an initial schema for the feature layers, including the field names, types, descriptions, and any domains.
 
-This draft includes:
-- A proposed solution name and description
-- The items that would be created
-- And an initial layer schema to support the workflow
+The pattern provides the structure for what needs to be included and the assistant adapts those details to fit my specific use case.
 
-At this stage, nothing is created yet. This is a design I can review and refine before deployment.
+Nothing is created yet. What’s generated here is a draft design that I can review and refine before deployment.
 
 **_(Solution Builder UI appears)_**
 
-## Review, Iterate, and Deploy
+## Iterate on design
 
 Once the draft is ready, I can review and edit it.
 
@@ -114,6 +111,8 @@ I can adjust the solution and item names, review the layer schema, and make chan
 This allows users to iterate on the design until it meets their needs.
 
 When I’m satisfied, I can deploy the solution.
+
+# Deploy solution
 
 **_(Click Deploy)_**
 
