@@ -96,6 +96,8 @@ If the use case closely aligns with an existing ArcGIS Solution, the assistant r
 
 This helps users take advantage of existing solutions when they apply, while still keeping them in control.
 
+**_(Click Submit to continue)_**
+
 ## Generate solution design
 
 If they choose to continue, the assistant begins generating a solution design. It takes their use case and applies guidance from the selected pattern to assemble a complete design. This includes updating the solution name and description, defining the items that will be included, and generating an initial schema for the feature layers including field names, types, descriptions, and domains.
@@ -130,13 +132,13 @@ Because users interact with the Assistant in their own language, they can genera
 
 **_(Go back to original tab)_**
 
-When deployment completes, I’m taken directly to the deployed solution page, where all the items defined in the design are now live and ready to use.
+When deployment completes, I’m taken directly to the deployed solution page, where all the items defined in the design are now live and ready to use. In our scenario, this happens the same day the request comes in. The GIS professional can now walk into a meeting and say, “Here’s a working version of what we discussed.”
 
 ## Demo use of items
 
 **_(Open the Field Maps map in the map viewer)_**
 
-I can open one of the information products and start working with it, for example, let's look at the Field Map in the map viewer and create some new data. 
+Let's look at the Field Map in the map viewer and create some new data. 
 
 **_(Add a new feature and related inspection)_**
 
