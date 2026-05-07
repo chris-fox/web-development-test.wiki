@@ -132,7 +132,7 @@ Because users interact with the Assistant in their own language, they can genera
 
 **_(Go back to original tab)_**
 
-When deployment completes, I’m taken directly to the deployed solution page, where all the items defined in the design are now live and ready to use. In our scenario, this happens the same day the request comes in. The GIS professional can now walk into a meeting and say, “Here’s a working version of what we discussed.”
+When deployment completes, I’m taken directly to the deployed solution page, where all the items defined in the design are now live and ready to use. In our scenario, this happens the same day the request comes in. The GIS professional can now walk into a meeting with the transit team and say, “Here’s a working version of what we discussed.”
 
 ## Demo use of items
 
@@ -144,10 +144,10 @@ Let's look at the Field Map in the map viewer and create some new data.
 
 This is where the conversation with stakeholders changes. Instead of talking abstractly about what’s possible, they’re interacting with real apps, seeing real data, and reacting to actual workflows.
 
-Now what’s missing, what needs to change, what could come next becomes immediately clear.
+What’s missing, what needs to change, what could come next becomes immediately clear.
 
 From here, there are two common paths.
-- The GIS professional can take this deployed solution and continue to evolve it using the full set of ArcGIS tools, modifying the schema, adding new information products, integrating additional data, or refining apps to meet production needs.
+- The GIS professional can take this deployed solution and continue to evolve it using the full set of ArcGIS tools, modifying the schema, adding new information products, integrating additional data, or refining apps to meet their needs.
 - Or because the assistant makes it so fast to go from idea to deployment, they can just as easily start again, incorporating what they learned and deploying a revised version.
 
 # Conclusion (~1 minute)
