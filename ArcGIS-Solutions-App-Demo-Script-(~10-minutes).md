@@ -90,7 +90,7 @@ If the use case closely aligns with an existing ArcGIS Solution, the assistant r
 
 This helps users take advantage of existing solutions when they apply, while still keeping them in control.
 
-## Solution Draft Design
+## Generate solution design
 
 When I continue, the assistant begins generating a solution design. The assistant is taking the workflow I described and applying guidance from the pattern to assemble a complete design. This includes updating the solution name and description, defining the items that will be included, and generating an initial schema for the feature layers, including the field names, types, descriptions, and any domains.
 
