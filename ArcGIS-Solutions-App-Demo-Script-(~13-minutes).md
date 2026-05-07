@@ -52,7 +52,7 @@ We also added a new Resources page, which centralizes access to:
 
 This page helps users quickly find the right help and learning resources in one place, reducing time spent searching across multiple ArcGIS sites.
 
-# ArcGIS Solutions assistant (~7 minutes)
+# ArcGIS Solutions assistant (~8 minutes)
 
 ## Introduction
 
@@ -89,7 +89,6 @@ The assistant uses that description to identify relevant patterns and, when more
 If the use case closely aligns with an existing ArcGIS Solution, the assistant recommends that solution and gives the user the option to use it or continue building their own.
 
 This helps users take advantage of existing solutions when they apply, while still keeping them in control.
-
 
 ## Generate solution design
 
