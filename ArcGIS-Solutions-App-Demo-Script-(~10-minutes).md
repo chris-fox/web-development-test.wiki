@@ -131,6 +131,6 @@ When deployment completes, I’m taken directly to the deployed solution page, w
 
 **_(Open the Field Maps map in the map viewer)_**
 
-I can open one of the information products and start working with it, for example, using map viewer to add a new feature and see how the layers and fields we defined come together in practice.
+I can open one of the information products and start working with it, for example, using let's look at the Field Map in the map viewer and create some new data.
 
-**_(Add a new feature and highlight the )_**
+**_(Add a new feature and related inspection)_**
