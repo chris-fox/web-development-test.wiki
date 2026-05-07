@@ -125,4 +125,12 @@ Because users interact with the Assistant in their own language, they can genera
 
 **_(Go back to original tab)_**
 
-When deployment completes, I’m taken directly to the deployed solution page. Everything that was reviewed and refined in the solution design is now created and ready to use.
+When deployment completes, I’m taken directly to the deployed solution page, where all the items defined in the design are now live and ready to use.
+
+## Demo use of items
+
+**_(Open the Field Maps map in the map viewer)_**
+
+I can open one of the information products and start working with it, for example, using map viewer to add a new feature and see how the layers and fields we defined come together in practice.
+
+**_(Add a new feature and highlight the )_**
