@@ -142,7 +142,7 @@ I can open one of the information products and start working with it, for exampl
 
 This is where the conversation with stakeholders changes. Instead of talking abstractly about what’s possible, they’re interacting with real apps, seeing real data, and reacting to actual workflows.
 
-That feedback, what’s missing, what needs to change, what could come next becomes immediately clear.
+Now what’s missing, what needs to change, what could come next becomes immediately clear.
 
 From here, there are two common paths.
 - The GIS professional can take this deployed solution and continue to evolve it using the full set of ArcGIS tools, modifying the schema, adding new information products, integrating additional data, or refining apps to meet production needs.
