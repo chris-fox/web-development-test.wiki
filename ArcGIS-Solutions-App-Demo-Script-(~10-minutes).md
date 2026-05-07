@@ -60,37 +60,37 @@ Next, let’s take a look at the ArcGIS Solutions assistant.
 
 **_(Open ArcGIS Solutions Assistant)_**
 
-The ArcGIS Solutions assistant builds on the experiences we’ve demonstrated by adding a conversational way to work within the app.
+The ArcGIS Solutions assistant builds on the experiences by providing an in‑app, conversational helper that supports users as they work with solutions.
 
 **_(Describe a use case: “I need help administering elections in my community”)_**
 
-The Assistant was introduced in the February release and helps users discover and learn about solutions using natural language. Instead of relying on keywords or knowing solution names, I can describe the workflow or problem I’m trying to solve, and the Assistant can recommend relevant solutions and summarize how they’re used.
+The assistant was introduced in the February release and helps users discover and learn about solutions using natural language. Instead of relying on keywords or knowing solution names, I can describe the workflow or problem I’m trying to solve, and the assistant can recommend relevant solutions and summarize how they’re used.
 
-In the June release, we’re updating the Assistant to leverage the new AI components in the Maps SDK for JavaScript shown here. This helps create a more consistent experience across ArcGIS applications, while allowing us to tailor the behavior specifically for ArcGIS Solutions.
+In the June release, we’re updating the assistant to leverage the new AI components in the Maps SDK for JavaScript shown here. This helps create a more consistent experience across ArcGIS applications, while allowing us to tailor the behavior specifically for ArcGIS Solutions.
 
 ## Build Your Own Solution
 
 **_(Click New Conversation)_**
 
-While discovering existing solutions is often enough, users sometimes have a specific need that doesn’t fit an existing solution.
+While discovering existing solutions is often enough, sometimes users have a specific need that doesn’t fit an existing solution.
 
 We know we can’t build a solution for every use case, but we have identified common, repeatable patterns we can leverage and apply to a variety of use cases. 
 
 **_(Click “I want to build my own solution” prompt)_**
 
-In the June release we are also introducing an exciting new feature that will allow users to build their own solution. Allowing them to leverage these patterns to turn an idea into a deployable solution in a matter of minutes.
+In the June release we are introducing an exciting new feature that will allow users to build their own solution. Allowing them to leverage these patterns to turn an idea into a deployable solution in a matter of minutes.
 
 **_(Enter use case: “I want to inspect my bus stops and assess their ADA compliance”)_**
 
 The workflow starts by describing the use case.
 
-Based on that description, the Assistant matches the use case to a set of predefined patterns and asks the user to select the one that best fits.
+Based on the description, the assistant matches the use case to a set of predefined patterns. If more than one patterns could fit the use case, the Assistant will present the options to choose from.
 
 **_(Select inspection pattern and click Submit)_**
 
-If the use case closely aligns with an existing ArcGIS Solution, the Assistant will recommend the solution and give the user the option to use it instead or continue building their own.
+If the use case closely aligns with an existing ArcGIS Solution, the Assistant will recommend the solution and give the user the option to use it or continue building their own.
 
-This helps users avoid recreating something that already exists, while still keeping them in control.
+This helps users take advantage of existing solutions when they apply, while still giving them full control over how they proceed.
 
 ## Solution Draft Design
 
