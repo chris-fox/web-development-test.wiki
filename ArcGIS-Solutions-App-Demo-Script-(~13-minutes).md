@@ -67,9 +67,7 @@ In the June release, we’re updating the assistant to leverage the new AI compo
 
 While our solutions address a wide range of common workflows, we know we can’t build a solution for every use case.
 
-A pattern we see all the time is a GIS professional being asked by a business team, “Can we do something like this with GIS?”
-
-In many cases, the hardest part isn’t the technology, it’s quickly turning an idea into something concrete that people can react to, refine, and improve.
+We also know it is very common for GIS professional to be asked “Can we do something like this with GIS?” from the business teams they support. In many cases, the hardest part isn’t the technology, it’s quickly turning an idea into something concrete that people can react to, refine, and improve.
 
 **_(Click New Conversation)_**
 
@@ -115,7 +113,7 @@ This is where the GIS professional sanity‑checks the solution before deploying
 
 ## Deploy solution and localized solutions
 
-At this point, the deployment experience is consistent with other solutions. The Solutions app is now creating all of the content defined in the solution design, including the apps, maps, and layers.
+At this point, the deployment experience is the same as all other solutions. The Solutions app is creating all of the content defined in the solution design, including the apps, maps, and layers.
 
 **_(Show localized solution example in separate tab)_**
 
@@ -125,7 +123,7 @@ Because users interact with the Assistant in their own language, they can genera
 
 **_(Go back to original tab)_**
 
-When deployment completes, I’m taken directly to the deployed solution page, where all the items are now live and ready to use. So for the GIS Professional, this happened in minutes, not days. They can now walk into a meeting with the transit team and say, “Here’s a working version of what we discussed.”
+When deployment completes, I’m taken directly to the deployed solution page, where all the items are live and ready to use. So for the GIS Professional, this happened in minutes, not days. They can now walk into a meeting with the transit team and say, “Here’s a working version of what we discussed.”
 
 ## Demo use of items
 
