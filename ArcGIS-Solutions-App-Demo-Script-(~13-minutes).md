@@ -114,7 +114,7 @@ Changes can be made directly in the UI or conversationally through the assistant
 
 **_(Demo schema change through assistant)_**
 
-This allows users to quickly iterate on the design until it meets their needs. When they’re happy with the design, they can deploy the solution.
+This is where the GIS professional sanity‑checks the solution before deploying it, making sure it aligns with what they heard from the transit team earlier that day. When they’re happy with the design, they can deploy the solution.
 
 **_(Click Deploy)_**
 
