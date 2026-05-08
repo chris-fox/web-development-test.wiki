@@ -27,9 +27,7 @@ Once I’ve evaluated the solution and I am ready to use it, I can deploy it dir
 
 **_(Show deployed solution page)_**
 
-A common question we hear from users is, “I deployed a solution…how do I get started?”
-
-To address that, we introduced a new deployed solution page. This is what users see immediately after deployment, and it shows everything that was created with the solution such as the apps, maps, layers, and other supporting items.
+A common question we hear from users is, “I deployed a solution—how do I get started?” That’s exactly what the new deployed solution page is designed to answer. This page display after deployment, and it shows everything that was created with the solution such as the apps, maps, layers, and other supporting items.
 
 From here, I get direct links to help documentation and quick access to management and configuration tools, including the new rename items tool.
 
@@ -47,7 +45,7 @@ We also added a new Resources page, which centralizes access to:
 - Esri Community and ArcGIS Ideas
 - And technical support
 
-This page helps users quickly find the right help and learning resources in one place, reducing time spent searching across multiple ArcGIS sites.
+This helps users find the right help in one place, without jumping across ArcGIS sites.
 
 # ArcGIS Solutions assistant (~8 minutes)
 
@@ -95,7 +93,7 @@ This helps users take advantage of existing solutions when they apply, while sti
 
 ## Generate solution design
 
-If they choose to continue, the assistant begins generating a solution design. It takes the use case and applies guidance from the selected pattern to assemble a complete design. This includes updating the solution name and description, defining the included items, and generating an initial schema for the feature layers including field names, descriptions, and domains.
+If they choose to continue, the assistant begins generating a solution design. It takes the use case and applies guidance from the selected pattern to assemble a complete design. This includes updating the solution name and description, defining the included items, and generating an initial schema for the feature layers.
 
 The pattern provides the structure for what is included, and the assistant adapts the details to fit the specific use case.
 
@@ -123,7 +121,7 @@ At this point, the deployment experience is consistent with other solutions. The
 
 While that’s deploying, I want to highlight another benefit of this capability.
 
-Because users interact with the Assistant in their own language, they can generate solution content that reflects not only that language, but also their local standards, terminology, and practices. This goes beyond language alone and allows solutions to better align with how work is done in different regions—something our existing solutions don’t fully support today.
+Because users interact with the Assistant in their own language, they can generate solution content that reflects not only that language, but also their local standards, terminology, and practices. This goes beyond translation and helps solutions better reflect how work is done in different regions.
 
 **_(Go back to original tab)_**
 
@@ -142,8 +140,8 @@ This is where the conversation with stakeholders changes. Instead of talking abs
 What’s missing, what needs to change, what could come next becomes immediately clear.
 
 From here, there are two common paths.
-- The GIS professional can take this deployed solution and continue to evolve it using the full set of ArcGIS tools, modifying the schema, adding new information products, integrating additional data, or refining apps to meet their needs.
-- Or because the assistant makes it so fast to go from idea to deployment, they can just as easily start again, incorporating what they learned and deploying a revised version.
+- The GIS professional can extent the deployed solution using the full set of ArcGIS tools and capabilities to modifying the schema, refine the maps and apps or add new information products to meet their needs.
+- Or because the assistant makes it so fast to go from idea to deployment, start again with what they learned and deploy a refined version.
 
 # Conclusion (~1 minute)
 
