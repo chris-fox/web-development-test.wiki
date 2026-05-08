@@ -125,7 +125,7 @@ Because users interact with the Assistant in their own language, they can genera
 
 When deployment completes, I’m taken directly to the deployed solution page, where all the items are live and ready to use. So for the GIS Professional, this happened in minutes, not days. They can now walk into a meeting with the transit team and say, “Here’s a working version of what we discussed.”
 
-## Demo use of items
+## Demo use of items (1 minute)
 
 **_(Open the Field Maps map in the map viewer)_**
 
@@ -138,7 +138,7 @@ This is where the conversation with stakeholders changes. Instead of talking abs
 What’s missing, what needs to change, what could come next becomes immediately clear.
 
 From here, there are two common paths.
-- The GIS professional can extent the deployed solution using the full set of ArcGIS tools and capabilities to modifying the schema, refine the maps and apps or add new information products to meet their needs.
+- The GIS professional can extent the deployed solution using the full set of ArcGIS tools and capabilities to modify the schema, refine the maps and apps, and add new information products to meet their needs.
 - Or because the assistant makes it so fast to go from idea to deployment, start again with what they learned and deploy a refined version.
 
 # Conclusion (~1 minute)
