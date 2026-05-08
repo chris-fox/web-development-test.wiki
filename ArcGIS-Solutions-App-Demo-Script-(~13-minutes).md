@@ -88,7 +88,7 @@ Instead of starting with data models or app configuration, the GIS professional 
 
 **_(Enter use case: “I want to inspect my bus stops and understand ADA compliance”)_**
 
-Based on that description, the assistant recognizes this as a common inspection workflow and suggests an field inspection pattern that’s grounded in ArcGIS best practices. These patterns represent what we’ve learned from building and supporting hundreds of solutions across industries.
+Based on that description, the assistant recognizes this as a common inspection workflow and selects a field inspection solution pattern that’s grounded in ArcGIS best practices. These patterns represent what we’ve learned from building and supporting hundreds of solutions across industries.
 
 If the use case closely aligns with an existing ArcGIS Solution, the assistant recommends that solution and gives the user the option to use it or continue building their own.
 
@@ -98,9 +98,9 @@ This helps users take advantage of existing solutions when they apply, while sti
 
 ## Generate solution design
 
-If they choose to continue, the assistant begins generating a solution design. It takes the use case and applies guidance from the selected pattern to assemble a complete design. This includes updating the solution name and description, defining the included items, and generating an initial schema for the feature layers including field names, types, descriptions, and domains.
+If they choose to continue, the assistant begins generating a solution design. It takes the use case and applies guidance from the selected pattern to assemble a complete design. This includes updating the solution name and description, defining the included items, and generating an initial schema for the feature layers including field names, descriptions, and domains.
 
-The pattern provides the structure for what needs to be included, and the assistant adapts those details to fit the specific use case.
+The pattern provides the structure for what is included, and the assistant adapts the details to fit the specific use case.
 
 Items are not being created yet. What’s generated here is a solution draft that users can review and refine before deploying the solution.
 
