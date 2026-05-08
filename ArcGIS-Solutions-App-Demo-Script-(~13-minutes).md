@@ -19,8 +19,7 @@ The first enhancement I want to highlight is the new solution details page. This
 From here, I can quickly:
 - Understand what the solution does and how it’s used
 - Learn more through documentation and videos
-- Review what will be deployed and what’s required
-- Read about what’s new and discover related solutions
+- Review what will be deployed, what’s required, and what’s new
 
 Once I’ve evaluated the solution and I am ready to use it, I can deploy it directly from this page. 
 
