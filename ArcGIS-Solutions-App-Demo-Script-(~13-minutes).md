@@ -111,7 +111,7 @@ This is where the GIS professional sanity‑checks the solution before deploying
 
 **_(Click Deploy)_**
 
-## Deploy solution and localized solutions (1 minute)
+## Deploy solution and localized solutions (60 seconds)
 
 At this point, the deployment experience is the same as all other solutions. The Solutions app is creating all of the content defined in the solution design, including the apps, maps, and layers.
 
