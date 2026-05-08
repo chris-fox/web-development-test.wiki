@@ -125,7 +125,7 @@ Because users interact with the Assistant in their own language, they can genera
 
 **_(Go back to original tab)_**
 
-When deployment completes, I’m taken directly to the deployed solution page, where all the items defined in the design are now live and ready to use. So for the GIS Professional, this happens in minutes, not days. The GIS professional can now walk into a meeting with the transit team and say, “Here’s a working version of what we discussed.”
+When deployment completes, I’m taken directly to the deployed solution page, where all the items are now live and ready to use. So for the GIS Professional, this happened in minutes, not days. They can now walk into a meeting with the transit team and say, “Here’s a working version of what we discussed.”
 
 ## Demo use of items
 
