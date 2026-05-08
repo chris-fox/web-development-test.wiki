@@ -99,7 +99,7 @@ Items are not being created yet. What’s generated here is a solution draft tha
 
 **_(Solution Builder UI displays)_**
 
-## Iterate on design
+## Iterate on design (1 minute)
 
 From here, users can review the solution and item names and descriptions, as well as the proposed feature layer schema.
 
