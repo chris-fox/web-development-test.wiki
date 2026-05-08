@@ -135,7 +135,7 @@ Let's look at the Field Map in the map viewer and create some new data.
 
 This is where the conversation with stakeholders changes. Instead of talking abstractly about what’s possible, they’re interacting with real apps, seeing real data, and reacting to actual workflows.
 
-What’s missing, what needs to change, what could come next becomes immediately clear.
+It becomes much easier to see what works, what doesn’t, and what is missing.
 
 From here, there are two common paths.
 - The GIS professional can extent the deployed solution using the full set of ArcGIS tools and capabilities to modify the schema, refine the maps and apps, and add new information products to meet their needs.
