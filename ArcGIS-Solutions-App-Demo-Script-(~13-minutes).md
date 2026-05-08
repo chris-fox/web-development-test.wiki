@@ -98,7 +98,7 @@ This helps users take advantage of existing solutions when they apply, while sti
 
 ## Generate solution design
 
-If they choose to continue, the assistant begins generating a solution design. It takes their use case and applies guidance from the selected pattern to assemble a complete design. This includes updating the solution name and description, defining the items that will be included, and generating an initial schema for the feature layers including field names, types, descriptions, and domains.
+If they choose to continue, the assistant begins generating a solution design. It takes the use case and applies guidance from the selected pattern to assemble a complete design. This includes updating the solution name and description, defining the included items, and generating an initial schema for the feature layers including field names, types, descriptions, and domains.
 
 The pattern provides the structure for what needs to be included, and the assistant adapts those details to fit the specific use case.
 
@@ -130,7 +130,7 @@ Because users interact with the Assistant in their own language, they can genera
 
 **_(Go back to original tab)_**
 
-When deployment completes, I’m taken directly to the deployed solution page, where all the items defined in the design are now live and ready to use. In our scenario, this happens the same day the request comes in. The GIS professional can now walk into a meeting with the transit team and say, “Here’s a working version of what we discussed.”
+When deployment completes, I’m taken directly to the deployed solution page, where all the items defined in the design are now live and ready to use. So for the GIS Professional, this happens in minutes, not days. The GIS professional can now walk into a meeting with the transit team and say, “Here’s a working version of what we discussed.”
 
 ## Demo use of items
 
