@@ -14,14 +14,14 @@ Today, I’ll highlight some of these enhancements and demo some new capabilitie
 
 **_(Show solution details page)_**
 
-The first enhancement I want to highlight is the new solution details page. This page is designed to act like a marketplace or app‑store listing for a solution. This page is optimized for search engines so new and existing users can easily discover an ArcGIS Solution. 
+The first enhancement I want to highlight is the new solution details page. It’s designed to feel more like a marketplace or app‑store listing for a solution and is optimized for search so users can discover ArcGIS Solutions more easily.
 
 From here, I can quickly:
 - Understand what the solution does and how it’s used
 - Learn more through documentation and videos
 - Review what will be deployed, what’s required, and what’s new
 
-Once I’ve evaluated the solution and I am ready to use it, I can deploy it directly from this page. 
+When I’m ready, I can deploy the solution directly from here.
 
 ## Deployed Solution Page
 
