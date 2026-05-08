@@ -49,7 +49,7 @@ This helps users find the right help in one place, without jumping across ArcGIS
 
 # ArcGIS Solutions assistant (~8 minutes)
 
-## Introduction
+## Introduction (~1 minute)
 
 Next, let’s take a look at the ArcGIS Solutions assistant.
 
