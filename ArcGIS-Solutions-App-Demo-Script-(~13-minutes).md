@@ -99,7 +99,7 @@ Items are not being created yet. What’s generated here is a solution draft tha
 
 **_(Solution Builder UI displays)_**
 
-## Iterate on design (1 minute)
+## Iterate on design (90 seconds)
 
 From here, users can review the solution and item names and descriptions, as well as the proposed feature layer schema.
 
@@ -125,7 +125,7 @@ Because users interact with the Assistant in their own language, they can genera
 
 When deployment completes, I’m taken directly to the deployed solution page, where all the items are live and ready to use. So for the GIS Professional, this happened in minutes, not days. They can now walk into a meeting with the transit team and say, “Here’s a working version of what we discussed.”
 
-## Demo use of items (1 minute)
+## Demo use of items (90 seconds)
 
 **_(Open the Field Maps map in the map viewer)_**
 
@@ -141,7 +141,7 @@ From here, there are two common paths.
 - The GIS professional can extent the deployed solution using the full set of ArcGIS tools and capabilities to modify the schema, refine the maps and apps, and add new information products to meet their needs.
 - Or because the assistant makes it so fast to go from idea to deployment, start again with what they learned and deploy a refined version.
 
-# Conclusion (~1 minute)
+# Conclusion (45 seconds)
 
 Today, we’ve shown how the updated ArcGIS Solutions app helps users more easily discover, deploy, and manage solutions, and how the Solutions assistant extends that experience.
 
