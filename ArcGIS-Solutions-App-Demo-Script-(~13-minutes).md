@@ -1,4 +1,4 @@
-# Introduction (~30 seconds)
+# Introduction (30 seconds)
 
 **_(Open ArcGIS Solutions app)_**
 
@@ -8,7 +8,7 @@ In the February update of ArcGIS Online, we delivered a major update to the Solu
 
 Today, I’ll highlight some of these enhancements and demo some new capabilities coming in the June update.
 
-# February Release Overview (~2 minutes)
+# February Release Overview (2 minutes)
 
 ## Solution Details Page
 
@@ -47,9 +47,9 @@ We also added a new Resources page, which centralizes access to:
 
 This helps users find the right help in one place, without jumping across ArcGIS sites.
 
-# ArcGIS Solutions assistant (~8 minutes)
+# ArcGIS Solutions assistant (8 minutes)
 
-## Introduction (~1 minute)
+## Introduction (45 seconds)
 
 Next, let’s take a look at the ArcGIS Solutions assistant.
 
@@ -63,7 +63,7 @@ The assistant was introduced in the February release and helps users discover an
 
 In the June release, we’re updating the assistant to leverage the new AI components in the Maps SDK for JavaScript shown here. This helps us stay consistent with other assistants across ArcGIS and provides a way for us to share feedback with the team to improve the experience for the entire platform.
 
-## Build Your Own Solution (~1:30 minutes)
+## Build Your Own Solution (90 seconds)
 
 While our solutions address a wide range of common workflows, we know we can’t build a solution for every use case.
 
@@ -89,7 +89,7 @@ This helps users take advantage of existing solutions when they apply, while sti
 
 **_(Click Submit to continue)_**
 
-## Generate solution design
+## Generate solution design (30 seconds)
 
 If they choose to continue, the assistant begins generating a solution design. It takes the use case and applies guidance from the selected pattern to assemble a complete design. This includes updating the solution name and description, defining the included items, and generating an initial schema for the feature layers.
 
