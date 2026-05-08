@@ -67,7 +67,7 @@ In the June release, we’re updating the assistant to leverage the new AI compo
 
 While our solutions address a wide range of common workflows, we know we can’t build a solution for every use case.
 
-We also know it is very common for GIS professional to be asked “Can we do something like this with GIS?” from the business teams they support. In many cases, the hardest part isn’t the technology, it’s quickly turning an idea into something concrete that people can react to, refine, and improve.
+We also know it is very common for GIS professionals to be asked “Can we do something like this with GIS?” from the business teams they support. In many cases, the hardest part isn’t the technology, it’s quickly turning an idea into something concrete that people can react to, refine, and improve.
 
 **_(Click New Conversation)_**
 
