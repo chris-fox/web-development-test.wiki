@@ -8,7 +8,7 @@ In the February update of ArcGIS Online, we delivered a major update to the Solu
 
 Today, I’ll highlight some of these enhancements and demo some new capabilities coming in the June update.
 
-# February Release Overview (~90 seconds)
+# February Release Overview (~2 minutes)
 
 ## Solution Details Page
 
