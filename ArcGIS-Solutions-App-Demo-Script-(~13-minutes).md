@@ -4,8 +4,6 @@
 
 The ArcGIS Solutions app is where users discover, deploy, and manage industry‑specific solutions in ArcGIS Online and ArcGIS Enterprise.
 
-We first released the Solutions app six years ago, and since then it’s been used by more than 25,000 organizations to deploy over 175,000 solutions in ArcGIS Online alone, and many more in ArcGIS Enterprise.
-
 In the February update of ArcGIS Online, we delivered a major update to the Solutions app focused on making it easier to discover solutions and manage them after deployment.
 
 Today, I’ll highlight some of these enhancements and demo some new capabilities coming in the June update.
