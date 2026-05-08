@@ -63,7 +63,7 @@ The assistant was introduced in the February release and helps users discover an
 
 In the June release, we’re updating the assistant to leverage the new AI components in the Maps SDK for JavaScript shown here. This helps us stay consistent with other assistants across ArcGIS and provides a way for us to share feedback with the team to improve the experience for the entire platform.
 
-## Build Your Own Solution
+## Build Your Own Solution (~1:30 minutes)
 
 While our solutions address a wide range of common workflows, we know we can’t build a solution for every use case.
 
