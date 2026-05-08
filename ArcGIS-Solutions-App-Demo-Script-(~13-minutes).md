@@ -1,4 +1,4 @@
-# Introduction (~1 minute)
+# Introduction (~30 seconds)
 
 **_(Open ArcGIS Solutions app)_**
 
