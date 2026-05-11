@@ -92,7 +92,7 @@ Instead of starting with data models or app configurations, I can simply describ
 
 If the use case closely aligns with an existing ArcGIS Solution, the assistant recommends that solution and gives the user the option to use it or continue building their own.
 
-In this case I find that although the Sidewalk Management solution does support workflows to understand the ADA compliance of the path of travel, it is missing aspects important to the transit team. So, I will continue building my solution.
+In this case although the Sidewalk Management solution does support workflows to understand the ADA compliance of the path of travel, it is missing aspects important to the transit team. So, I will continue building my solution.
 
 **_(Click Submit to continue)_**
 
