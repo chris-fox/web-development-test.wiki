@@ -139,7 +139,7 @@ When deployment completes, I’m taken directly to the deployed solution page, w
 
 ## Demo use of items (90 seconds)
 
-(Open the Field Maps map in the map viewer)
+**_(Open the Field Maps map in the map viewer)_**
 
 Let’s open the Field Map and start using the solution. For example, I can load a list of bus stops or add a few sample locations and run an inspection.
 
