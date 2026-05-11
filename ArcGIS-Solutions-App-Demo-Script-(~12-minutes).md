@@ -2,44 +2,65 @@
 
 **_(Open ArcGIS Solutions app)_**
 
-The ArcGIS Solutions app is where users discover, deploy, and manage industry‑specific solutions in ArcGIS Online and ArcGIS Enterprise.
+The ArcGIS Solutions app is where users discover, deploy, and manage industry-specific solutions in ArcGIS Online and ArcGIS Enterprise. 
 
-In the February update of ArcGIS Online, we delivered a major update to the Solutions app focused on making it easier to discover solutions and manage them after deployment.
+In February, we delivered a major update to the Solutions app focused on making it easier to discover solutions and manage them after deployment. 
 
-Today, I’ll highlight some of these enhancements and demo some new capabilities coming in the June update.
+Today, I’ll highlight some of these enhancements and preview new capabilities coming in the June release.
 
-# February Release Overview (2 minutes)
+# February Release Overview (3 minutes)
+
+## ArcGIS Solutions Assistant
+
+The first enhancement I want to highlight is the new ArcGIS Solutions assistant.
+
+**_(Open ArcGIS Solutions assistant)_**
+
+The assistant provides an in-app, conversational helper that supports users as they work with solutions.
+
+**_(Describe a use case: “I need help administering elections in my community”)_**
+
+Let’s say I’m a user who needs help administering elections.
+
+Instead of needing to know specific solution names, I can describe the workflow or problem I’m trying to solve. The assistant references our documentation to identify relevant solutions and summarize how they’re typically used.
+
+I can also ask follow‑up questions about a specific solution, how it works, what is included, and how to configure it, all within the app.
+From the response, I can select a recommended solution to explore it further.
+
+**_(Click one of the recommended solutions)_**
 
 ## Solution Details Page
 
-**_(Show solution details page)_**
-
-The first enhancement I want to highlight is the new solution details page. It’s designed to feel more like a marketplace or app‑store listing for a solution and is optimized for search so users can discover ArcGIS Solutions more easily.
+This takes me to the new solution details page. It brings together everything I need to evaluate a solution in one place and is optimized for search so solutions are easy to find both inside and outside the app.
 
 From here, I can quickly:
+
 - Understand what the solution does and how it’s used
 - Learn more through documentation and videos
 - Review what will be deployed, what’s required, and what’s new
 
-When I’m ready, I can deploy the solution directly from here.
+When I’m ready, I can deploy the solution from here.
 
 ## Deployed Solution Page
 
 **_(Show deployed solution page)_**
 
-A common question we hear from users is, “I deployed a solution—how do I get started?” That’s exactly what the new deployed solution page is designed to answer. This page display after deployment, and it shows everything that was created with the solution such as the apps, maps, layers, and other supporting items.
+When a deployment completes, I’m now taken to the deployed solution page. 
 
-From here, I get direct links to help documentation and quick access to management and configuration tools, including the new rename items tool.
+A common question we hear from users is, “I deployed a solution—how do I get started?” 
+
+That’s exactly what the deployed solution page is designed to answer. It shows everything that was created as part of the deployment—apps, maps, layers, and supporting items—and gives me direct links to help documentation and management tools, including the new rename items tool.
 
 **_(Show rename items UI)_**
 
-Many users manage multiple deployments of the same solution. With the rename items tool, I can apply a prefix or suffix across all items in a deployment, making it much easier to identify solution related content in my organization.
+Many users manage multiple deployments of the same solution. With the rename items tool, I can apply a prefix or suffix across all items in a deployment, making solution related content much easier to identify in my organization.
 
 ## Resources Page
 
 **_(Show resources page)_**
 
-We also added a new Resources page, which centralizes access to:
+We also added a new Resources page, which brings together
+
 - Help documentation
 - Blogs and videos
 - Esri Community and ArcGIS Ideas
