@@ -2,47 +2,39 @@
 
 **(ArcGIS Solutions app home page)**
 
-Earlier this year, we introduced the ArcGIS Solutions Assistant to help users discover solutions, learn how they work, and build solutions tailored to their own workflows.
+Earlier this year, we introduced the ArcGIS Solutions assistant to help users discover solutions, learn how they work, and design solutions tailored to their own workflows.
 
-For the November release, we're taking the next step by enabling the assistant to perform actions directly within the ArcGIS Solutions app.
+For the November release, we're extending the assistant beyond solution discovery and design by enabling it to interact directly with the ArcGIS Solutions app.
 
-Previously, the assistant could tell users what to do. Now it can help them do it.
+What's changing isn't what users can ask for. It's what the assistant can do in response.
 
-This makes the assistant a much more active participant throughout the solution lifecycle, from discovering and designing solutions to deploying and managing them.
+Instead of simply providing information, the assistant can now participate in application workflows and help users accomplish tasks.
 
 Let's take a look.
 
 ## ArcGIS Solutions Assistant Actions and Workflows (2 minutes)
 
-**(Open ArcGIS Solutions Assistant)**
+**(Open ArcGIS Solutions assistant)**
 
-With the current assistant, users can discover solutions, learn how they work, and build their own solutions through a conversational experience.
+One of the challenges with any application is that users need to understand where functionality exists and how to navigate through different workflows.
 
-With the November release, the assistant can now take action on the user's behalf as part of accomplishing a task.
-
-Users no longer need to understand where functionality exists within the application or how to navigate through individual workflows.
-
-They simply describe what they're trying to accomplish.
+With the November release, users can simply describe what they're trying to accomplish and let the assistant determine the actions needed to help them get there.
 
 **(Enter: "I need to communicate road closures and detours to residents")**
 
 The assistant doesn't just provide recommendations.
 
-It uses the available application capabilities to help move me through the workflow.
+It identifies relevant solutions, updates the application, and navigates to the information most relevant to my request.
 
-The assistant identifies relevant solutions and automatically updates the application to focus on the solutions most likely to help address my need.
-
-Notice that I never asked it to search the gallery, apply filters, or navigate to a solution page. I simply described the outcome I wanted, and the assistant determined the actions needed to help me get there.
+Notice that I never asked it to search the gallery, apply filters, or open a solution page. I simply described the outcome I wanted, and the assistant determined the actions needed to help me get there.
 
 **(Assistant opens Road Closures solution)**
 
-The assistant can also navigate the application when it determines additional context will help move the workflow forward.
-
-I don't need to know what page to visit next. I simply focus on what I want to accomplish.
+The assistant can continue helping throughout the workflow by providing additional context and guidance.
 
 **(Ask a follow-up question about the solution)**
 
-The assistant can answer questions about the solution, summarize documentation, explain how it's used, and help me determine whether it meets my needs.
+It can answer questions about the solution, summarize documentation, and help me determine whether it meets my needs.
 
 **(Enter: "Deploy this solution")**
 
@@ -52,7 +44,7 @@ The assistant recognizes that deployment is the next logical step and begins pre
 
 For actions that create, modify, or delete content, the assistant keeps users in control through an approval experience.
 
-I'll decline the request, but this demonstrates that the assistant can now move beyond answering questions and actively participate in workflows throughout the application.
+I'll decline the request, but this demonstrates how the assistant can now participate directly in workflows throughout the application rather than simply providing information.
 
 What makes this powerful isn't any single capability.
 
