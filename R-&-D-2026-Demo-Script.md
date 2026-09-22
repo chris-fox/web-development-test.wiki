@@ -1,12 +1,16 @@
+# ArcGIS Solutions Assistant Tools and MCP Integration (5 minutes)
+
 ## Introduction (30 seconds)
 
 **(ArcGIS Solutions app home page)**
 
-Earlier this year, we introduced the ArcGIS Solutions assistant to help users discover solutions, learn how they work, and design solutions tailored to their own workflows.
+Earlier this year, we introduced the ArcGIS Solutions assistant to help users discover solutions, learn how they work, and build solutions tailored to their own workflows.
 
-For the November release, we're extending the assistant beyond solution discovery and design by enabling it to interact directly with the ArcGIS Solutions app.
+For the November release, we're enabling the assistant to interact directly with the ArcGIS Solutions app through a growing set of tools.
 
 What's changing isn't what users can ask for. It's what the assistant can do in response.
+
+These tools give the assistant access to capabilities such as searching solutions, navigating the application, deploying solutions, and managing deployed content.
 
 Instead of simply providing information, the assistant can now participate in application workflows and help users accomplish tasks.
 
@@ -24,17 +28,21 @@ With the November release, users can simply describe what they're trying to acco
 
 The assistant doesn't just provide recommendations.
 
-It identifies relevant solutions, updates the application, and navigates to the information most relevant to my request.
+It uses the available application capabilities to help move me through the workflow.
+
+The assistant identifies relevant solutions and automatically updates the application to focus on the solutions most likely to help address my need.
 
 Notice that I never asked it to search the gallery, apply filters, or open a solution page. I simply described the outcome I wanted, and the assistant determined the actions needed to help me get there.
 
 **(Assistant opens Road Closures solution)**
 
-The assistant can continue helping throughout the workflow by providing additional context and guidance.
+Behind the scenes, the assistant is selecting and executing the appropriate tools to move me through the workflow.
+
+I don't need to know what page to visit next. I simply focus on what I want to accomplish.
 
 **(Ask a follow-up question about the solution)**
 
-It can answer questions about the solution, summarize documentation, and help me determine whether it meets my needs.
+The assistant can answer questions about the solution, summarize documentation, explain how it's used, and help me determine whether it meets my needs.
 
 **(Enter: "Deploy this solution")**
 
@@ -48,13 +56,13 @@ I'll decline the request, but this demonstrates how the assistant can now partic
 
 What makes this powerful isn't any single capability.
 
-It's the assistant's ability to understand a goal and combine multiple application capabilities to help accomplish it.
+It's the assistant's ability to understand a goal and use the appropriate tools to help accomplish it.
 
 ## WebMCP Integration (30 seconds)
 
 **(Open WebMCP example)**
 
-Once these capabilities are exposed as tools, they don't have to be limited to the ArcGIS Solutions Assistant.
+The tools you've seen powering the ArcGIS Solutions assistant don't have to be limited to the assistant itself.
 
 We're also exposing them through WebMCP.
 
@@ -62,7 +70,7 @@ This allows browser-integrated AI agents to discover and interact with ArcGIS So
 
 **(Execute a tool through the browser)**
 
-The same capabilities that power the ArcGIS Solutions Assistant can now be discovered and used by browser-based AI agents.
+The same capabilities that power the ArcGIS Solutions assistant can now be discovered and used by browser-based AI agents.
 
 Rather than building separate integrations, we expose the capabilities once and make them available anywhere AI is working within the browser.
 
@@ -104,7 +112,7 @@ Claude reviews the available information, understands the inspection requirement
 
 **(Show Claude generating the design)**
 
-What makes this different from the Solutions Assistant is that Claude can incorporate information that exists outside of ArcGIS Solutions.
+What makes this different from the ArcGIS Solutions assistant is that Claude can incorporate information that exists outside of ArcGIS Solutions.
 
 Using ArcGIS Solutions tools exposed through MCP, Claude can identify an appropriate solution pattern and begin creating the solution design.
 
@@ -122,7 +130,7 @@ Instead of manually translating documents and business processes into a GIS sche
 
 This is the real value of exposing ArcGIS Solutions through MCP.
 
-The Solutions Assistant provides an integrated experience within our application.
+The ArcGIS Solutions assistant provides an integrated experience within our application.
 
 External AI assistants can extend that experience by bringing in documents, datasets, standards, and enterprise systems that are unique to the organization.
 
@@ -130,9 +138,9 @@ ArcGIS Solutions provides proven patterns and solution-building capabilities, wh
 
 ## Conclusion (15 seconds)
 
-The ArcGIS Solutions Assistant began as a way to help users discover solutions, learn how they work, and build solutions tailored to their own needs.
+The ArcGIS Solutions assistant began as a way to help users discover solutions, learn how they work, and build solutions tailored to their own needs.
 
-With the addition of tools, it becomes an active participant in solution workflows.
+By exposing more capabilities through tools, we're extending that experience beyond solution discovery and design into the application itself.
 
 Through WebMCP and MCP, those same capabilities can be made available wherever AI is helping users get work done.
 
