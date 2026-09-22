@@ -1,22 +1,20 @@
-# ArcGIS Solutions Assistant Tools and MCP Integration (5 minutes)
-
 ## Introduction (30 seconds)
-
+ 
 **ArcGIS Solutions app home page**
-
-Earlier this year, we introduced the ArcGIS Solutions Assistant to help users discover solutions, learn how they work, and find relevant documentation.
-
+ 
+Earlier this year, we introduced the ArcGIS Solutions Assistant to help users discover solutions, learn how they work, and build solutions tailored to their own workflows.
+ 
 For the November release, we're taking the next step by enabling the assistant to perform actions directly within the ArcGIS Solutions app.
-
-Users can now work through the UI, through conversation, or combine both experiences together. This significantly expands what users can accomplish and makes the assistant a much more active participant in solution workflows.
-
+ 
+Users can now work through the UI, through conversation, or combine both experiences together. This significantly expands what users can accomplish and makes the assistant a much more active participant throughout the entire solution lifecycle, from discovering and designing solutions to deploying and managing them.
+ 
 Let's take a look.
 
 ## ArcGIS Solutions Assistant Actions and Workflows (2 minutes)
 
 **Open ArcGIS Solutions Assistant**
 
-With the current assistant, users can ask questions and receive recommendations.
+With the current assistant, users can discover solutions, learn how they work, and build their own solutions through a conversational experience.
 
 With the November release, the assistant can now take action on the user's behalf as part of accomplishing a task.
 
@@ -127,11 +125,11 @@ An external assistant can extend that experience by bringing in documents, datas
 ArcGIS Solutions provides proven patterns and execution capabilities, while the external assistant provides the broader organizational context needed to tailor the solution to that organization's specific needs.
 
 ## Conclusion (15 seconds)
-
-The ArcGIS Solutions Assistant began as a way to discover solutions and answer questions.
-
-With the addition of tools, it becomes an active participant in solution workflows.
-
+ 
+The ArcGIS Solutions Assistant began as a way to help users discover solutions, learn how they work, and build solutions tailored to their own needs.
+ 
+With the addition of tools, it becomes an active participant in solution workflows, helping users move from learning and planning to taking action.
+ 
 Through WebMCP, those capabilities become available to browser-integrated agents.
-
+ 
 And through MCP, they can be combined with organizational knowledge, enterprise systems, and external AI capabilities to help users move from an idea to a tailored GIS solution faster than ever before.
