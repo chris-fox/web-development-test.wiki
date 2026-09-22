@@ -1,5 +1,3 @@
-# ArcGIS Solutions Assistant Tools and MCP Integration (5 minutes)
-
 ## Introduction (30 seconds)
 
 **(ArcGIS Solutions app home page)**
