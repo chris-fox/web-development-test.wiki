@@ -125,11 +125,11 @@ An external assistant can extend that experience by bringing in documents, datas
 ArcGIS Solutions provides proven patterns and execution capabilities, while the external assistant provides the broader organizational context needed to tailor the solution to that organization's specific needs.
 
 ## Conclusion (15 seconds)
- 
+
 The ArcGIS Solutions Assistant began as a way to help users discover solutions, learn how they work, and build solutions tailored to their own needs.
- 
+
 With the addition of tools, it becomes an active participant in solution workflows, helping users move from learning and planning to taking action.
- 
+
 Through WebMCP, those capabilities become available to browser-integrated agents.
- 
+
 And through MCP, they can be combined with organizational knowledge, enterprise systems, and external AI capabilities to help users move from an idea to a tailored GIS solution faster than ever before.
