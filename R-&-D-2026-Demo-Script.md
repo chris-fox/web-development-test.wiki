@@ -1,3 +1,5 @@
+# ArcGIS Solutions Assistant Tools and MCP Integration (5 minutes)
+
 ## Introduction (30 seconds)
 
 **(ArcGIS Solutions app home page)**
@@ -6,7 +8,9 @@ Earlier this year, we introduced the ArcGIS Solutions Assistant to help users di
 
 For the November release, we're taking the next step by enabling the assistant to perform actions directly within the ArcGIS Solutions app.
 
-Users can now work through the UI, through conversation, or combine both experiences together. This significantly expands what users can accomplish and makes the assistant a much more active participant throughout the entire solution lifecycle, from discovering and designing solutions to deploying and managing them.
+Previously, the assistant could tell users what to do. Now it can help them do it.
+
+This makes the assistant a much more active participant throughout the solution lifecycle, from discovering and designing solutions to deploying and managing them.
 
 Let's take a look.
 
@@ -18,27 +22,25 @@ With the current assistant, users can discover solutions, learn how they work, a
 
 With the November release, the assistant can now take action on the user's behalf as part of accomplishing a task.
 
-The important thing is that users don't need to know where functionality exists within the application or explicitly tell the assistant how to perform every step.
+Users no longer need to understand where functionality exists within the application or how to navigate through individual workflows.
 
-They simply describe what they want to accomplish.
+They simply describe what they're trying to accomplish.
 
-**(Enter: "I need a solution to help manage road closures")**
+**(Enter: "I need to communicate road closures and detours to residents")**
 
-The assistant searches available solutions, identifies relevant matches, and automatically updates the gallery to focus on the solutions most relevant to my request.
+The assistant identifies relevant solutions and automatically updates the application to focus on the solutions most likely to help address that need.
 
 Notice that I never asked it to search the gallery or apply filters. I simply described my objective and the assistant determined the actions needed to help me accomplish that task.
 
 **(Assistant opens Road Closures solution)**
 
-The assistant can also open solution details and navigate through the application when it determines that doing so will help complete the workflow.
+The assistant can also navigate the application when it determines additional context will help move the workflow forward.
 
-As a user, I don't need to understand where information lives within the application or which page to visit next.
-
-I simply focus on what I want to accomplish.
+I don't need to know what page to visit next. I simply focus on what I want to accomplish.
 
 **(Ask a follow-up question about the solution)**
 
-The assistant can answer questions about the solution, summarize documentation, and help users determine whether it meets their needs.
+The assistant can answer questions about the solution, summarize documentation, explain how it's used, and help users determine whether it meets their needs.
 
 **(Enter: "Deploy this solution")**
 
@@ -46,11 +48,13 @@ The assistant recognizes that deployment is the next logical step and begins pre
 
 **(Approval prompt appears)**
 
-For actions that create, modify, or delete content, the assistant keeps the user in control through an approval experience.
+For actions that create, modify, or delete content, the assistant keeps users in control through an approval experience.
 
-In this case, I'll decline the request, but this demonstrates that the assistant can now move beyond answering questions and actively participate in workflows across the application.
+I'll decline the request, but this demonstrates that the assistant can now move beyond answering questions and actively participate in workflows throughout the application.
 
-What makes this powerful isn't any individual capability. It's the assistant's ability to understand a user's goal and combine the available tools and application functionality to help accomplish that goal.
+What makes this powerful isn't any single capability.
+
+It's the assistant's ability to understand a goal and combine multiple application capabilities to help accomplish it.
 
 ## WebMCP Integration (45 seconds)
 
@@ -64,33 +68,39 @@ This allows browser-integrated AI agents to discover and interact with ArcGIS So
 
 **(Execute a tool through the browser)**
 
-The same tools that power the Solutions Assistant can now be made available to other AI experiences without building separate integrations for each one.
+The same capabilities that power the ArcGIS Solutions Assistant can now be discovered and used by browser-based AI agents.
 
-This creates a consistent way for agents to understand what capabilities are available and how they can interact with the application.
+Rather than building separate integrations, we expose the capabilities once and make them available anywhere AI is working within the browser.
 
 ## MCP and Claude Integration (1 minute 30 seconds)
 
 **(Open Claude Desktop)**
 
-We're also exploring exposing these capabilities through an MCP service so external clients, such as Claude, can connect to ArcGIS Solutions.
+We're also exploring exposing these capabilities through an MCP service.
 
-The value is not simply accessing ArcGIS Solutions from another client.
+This allows external clients, such as Claude, to connect to ArcGIS Solutions and access those same capabilities.
 
-The real value comes from combining ArcGIS Solutions with the organizational information, data sources, and integrations already available to that assistant.
+The value isn't accessing ArcGIS Solutions from another client.
+
+It's combining ArcGIS Solutions with the data, documents, and systems already available within that environment.
 
 Let's look at a trail inspection scenario.
 
 ### Provide Organizational Context
 
-**(Show Parks Department trail asset inventory)**
+**(Show Parks Department trail asset inventory spreadsheet)**
 
-The Parks Department already maintains an inventory of trails, trailheads, bridges, signs, and other assets.
+Most organizations don't start with a blank page.
+
+In this example, the Parks Department already maintains an inventory of trails, trailheads, bridges, signs, and other assets.
 
 **(Show trail inspection standards document)**
 
-They also maintain inspection standards that define what inspectors evaluate, including trail conditions, accessibility concerns, vegetation management, erosion, signage, and safety hazards.
+They also maintain inspection standards that define what inspectors evaluate, including surface conditions, accessibility concerns, erosion, vegetation management, signage, and safety hazards.
 
-Rather than manually designing a solution, I can provide this information to Claude and ask it to build around the way the department already operates.
+Traditionally, someone would need to manually translate all of this information into a GIS solution design.
+
+Instead, I can provide this information to Claude and ask it to build around the way the department already operates.
 
 ### Design the Solution
 
@@ -98,7 +108,7 @@ Rather than manually designing a solution, I can provide this information to Cla
 
 **(Enter prompt: "Design a trail inspection solution for our Parks Department using our existing trail asset inventory and inspection standards.")**
 
-Claude reviews the available information, identifies the assets being managed, understands the inspection requirements, and begins designing a solution based on the information already available within the organization.
+Claude reviews the available information, understands the inspection requirements, and identifies the data needed to support the workflow.
 
 **(Show Claude generating the design)**
 
@@ -110,9 +120,9 @@ Using ArcGIS Solutions tools exposed through MCP, Claude can identify an appropr
 
 The proposed design includes trail assets, a related inspection table, and fields that align directly with the department's standards, including surface condition, erosion severity, vegetation obstruction, accessibility barriers, signage condition, and recommended actions.
 
-It can also preserve existing identifiers, classifications, and district information found in the department's existing asset inventory.
+It can also preserve existing identifiers, classifications, and district values from the asset inventory.
 
-Instead of asking users to manually translate documents, spreadsheets, and business processes into a GIS schema, the assistant helps transform that organizational knowledge into an initial solution design.
+Instead of manually translating documents and business processes into a GIS schema, users start with an initial design grounded in the information they already have.
 
 ### Why MCP Matters
 
@@ -120,16 +130,16 @@ This is the real value of exposing ArcGIS Solutions through MCP.
 
 The Solutions Assistant provides an integrated experience within our application.
 
-An external assistant can extend that experience by bringing in documents, datasets, standards, knowledge bases, and other enterprise systems that are unique to the organization.
+External AI assistants can extend that experience by bringing in documents, datasets, standards, and enterprise systems that are unique to the organization.
 
-ArcGIS Solutions provides proven patterns and execution capabilities, while the external assistant provides the broader organizational context needed to tailor the solution to that organization's specific needs.
+ArcGIS Solutions provides proven patterns and solution-building capabilities, while the external assistant provides the context needed to tailor those solutions to an organization's specific needs.
 
 ## Conclusion (15 seconds)
 
 The ArcGIS Solutions Assistant began as a way to help users discover solutions, learn how they work, and build solutions tailored to their own needs.
 
-With the addition of tools, it becomes an active participant in solution workflows, helping users move from learning and planning to taking action.
+With the addition of tools, it becomes an active participant in solution workflows.
 
-Through WebMCP, those capabilities become available to browser-integrated agents.
+Through WebMCP and MCP, those same capabilities can be made available wherever AI is helping users get work done.
 
-And through MCP, they can be combined with organizational knowledge, enterprise systems, and external AI capabilities to help users move from an idea to a tailored GIS solution faster than ever before.
+What we're really doing is transforming ArcGIS Solutions from a destination users visit into a set of capabilities that can participate throughout the broader AI ecosystem.
