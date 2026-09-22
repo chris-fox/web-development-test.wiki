@@ -1,5 +1,3 @@
-# ArcGIS Solutions Assistant Tools and MCP Integration (5 minutes)
-
 ## Introduction (30 seconds)
 
 **(ArcGIS Solutions app home page)**
@@ -28,9 +26,13 @@ They simply describe what they're trying to accomplish.
 
 **(Enter: "I need to communicate road closures and detours to residents")**
 
-The assistant identifies relevant solutions and automatically updates the application to focus on the solutions most likely to help address that need.
+The assistant doesn't just provide recommendations.
 
-Notice that I never asked it to search the gallery or apply filters. I simply described my objective and the assistant determined the actions needed to help me accomplish that task.
+It uses the available application capabilities to help move me through the workflow.
+
+The assistant identifies relevant solutions and automatically updates the application to focus on the solutions most likely to help address my need.
+
+Notice that I never asked it to search the gallery, apply filters, or navigate to a solution page. I simply described the outcome I wanted, and the assistant determined the actions needed to help me get there.
 
 **(Assistant opens Road Closures solution)**
 
@@ -40,7 +42,7 @@ I don't need to know what page to visit next. I simply focus on what I want to a
 
 **(Ask a follow-up question about the solution)**
 
-The assistant can answer questions about the solution, summarize documentation, explain how it's used, and help users determine whether it meets their needs.
+The assistant can answer questions about the solution, summarize documentation, explain how it's used, and help me determine whether it meets my needs.
 
 **(Enter: "Deploy this solution")**
 
@@ -56,7 +58,7 @@ What makes this powerful isn't any single capability.
 
 It's the assistant's ability to understand a goal and combine multiple application capabilities to help accomplish it.
 
-## WebMCP Integration (45 seconds)
+## WebMCP Integration (30 seconds)
 
 **(Open WebMCP example)**
 
@@ -72,7 +74,7 @@ The same capabilities that power the ArcGIS Solutions Assistant can now be disco
 
 Rather than building separate integrations, we expose the capabilities once and make them available anywhere AI is working within the browser.
 
-## MCP and Claude Integration (1 minute 30 seconds)
+## MCP and Claude Integration (1 minute 45 seconds)
 
 **(Open Claude Desktop)**
 
@@ -92,13 +94,11 @@ Let's look at a trail inspection scenario.
 
 Most organizations don't start with a blank page.
 
-In this example, the Parks Department already maintains an inventory of trails, trailheads, bridges, signs, and other assets.
+They already have spreadsheets, standards, documents, and other information that describe how they operate.
 
 **(Show trail inspection standards document)**
 
-They also maintain inspection standards that define what inspectors evaluate, including surface conditions, accessibility concerns, erosion, vegetation management, signage, and safety hazards.
-
-Traditionally, someone would need to manually translate all of this information into a GIS solution design.
+Traditionally, someone would need to manually translate that information into a GIS solution design.
 
 Instead, I can provide this information to Claude and ask it to build around the way the department already operates.
 
@@ -111,6 +111,8 @@ Instead, I can provide this information to Claude and ask it to build around the
 Claude reviews the available information, understands the inspection requirements, and identifies the data needed to support the workflow.
 
 **(Show Claude generating the design)**
+
+What makes this different from the Solutions Assistant is that Claude can incorporate information that exists outside of ArcGIS Solutions.
 
 Using ArcGIS Solutions tools exposed through MCP, Claude can identify an appropriate solution pattern and begin creating the solution design.
 
