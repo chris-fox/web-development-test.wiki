@@ -8,8 +8,6 @@ Earlier this year, we introduced the ArcGIS Solutions assistant to help users di
 
 For the November release, we're enabling the assistant to interact directly with the ArcGIS Solutions app through a growing set of tools.
 
-What's changing isn't what users can ask for. It's what the assistant can do in response.
-
 These tools give the assistant access to capabilities such as searching solutions, navigating the application, deploying solutions, and managing deployed content.
 
 Instead of simply providing information, the assistant can now participate in application workflows and help users accomplish tasks.
