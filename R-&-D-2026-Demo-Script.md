@@ -1,13 +1,13 @@
 ## Introduction (30 seconds)
- 
+
 **ArcGIS Solutions app home page**
- 
+
 Earlier this year, we introduced the ArcGIS Solutions Assistant to help users discover solutions, learn how they work, and build solutions tailored to their own workflows.
- 
+
 For the November release, we're taking the next step by enabling the assistant to perform actions directly within the ArcGIS Solutions app.
- 
+
 Users can now work through the UI, through conversation, or combine both experiences together. This significantly expands what users can accomplish and makes the assistant a much more active participant throughout the entire solution lifecycle, from discovering and designing solutions to deploying and managing them.
- 
+
 Let's take a look.
 
 ## ArcGIS Solutions Assistant Actions and Workflows (2 minutes)
